@@ -1,0 +1,359 @@
+# تراز — مستندات فارسی و مثال‌های درسی مهندسی صنایع
+
+تراز جانشین متلب برای مهندسی صنایع است: نحو متلبی (ماتریس‌محور،
+اندیس‌گذاری از ۱)، جعبه‌ابزار صنایع درون زبان، و راهنمای فارسی هر
+تابع با `help`. هر بلوک کد این سند با برچسب `taraz` در مجموعهٔ تست
+اجرا می‌شود؛ مثالی که کار نکند، تست را قرمز می‌کند.
+
+## ۱. نصب و شروع
+
+```bash
+./taraz                  # محیط تعاملی
+./taraz demo.m           # اجرای اسکریپت
+./taraz -e "disp(eoq(10000,50,2))"
+./install.sh             # نصب دستور taraz برای کاربر جاری
+```
+
+در محیط تعاملی `help` فهرست گروه‌بندی‌شدهٔ همهٔ تابع‌ها و
+`help eoq` راهنمای یک تابع را نشان می‌دهد.
+
+## ۲. زبان پایه: ماتریس، اندیس، حلقه، تابع
+
+```taraz
+A = [1 2; 3 4];
+B = A * A;          % ضرب ماتریسی
+C = A .* A;         % عنصر‌به‌عنصر
+x = A(2, 1);        % اندیس از ۱: سطر ۲، ستون ۱
+row = A(1, :);      % همهٔ ستون‌های سطر ۱
+mask = A > 2;       % ماسک منطقی
+big = A(mask);
+s = 0;
+for i = 1:10
+    s = s + i;
+end
+disp(s)             % 55
+```
+
+```taraz
+function y = sq(x)
+    y = x * x;
+end
+f = @(x) x + 1;     % تابع بی‌نام
+disp(sq(3) + f(1))  % 11
+C = {1, 'a'; [1 2], @sqrt};
+st.name = 'taraz';
+st.phase = 50;
+disp(st.name)
+m = containers.Map({'a', 'b'}, {1, 2});  % نگاشت کلید/مقدار
+m('c') = 3;
+disp(m('c') + m.Count)                   % 6
+function y = counter()
+    persistent c          % میان فراخوانی‌ها می‌ماند، آغازش []
+    if isempty(c), c = 0; end
+    c = c + 1;
+    y = c;
+end
+disp(counter() + counter())  % 1 + 2
+global g
+g = 10;                   % انبار سراسری مشترک با تابع‌ها
+function y = scale(x, opts)
+    arguments
+        x (1,1) double {mustBePositive}
+        opts.Factor (1,1) double = 2
+    end
+    y = x * opts.Factor;
+end
+disp(scale(3, 'Factor', 10))  % 30
+```
+
+## ۳. کنترل موجودی
+
+EOQ مقدار سفارش اقتصادی، ROP نقطهٔ سفارش با موجودی اطمینان، EPQ
+مدل تولید و newsvendor روزنامه‌فروش نرمال است.
+
+```taraz
+Q = eoq(10000, 50, 2);            % 707.107
+[r, ss] = rop(20, 5, 4, 1.65);    % نقطهٔ سفارش و موجودی اطمینان
+[Q2, Imax, TC] = epq(10000, 50, 2, 100, 40);
+[Q3, cf, eshort, eleft, ecost] = newsvendor(100, 20, 9, 1);
+disp(Q)
+```
+
+## ۴. نظریهٔ صف
+
+خروجی mm1 و mmc بردار `[rho, L, Lq, W, Wq]` است.
+
+```taraz
+r = mm1(8, 10);     % [0.8, 4, 3.2, 0.5, 0.4]
+r2 = mmc(8, 10, 2);
+disp(r)
+```
+
+## ۵. مدیریت پروژه: CPM و PERT
+
+جدول cpm ستون‌های `[ES EF LS LF slack critical]` دارد و path یک
+مسیر بحرانی است؛ pert انحراف معیار مدت پروژه را هم می‌دهد.
+
+```taraz
+[tbl, T, path] = cpm([3 2 4], [0; 1; 2]);
+[tbl2, T2, path2, sigma] = pert([2 1 3], [3 2 4], [4 3 5], [0; 1; 2]);
+disp(T)
+disp(path)
+```
+
+## ۶. برنامه‌ریزی تولید: MRP، بالانس خط، takt
+
+```taraz
+[rel, rec, proj, gross] = mrp([0 0 0 10 0 20; 0 0 0 0 0 0; 0 0 0 0 0 0], [0 2 0; 0 0 3; 0 0 0], [1 1 1], [0 5 0]);
+[assign, loads, eff, idle, minSt] = linebal([6 5 4 3 2], [0 0; 1 0; 1 0; 2 3; 4 0], 10);
+t = takt(450, 90);   % 5 دقیقه برای هر واحد
+disp(t)
+disp(eff)
+```
+
+## ۷. زمان‌بندی
+
+Johnson برای دو ماشین، jobsched با قاعده‌های spt و edd و مانند آن،
+و gantt متنی.
+
+```taraz
+[seq, Cmax, tbl, idle] = johnson([3 6 5 7 4], [6 2 4 3 8]);
+[seq2, tbl2, metrics] = jobsched([3 1 4 2], [6 4 9 5], 'spt');
+s = gantt([3 2 4]);
+disp(seq)
+disp(s)
+```
+
+## ۸. حمل‌ونقل، تخصیص و برنامه‌ریزی خطی و عدد صحیح
+
+```taraz
+[X, total, slack] = transport([8 6 10; 9 12 13; 14 9 16], [20 30 25], [10 35 30]);
+[pairs, total2, assign] = assignment([9 2 7; 6 4 3; 5 8 1]);
+x = linprog([-3; -5], [1 0; 0 2; 3 2], [4; 12; 18]);
+[xi, fval, exitflag] = intprog([-3; -5], [1 2], [1 0; 0 2; 3 2], [4; 12; 18]);
+disp(total)
+disp(x)
+```
+
+## ۹. کنترل کیفیت آماری
+
+```taraz
+[tbl, xlim, rlim, sigma] = xbarr([10 11 9; 10 10 11; 9 10 10]);
+[tbl2, pbar] = pchart([2 3 1 20], 100);
+[idx, mu] = capability([8 9 10 11 12], 4, 16);
+disp(xlim)
+disp(idx)
+```
+
+## ۱۰. پیش‌بینی تقاضا
+
+```taraz
+[f, mae, rmse] = movavg([10 12 14 16], 2);
+[f2, mae2, rmse2] = expsmooth([10 12 14 16], 0.5);
+[fc, mae3, rmse3] = holt([10 12 14 16], 0.5, 0.3, 3);
+disp(fc)
+```
+
+## ۱۱. قابلیت اطمینان
+
+```taraz
+[R, hazard] = wblrel(500, 1000, 2);
+[m, lambda] = mtbf(10000, 8);
+Rsys = sysrel([0.9 0.9 0.9], 2);   % ۲ از ۳
+disp(R)
+disp(Rsys)
+```
+
+## ۱۲. تصمیم‌گیری
+
+```taraz
+[ev, choice, tbl] = dectree([1 2 0 0 0], [0 1 1 2 2], [1 1 1 0.6 0.4], [0 0 30 100, -20]);
+[ev2, best, evpi, eol] = emv([100, -20; 30 30], [0.6 0.4]);
+[w, lambdaMax, CI, CR] = ahp([1 2 4; 0.5 1 2; 0.25 0.5 1]);
+disp(ev)
+disp(w)
+```
+
+## ۱۳. آمار و شبیه‌سازی
+
+rng با بذر ثابت، شبیه‌سازی را تکرارپذیر می‌کند.
+
+```taraz
+rng(1);
+[est, se, ci] = montecarlo(@(u) u.^2, 10000);
+[h, p] = ttest([2.1 2.5 1.9 2.8 2.2], 2);
+x = (1:5)';
+[b, bint, r, rint, stats] = regress(1 + 2*x + [0.1;-0.2;0.15;-0.1;0.05], [ones(5,1) x]);
+disp(est)
+disp(b)
+```
+
+## ۱۴. محاسبات عددی
+
+```taraz
+d = eig([2 1; 1 2]);
+vq = interp1([0 1 2], [0 1 4], 1.5);
+[t, y] = ode45(@(t, y) -y, [0 1], 1);
+x = fminsearch(@(x) (x(1)-1)^2 + (x(2)+2)^2, [0; 0]);
+Y = fft([1 0 0 0]);
+disp(vq)
+disp(x)
+```
+
+## ۱۵. نمودار و خروجی
+
+plot نمودار متنی می‌کشد و saveas خروجی SVG می‌نویسد.
+
+```taraz
+plot([1 4 9 16])
+title('squares')
+s = sprintf('EOQ = %.1f', eoq(10000, 50, 2));
+j = jsonencode([1 2; 3 4]);
+disp(s)
+disp(j)
+```
+
+## ۱۶. سرعت: پروفایل و سنجش
+
+```taraz
+profile on
+a = sqrt(16);
+profile off
+p = profile('info');
+t = timeit(@() sqrt(2), 20);
+disp(p.FunctionTable(1).FunctionName)
+disp(t >= 0)
+```
+
+گزارش پوشش تست با `python3 coverage_report.py` ساخته می‌شود و در
+`COVERAGE-fa.md` می‌نشیند؛ محک حلقه در `bench.py` است. اجرای دوبارهٔ
+همان منبع از کش AST می‌گذرد و آمارش با `astcache()` دیده و با
+`astcache('clear')` خالی می‌شود. فاز تجزیه‌گر بذردار در
+`fuzz_parser.py` و تست تفاضلی برابر مقادیر مرجع دست‌حساب در
+`differential.py` و `reference_cases.json` است.
+
+## نمایهٔ همهٔ تابع‌ها
+
+راهنمای هر تابع با `help نام` در خود زبان هست. نمایهٔ زیر همهٔ
+تابع‌های داخلی را گروه‌بندی‌شده می‌آورد تا هیچ تابعی بی‌سند نماند.
+
+### ماتریس و عدد
+
+`zeros`، `ones`، `eye`، `size`، `length`، `isempty`، `sum`، `mean`، `prod`، `cumsum`، `cumprod`، `min`، `max`، `sqrt`، `abs`، `round`، `floor`، `ceil`، `mod`، `inv`، `det`، `sin`، `cos`، `tan`، `asin`، `acos`، `atan`، `atan2`، `sinh`، `cosh`، `tanh`، `exp`، `log`، `log2`، `log10`، `hypot`، `sign`، `complex`، `angle`، `unwrap`، `cplxpair`، `rem`، `fix`، `eps`، `realmax`، `realmin`، `flintmax`، `intmax`، `isequal`، `isequaln`، `flip`، `fliplr`، `flipud`، `rot90`، `tril`، `triu`، `linspace`، `logspace`، `isnan`، `isinf`، `isfinite`، `gcd`، `lcm`، `bitand`، `bitor`، `bitxor`، `bitcmp`، `bitget`، `bitset`، `bitshift`، `dec2bin`، `bin2dec`، `dec2hex`، `hex2dec`، `dec2base`، `base2dec`
+
+### آرایهٔ چندبعدی
+
+`reshape`، `permute`، `ipermute`، `squeeze`، `cat`، `horzcat`، `vertcat`، `repmat`، `ndims`، `numel`، `isscalar`، `isvector`، `ismatrix`، `isrow`، `iscolumn`
+
+### رشته و چاپ
+
+`disp`، `sprintf`، `fprintf`، `strcat`، `num2str`، `str2double`، `strcmp`، `strcmpi`، `lower`، `upper`، `strtrim`، `ischar`، `string`، `strings`، `isstring`، `strlength`، `contains`، `startsWith`، `endsWith`، `count`، `erase`، `replace`، `split`، `join`، `strip`، `ismissing`، `missing`، `char`، `cellstr`، `regexp`، `regexpi`، `regexprep`، `regexptranslate`
+
+### رده‌ای categorical
+
+`categorical`، `categories`، `iscategorical`، `isordinal`، `isundefined`، `addcats`، `removecats`، `renamecats`، `reordercats`، `mergecats`، `setcats`، `countcats`، `double`
+
+### نگاشت dictionary
+
+`dictionary`، `entries`، `numEntries`، `lookup`، `insert`، `configureDictionary`، `isConfigured`
+
+### tall و datastore
+
+`gpuArray`، `existsOnGPU`، `classUnderlying`، `gpuDevice`، `gpuDeviceCount`، `wait`، `tall`، `istall`، `gather`، `preview`، `datastore`، `tabularTextDatastore`، `spreadsheetDatastore`، `readall`، `read`، `hasdata`، `reset`
+
+### جدول
+
+`table`، `istable`، `timetable`، `istimetable`، `retime`، `height`، `width`، `summary`، `head`، `tail`، `readtable`، `writetable`، `addvars`، `removevars`، `renamevars`، `table2array`، `array2table`، `struct2table`، `table2struct`
+
+### تاریخ و زمان
+
+`datetime`، `duration`، `isdatetime`، `isduration`، `NaT`، `years`، `days`، `hours`، `minutes`، `seconds`، `milliseconds`، `year`، `month`، `day`، `hour`، `minute`، `second`، `weekday`
+
+### منطقی و ماسک
+
+`logical`، `islogical`، `any`، `all`، `and`، `or`، `xor`، `not`، `nnz`، `true`، `false`
+
+### مجموعه
+
+`unique`، `union`، `intersect`، `setdiff`، `setxor`
+
+### مرتب‌سازی و جست‌وجو
+
+`sort`، `sortrows`، `find`، `ismember`
+
+### جبر خطی
+
+`eig`، `eigs`، `svd`، `svds`، `sparse`، `issparse`، `full`، `nzmax`، `nonzeros`، `speye`، `sprand`، `sprandn`، `spdiags`، `pcg`، `gmres`، `bicgstab`، `qr`، `lu`، `chol`، `norm`، `rank`، `pinv`، `cond`، `diag`، `trace`، `expm`، `logm`، `sqrtm`، `funm`، `linsolve`، `lsqminnorm`، `mldivide`، `mrdivide`، `pagemldivide`، `pagemrdivide`، `real`، `imag`، `conj`، `isreal`
+
+### درون‌یابی و برازش
+
+`interp1`، `interp2`، `griddata`، `scatteredInterpolant`، `griddedInterpolant`، `meshgrid`، `ndgrid`، `polyfit`، `polyval`، `polyder`، `polyint`، `roots`، `poly`، `deconv`، `residue`، `spline`، `csape`، `pchip`، `ppval`، `mkpp`، `unmkpp`، `fnval`، `fnder`، `chebfun`، `chebfit`، `chebval`، `chebpol`
+
+### حساب عددی
+
+`diff`، `gradient`، `trapz`، `cumtrapz`، `quad`، `integral`، `integral2`، `quad2d`، `dblquad`، `integral3`، `quad3d`، `fzero`، `fsolve`، `fminsearch`، `fminbnd`، `fmincon`، `quadprog`، `lsqlin`، `lsqnonneg`، `nnls`، `kalman`، `kalmansmooth`، `lsqnonlin`، `lsqcurvefit`، `ga`، `gamultiobj`، `simulannealbnd`، `gaoptimset`، `saoptimset`، `optimset`، `ode45`، `ode23`، `ode15s`، `ode23s`، `ode23t`، `ode23tb`، `dde23`، `ddeset`، `pdepe`، `ellipticpde`، `odeset`، `deval`، `bvp4c`، `bvpinit`، `bvpset`
+
+### سیگنال و FFT
+
+`fft`، `ifft`، `fft2`، `ifft2`، `fftn`، `ifftn`، `fftshift`، `ifftshift`، `conv`، `filter`، `nextpow2`، `fir1`، `butter`، `freqz`، `hamming`، `hann`، `blackman`، `pwelch`، `periodogram`، `spectrogram`، `dwt`، `idwt`، `wfilters`
+
+### پردازش تصویر
+
+`imread`، `imwrite`، `imfilter`
+
+### آمار و احتمال
+
+`rng`، `rand`، `randn`، `randi`، `randperm`، `normpdf`، `normcdf`، `norminv`، `normrnd`، `poisspdf`، `poisscdf`، `poissinv`، `poissrnd`، `exppdf`، `expcdf`، `expinv`، `exprnd`، `unifpdf`، `unifcdf`، `unifinv`، `unifrnd`، `tpdf`، `tcdf`، `tinv`، `chi2pdf`، `chi2cdf`، `chi2inv`، `ttest`، `ttest2`، `chi2gof`، `crosstab`، `fpdf`، `fcdf`، `finv`، `regress`، `ridge`، `lasso`، `factoran`، `rotatefactors`، `fitlme`، `multcompare`، `kmfit`، `coxphfit`، `fitlm`، `glmfit`، `fitglm`، `glmval`، `kmeans`، `pdist`، `pdist2`، `squareform`، `linkage`، `cluster`، `dendrogram`، `cophenet`، `pca`، `pcacov`، `pcares`، `classify`، `knnsearch`، `fitcknn`، `fitctree`، `mvnrnd`، `mvnpdf`، `mvncdf`، `copularnd`، `copulapdf`، `copulacdf`، `copulafit`، `copulastat`، `hotellingt2`، `t2chart`، `mewma`، `predict`، `anova1`، `anova2`، `anovan`، `fullfact`، `ff2n`، `ccdesign`، `bbdesign`، `rsmfit`، `rsmpredict`، `steepest`، `montecarlo`، `bootstrp`، `lhsdesign`، `std`، `var`، `median`، `mode`، `prctile`، `quantile`، `iqr`، `skewness`، `kurtosis`، `cov`، `corrcoef`، `corr`، `binopdf`، `binocdf`، `binoinv`، `binornd`، `geopdf`، `geocdf`، `geoinv`، `geornd`، `hygepdf`، `hygecdf`، `hygeinv`، `hygernd`، `betapdf`، `betacdf`، `betainv`، `betarnd`، `gampdf`، `gamcdf`، `gaminv`، `gamrnd`، `lognpdf`، `logncdf`، `logninv`، `lognrnd`، `wblpdf`، `wblcdf`، `wblinv`، `wblrnd`، `signrank`، `ranksum`، `kruskalwallis`، `fitdist`، `qqplot`، `acf`، `pacf`، `arima`، `dtmc`، `asymptotics`، `simulate`، `isergodic`، `mfpt`
+
+### سلول‌آرایه
+
+`cell`، `iscell`، `cellfun`، `cell2mat`، `num2cell`
+
+### ساختار
+
+`struct`، `isstruct`، `fieldnames`، `isfield`، `rmfield`، `orderfields`، `structfun`، `getfield`، `setfield`، `struct2cell`، `cell2struct`، `deal`
+
+### نگاشت containers.Map
+
+`keys`، `values`، `isKey`، `remove`
+
+### کلاس و شیء
+
+`isa`، `class`، `isobject`، `properties`، `methods`، `isprop`، `ismethod`، `enumeration`، `addlistener`، `notify`، `copy`، `onCleanup`، `clear`، `clearvars`، `builtin`
+
+### تابع
+
+`help`، `nargin`، `nargout`
+
+### خطا و هشدار
+
+`error`، `warning`، `MException`، `rethrow`، `lastwarn`، `lasterror`، `assert`
+
+### جعبه‌ابزار مهندسی صنایع
+
+`eoq`، `eoqshort`، `eoqjoint`، `elsp`، `jobshop`، `slinebal`، `multiechelon`، `dynprice`، `bcmp`، `phm`، `phmpolicy`، `facloc`، `agentsim`، `newsvendor`، `rop`، `epq`، `mm1`، `mmc`، `mg1`، `mmck`، `erlangb`، `erlangc`، `jackson`، `linprog`، `cpm`، `pert`، `mrp`، `rccp`، `crp`، `linebal`، `takt`، `johnson`، `jobsched`، `gantt`، `transport`، `assignment`، `intprog`، `intlinprog`، `desqueue`، `dijkstra`، `floyd`، `dynprog`، `knapsack`، `maxflow`، `mst`، `tsp`، `rcpsp`، `pmedian`، `weber`، `priqueue`، `vacqueue`، `agerep`، `grouprep`، `sspolicy`، `periodicrev`، `robustopt`، `prodplan`، `vrp`، `qap`، `flowshop`، `ulinebal`، `gordonnewell`، `relnet`، `fmea`، `fta`، `dea`، `revmgmt`، `overbook`، `dectree`، `emv`، `ahp`، `movavg`، `expsmooth`، `xbarr`، `wblfit`، `wblrel`، `mtbf`، `avail`، `sysrel`، `pchart`، `npchart`، `cchart`، `uchart`، `capability`، `pareto`، `histogram`، `histcounts`، `mcapability`، `dpmo`، `sigmalevel`، `holt`، `holtwinters`، `trendfc`، `seasidx`
+
+### نمودار متنی
+
+`plot`، `figure`، `gcf`، `close`، `subplot`، `legend`، `sgtitle`، `title`، `xlabel`، `ylabel`، `hold`، `grid`، `clf`، `drawnow`، `saveas`، `exportgraphics`، `print`، `openfig`، `savefig`
+
+### رابط کاربری متنی
+
+`uifigure`، `uibutton`، `uilabel`، `uieditfield`، `uislider`، `uidropdown`، `uicheckbox`، `uitextarea`، `uishow`، `uiclick`، `uichange`، `isvalid`
+
+### فایل و زمان
+
+`readmatrix`، `writematrix`، `readcell`، `writecell`، `jsonencode`، `jsondecode`، `fopen`، `fclose`، `fgetl`، `fgets`، `feof`، `frewind`، `ftell`، `fseek`، `fread`، `fwrite`، `dir`، `ls`، `pwd`، `cd`، `mkdir`، `rmdir`، `delete`، `exist`، `fileparts`، `fullfile`، `filesep`، `pathsep`، `tempdir`، `tempname`، `getenv`، `now`، `date`، `clock`، `datestr`، `datenum`، `datevec`، `pause`، `run`، `eval`، `addpath`، `rmpath`، `path`، `which`، `mlxcode`
+
+### سرعت و پروفایل
+
+`tic`، `toc`، `profile`، `timeit`، `version`، `publish`، `profileflame`، `astcache`
+
+
+### فضای کاری و اشکال‌زدایی
+
+`save`، `load`، `whos`، `diary`، `echo`، `format`، `dbstop`، `dbclear`، `dbstatus`، `dbstack`، `dbcont`، `dbstep`، `dbquit`، `keyboard`
+
+### تست واحد
+
+`runtests`، `assertSuccess`

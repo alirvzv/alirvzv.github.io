@@ -1,0 +1,2 @@
+include README.md SPEC-fa.md BACKLOG-fa.md PHASES-fa.md LEARNING-fa.md
+include demo.m demo2.m install.sh taraz

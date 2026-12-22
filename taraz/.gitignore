@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+tmp_*
+*.svg
+*.mat
+*.pdf
+.taraz_history
