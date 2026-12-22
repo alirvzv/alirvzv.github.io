@@ -426,3 +426,19 @@ disp(t >= 0)
 `slice`، `slidingmode`، `smc`، `smithpredictor`، `spectralgranger`، `spectralmethod`، `statespace`، `stiffchem`
 `structuralts`، `supplychainsim`، `tabusearch`، `tgarch`، `theta`، `trafficsim`، `vb`، `vecm`
 `vns`، `warehoussim`، `wave1d`، `waveletdenoise`، `whale`
+
+### افزونه‌های کمپین چهارم (فازهای ۴۷۱ تا ۵۷۰)
+
+`acceleratedlife`، `acceptsampling`، `activitycost`، `aggregateplan`، `ahp2`، `airlinesched`، `aps`، `auction`
+`bargaining`، `base_stock`، `batchsched`، `benefitcost`، `blockingflow`، `bom2`، `breakeven`، `burnin`
+`capability2`، `coldchain`، `consignment`، `costaccounting`، `coursetimetabling`، `crossdock`، `crp2`، `cusum2`
+`decisiontree`، `demandforecast`، `depreciation`، `doe_full`، `dropship`، `electre`، `ergonomics`، `ewma2`
+`examtimetabling`، `facilitylayout`، `faulttree`، `fluidqueue`، `fmea2`، `gametheory`، `greenlogistics`، `heavytailed`
+`hubspoke`، `humanerror`، `irr2`، `jobcost`، `jobshop2`، `kanban`، `leanflow`، `lighting`
+`linebalance2`، `lossnetwork`، `maintenancewindow`، `markovreliability`، `materialhandling`، `milk_run`، `mixturedesign`، `mpnewsvendor`
+`mrp2`، `msastudy`، `noiseexposure`، `nowait`، `npv2`، `nurserostering`، `oc_curve`، `oee`
+`openshop`، `parallelmachine`، `perishable`، `phm2`، `polling`، `posture`، `procurement`، `promethee`
+`qfd`، `queueingexact`، `reentrant`، `replacement`، `retrial`، `returns`، `robustparam`، `routings`
+`rqpolicy`، `rsm2`، `safetyrisk`، `singlemachine`، `sixsigma2`، `smed`، `spareparts`، `spccharts`
+`splitplot`، `sportssched`، `tandemqueue`، `timestudy`، `topsis`، `vacationqueue`، `valueengineering`، `vendor_managed`
+`vikor`، `warranty`، `weibullfit`، `work_sampling`، `workforce`
