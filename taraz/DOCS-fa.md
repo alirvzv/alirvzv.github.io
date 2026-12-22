@@ -410,3 +410,19 @@ disp(t >= 0)
 `robustdesign`، `secondmst`، `sha512`، `sosfilt`، `spectralcluster`، `step`، `stft`، `stoerWagner`
 `subspace`، `symrcm`، `sysbandwidth`، `toeplitz`، `triangulatePolygon`، `tsne`، `upfirdn`، `vander`
 `varmodel`، `voronoiDiagram`، `vrpcw`، `wagnerwhitin`، `xcov`، `xnpv`، `yearfrac`
+
+### افزونه‌های کمپین سوم (فازهای ۳۷۱ تا ۴۷۰)
+
+`abc`، `adaptivecontrol`، `adftest`، `airportsim`، `archtest`، `backstepping`، `basinhopping`، `bat`
+`bayesfactor`، `bayeslinreg`، `bayeslogreg`، `boundarylayer`، `burgers`، `bvpcoll`، `callcenter`، `changepoint`
+`cmaes`، `cuckoo`، `dcc`، `ddesd`، `delaydde`، `desim`، `differentialevolution`، `dirichletprocess`
+`distillation`، `dualannealing`، `egarch`، `epidemicsim`، `eventtriggered`، `factorysim`، `faulttolerant`، `fdmlaplace`
+`fem1d`، `fem2d`، `firefly`، `fracode`، `fuzzycontrol`، `gain_scheduling`، `gibbs`، `gpReg`
+`grasp`، `greywolf`، `harmonysearch`، `heat2d`، `heatexchanger`، `hinfsyn`، `hmc`، `hospitalsim`
+`hwforecast`، `internalmodel`، `inventorysim`، `johansen`، `kalmansmoother`، `kpsstest`، `lmi`، `maintsim`
+`mpc`، `musyn`، `neuralcontrol`، `nsga2`، `nuts`، `ode15i`، `ode45ev`، `odebdf`
+`orbit`، `particlefilter2`، `pdepe2`، `pipeflow`، `ports_sim`، `postpred`، `productionsim`، `prophetlike`
+`pumpcurve`، `reactorcstr`، `repetitivecontrol`، `rosenbrock23`، `sde`، `servicesim`، `shgo`، `simopt2`
+`slice`، `slidingmode`، `smc`، `smithpredictor`، `spectralgranger`، `spectralmethod`، `statespace`، `stiffchem`
+`structuralts`، `supplychainsim`، `tabusearch`، `tgarch`، `theta`، `trafficsim`، `vb`، `vecm`
+`vns`، `warehoussim`، `wave1d`، `waveletdenoise`، `whale`
