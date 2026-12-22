@@ -471,3 +471,10 @@ disp(t >= 0)
 `verifyClass`، `verifyEmpty`، `verifyEqual`، `verifyError`، `verifyFalse`، `verifyGreaterThan`، `verifyGreaterThanOrEqualTo`، `verifyLength`
 `verifyLessThan`، `verifyLessThanOrEqualTo`، `verifyNotEmpty`، `verifySize`، `verifySubstring`، `verifyTrue`، `videoio`، `violinplot`
 `webapi`، `word2vec`، `writetable2`، `wxindices`، `xmlread2`، `yaml2`، `zeroknowledge`
+
+
+## نمایهٔ توابع کمپین ششم (۶۷۱ تا ۷۷۰)
+
+`actorcritic`، `anomaly2`، `attention2`، `audioclass`، `autoencoder`، `automl`، `bandit`، `bayesopt`، `beamforming`، `bertlike`، `bloomfilter`، `btree`، `cachepolicy`، `chirplet`، `cnn`، `compressed_sensing`، `consistenthash`، `countmin`، `crdt`، `dictionarylearn`، `diffusion`، `dqn`، `drone`، `echo_cancel`، `emd`، `entanglement`، `errorcorrection`، `facerecog`، `featureeng`، `formation`، `fractionalft`، `gait`، `gptlike`، `graphsignal`، `graspplan`، `grover`، `gru`، `hammingcode`، `hilbert2`، `humanoid`، `hyperloglog`، `hyperparam`، `imbalanced`، `inversekin`، `kalmanrobot`، `kinematics`، `lsm`، `lstm`، `mapreduce`، `matrixfactor`، `mcts`، `motionplan`، `musicgen`، `nmf`، `noisereduce`، `objecttrack`، `opticalflow`، `pathplan`، `paxos`، `pidrobot`، `pointcloud`، `policygradient`، `ppo`، `qaoa`، `qft`، `qlearning`، `quantumgate`، `raft`، `recommender`، `reedsolomon`، `resnet`، `rnn`، `robustpca`، `sketching`، `slam`، `slamrobot`، `softrobot`، `sonar`، `spark_like`، `sparsecoding`، `speakerid`، `speechrecog`، `stereovision`، `streamproc`، `synchrosqueeze`، `teleop`، `teleportation`، `tensordecomp`، `transformer`، `unet`، `vae`، `vectorclock`، `vmd`، `vqe`، `wavelet2`، `yololike`
+
+`gan`، `ica`، `radar`، `shor`، `swarm`
