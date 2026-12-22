@@ -383,3 +383,30 @@ disp(t >= 0)
 `tsp2opt`، `unitconv`، `untar`، `unzip`، `urldecode`، `urlencode`، `voronoi`، `voronoin`
 `vrpsavings`، `vrptw`، `wavedec`، `waverec`، `webfetch`، `webpost`، `xcorr`، `xirr`
 `xml2struct`، `yamlread`، `yamlwrite`، `zip`
+
+### افزونه‌های کمپین دوم (فازهای ۲۷۱ تا ۳۷۰)
+
+`adapthisteq`، `adtest`، `articulationpoints`، `assemblyline`، `astarpath`، `bandwidth`، `biconnectedcomponents`، `bicubicresize`
+`bintprog`، `blsdelta`، `blsgamma`، `blsprice`، `blsrho`، `blstheta`، `blsvega`، `boruvka`
+`bridges`، `busdaycount`، `buttord`، `bwconncomp`، `bwlabel`، `c2d`، `cheb1ord`، `cholupdate`
+`circumcenter`، `clusterGMM`، `compan`، `condeig`، `confusionmat`، `convhulln`، `coxph`، `cpsd`
+`crossval`، `ctrb`، `cvTest`، `cvTraining`، `cvpartition`، `d2c`، `daglongestpath`، `damp`
+`dbscan`، `dcgain`، `deasbm`، `decimate`، `delaunayTriangulation`، `delayinspect`، `disjointPaths`، `distancecorr`
+`dlqr`، `edge`، `ellip`، `ellipord`، `emsrb`، `envelope`، `eomdate`، `estim`
+`extractAfter`، `extractBefore`، `extractBetween`، `facilityloc`، `fairshare`، `fitcdiscr`، `fitcensemble`، `fitcgp`
+`fitcnb`، `fitcsvm`، `fitgmdist`، `fitnet`، `fitrlinear`، `fitrtree`، `flowshopexact`، `floydwarshall`
+`fminimax`، `fminunc`، `gevfit`، `gjrgarch`، `gmmfit`، `gomoryHu`، `gram`، `groupcounts`
+`gsvd`، `gunzip`، `gzip`، `hankel`، `harmonicCentrality`، `hdbscan`، `hilbert`، `histcounts2`
+`histeq`، `hits`، `hmac`، `ichol`، `imadjust`، `imgaussfilt`، `imhist`، `impvol`
+`imsharpen`، `inconvexhull`، `initial`، `innerjoin`، `inpolygon`، `insertAfter`، `insertBefore`، `invfreqz`
+`isdag`، `isstable`، `jbtest`، `kalmanfilter`، `kalmd`، `kaplanmeier`، `katzCentrality`، `kernelpca`
+`kshortestpaths`، `lanczosresize`، `lassoglm`، `levinson`، `lpc`، `lqg`، `lsqr`، `maxsharpe`
+`maxspantree`، `mcusum`، `medfilt2`، `metropolis`، `mfcc`، `minboundcircle`، `minvar`، `mirr`
+`mnrfit`، `mscohere`، `mvaclosed`، `nichols`، `obsv`، `ordeig`، `ordschur`، `outerjoin`
+`pad`، `paretofront`، `partialcorr`، `particleswarm`، `patternsearch`، `payback`، `pbkdf2`، `pdfGMM`
+`perfcurve`، `pidtune`، `pivot`، `pointLocation`، `polyeig`، `posteriorGMM`، `predictDiscr`، `predictEnsemble`
+`predictGP`، `predictNB`، `predictNet`، `predictRTree`، `predictSVM`، `preemptqueue`، `pyulear`، `pzmap`
+`qrupdate`، `quadgk`، `reachability`، `redundalloc`، `regionprops`، `reverse`، `riskparity`، `rlocus`
+`robustdesign`، `secondmst`، `sha512`، `sosfilt`، `spectralcluster`، `step`، `stft`، `stoerWagner`
+`subspace`، `symrcm`، `sysbandwidth`، `toeplitz`، `triangulatePolygon`، `tsne`، `upfirdn`، `vander`
+`varmodel`، `voronoiDiagram`، `vrpcw`، `wagnerwhitin`، `xcov`، `xnpv`، `yearfrac`
