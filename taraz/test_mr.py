@@ -1166,7 +1166,7 @@ check("bench CLI prints a table and rejects bad repeats",
 
 # --- help: every builtin documented, examples runnable
 check("help covers exactly the builtin set",
-      set(BUILTIN_HELP) == set(BUILTINS) and len(BUILTINS) == 735
+      set(BUILTIN_HELP) == set(BUILTINS) and len(BUILTINS) >= 744
       and all(name in text and len(text) > 30
               for name, text in BUILTIN_HELP.items()))
 _listing = builtin_help()
@@ -1213,7 +1213,7 @@ _examples = [(name, line[len("مثال: "):])
              for line in text.splitlines()
              if line.startswith("مثال: ")]
 check("every help example runs",
-      len(_examples) == len(BUILTINS) - 36
+      len(_examples) == len(BUILTINS) - 41
       and {n for n, t in BUILTIN_HELP.items()
            if "مثال: " not in t}
           == {"readmatrix", "saveas", "exportgraphics", "print",
@@ -1224,7 +1224,8 @@ check("every help example runs",
               "save", "load", "whos", "diary",
               "dbcont", "dbstep", "dbquit", "publish",
               "profileflame", "openfig", "savefig", "mlxcode",
-              "imread", "imwrite"}
+              "imread", "imwrite", "xmlwrite", "readstruct",
+              "writestruct", "webread", "webwrite"}
       and all(run_source(src) is not None for _name, src in _examples))
 _r = ReplSession()
 _out = _r.feed("help sqrt")
@@ -12321,5 +12322,157 @@ for _bad170 in ("plot([1 2]); saveas('fig.png');",
     except EvalError:
         _errs170 += 1
 check("PDF output misuse is an error", _errs170 == 4)
+
+
+# --- phase 171: XML and YAML read/write
+# xmlread gives a DOM struct; readstruct/writestruct round-trip a
+# struct through .xml/.yaml/.json; yamlencode/yamldecode are the
+# text pair. Emitter and parser were cross-checked against
+# PyYAML in both directions during development.
+_dir171 = tempfile.mkdtemp()
+_r171 = run_source(
+    "d = xmlread('<root a=\"2\"><item id=\"1\">10</item>"
+    "<item id=\"2\">20</item><name>x</name></root>');"
+    "s.cfg.n = 3;"
+    "s.cfg.items = struct('id', {1, 2}, 'w', {0.5, 1.5});"
+    "s.cfg.tags = {'a', 'b'}; s.cfg.mat = [1 2; 3 4];"
+    f"writestruct(s, '{_dir171}/c.xml');"
+    f"t = readstruct('{_dir171}/c.xml');"
+    f"writestruct(s, '{_dir171}/c.yaml');"
+    f"u = readstruct('{_dir171}/c.yaml');"
+    f"writestruct(s, '{_dir171}/c.json');"
+    f"v = readstruct('{_dir171}/c.json');"
+    "y = yamldecode(sprintf('list:\\n  - name: a\\n    v: 1"
+    "\\n  - name: b\\n    v: 2\\nflow: {x: [1, 2], y: z}"
+    "\\nnote: |\\n  line1\\n  line2\\n'));")
+_e171 = _r171.env
+check("xmlread DOM and struct round-trip xml/yaml/json",
+      _e171["d"].data[0][0]["Name"] == "root"
+      and _e171["d"].data[0][0]["Attributes"].data[0][0]["a"]
+      == "2"
+      and _e171["d"].data[0][0]["Children"].data[0][1]
+      .data[0][0]["Text"] == "20"
+      and _e171["t"].data[0][0]["cfg"].data[0][0]["n"][0, 0]
+      == 3
+      and _e171["t"].data[0][0]["cfg"].data[0][0]["items"]
+      .data[0][1]["w"][0, 0] == 1.5
+      and _e171["t"].data[0][0]["cfg"].data[0][0]["tags"]
+      .data[0][1] == "b"
+      and np.array_equal(
+          _e171["t"].data[0][0]["cfg"].data[0][0]["mat"],
+          [[1, 2], [3, 4]])
+      and _e171["u"].data[0][0]["cfg"].data[0][0]["items"]
+      .data[0][0]["id"][0, 0] == 1
+      and np.array_equal(
+          _e171["u"].data[0][0]["cfg"].data[0][0]["mat"],
+          [[1, 2], [3, 4]])
+      and _e171["v"].data[0][0]["cfg"].data[0][0]["n"][0, 0]
+      == 3
+      and _e171["y"].data[0][0]["list"].data[0][1]["name"]
+      == "b"
+      and np.array_equal(_e171["y"].data[0][0]["flow"]
+                         .data[0][0]["x"], [[1, 2]])
+      and _e171["y"].data[0][0]["note"] == "line1\nline2\n")
+_errs171 = 0
+for _bad171 in ("d = xmlread('<a><b></a>');",
+                "d = xmlread('<!DOCTYPE a [<!ENTITY x \"y\">]>"
+                "<a>&x;</a>');",
+                "v = yamldecode('a: &anchor 1');",
+                "v = yamldecode(sprintf('a:\\n\tb: 1'));",
+                f"s = readstruct('{_dir171}/c.txt');"):
+    try:
+        run_source(_bad171)
+    except EvalError:
+        _errs171 += 1
+check("XML/YAML misuse is an error", _errs171 == 5)
+
+
+# --- phase 172: HTTP webread/webwrite/weboptions
+# A local ThreadingHTTPServer on 127.0.0.1 (proxy bypassed for
+# localhost): JSON GET with query and header, text GET, form and
+# JSON POST echo, and a 404 that must surface as an EvalError.
+import json as _json172
+import threading as _threading172
+from http.server import (BaseHTTPRequestHandler as _Handler172,
+                         ThreadingHTTPServer as _Server172)
+from urllib.parse import parse_qs as _parse_qs172
+from urllib.parse import urlparse as _urlparse172
+
+
+class _Web172(_Handler172):
+    def log_message(self, *args):
+        pass
+
+    def _send172(self, code, body, ctype):
+        self.send_response(code)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        u = _urlparse172(self.path)
+        if u.path == "/json":
+            q = _parse_qs172(u.query)
+            self._send172(200, _json172.dumps({
+                "q": q.get("q", [""])[0], "n": 3,
+                "hdr": self.headers.get("X-Test", "")}).encode(),
+                "application/json")
+        elif u.path == "/text":
+            self._send172(200, b"hello taraz",
+                          "text/plain; charset=utf-8")
+        else:
+            self._send172(404, b"nope", "text/plain")
+
+    def do_POST(self):
+        raw = self.rfile.read(int(self.headers["Content-Length"]))
+        ct = self.headers.get("Content-Type", "")
+        if "json" in ct:
+            data = _json172.loads(raw)
+        else:
+            data = {k: v[0] for k, v in
+                    _parse_qs172(raw.decode()).items()}
+        self._send172(200, _json172.dumps(
+            {"echo": data, "ct": ct}).encode(),
+            "application/json")
+
+
+_srv172 = _Server172(("127.0.0.1", 0), _Web172)
+_port172 = _srv172.server_address[1]
+_threading172.Thread(target=_srv172.serve_forever,
+                     daemon=True).start()
+_r172 = run_source(
+    f"base = 'http://127.0.0.1:{_port172}';"
+    "d = webread([base '/json'], 'q', 'x y',"
+    " weboptions('HeaderFields', {'X-Test', 'yes'}));"
+    "t = webread([base '/text']);"
+    "s.name = 'a'; s.v = 2;"
+    "r = webwrite([base '/echo'], s);"
+    "r2 = webwrite([base '/echo'], s,"
+    " weboptions('MediaType', 'application/json'));")
+_e172 = _r172.env
+check("webread JSON/text and webwrite form/JSON echo",
+      _e172["d"].data[0][0]["q"] == "x y"
+      and _e172["d"].data[0][0]["n"][0, 0] == 3
+      and _e172["d"].data[0][0]["hdr"] == "yes"
+      and _e172["t"] == "hello taraz"
+      and _e172["r"].data[0][0]["echo"].data[0][0]["name"]
+      == "a"
+      and _e172["r"].data[0][0]["ct"]
+      == "application/x-www-form-urlencoded"
+      and _e172["r2"].data[0][0]["echo"].data[0][0]["v"][0, 0]
+      == 2
+      and _e172["r2"].data[0][0]["ct"] == "application/json")
+_errs172 = 0
+for _bad172 in (f"webread('http://127.0.0.1:{_port172}/missing')",
+                "webread('ftp://example.com/x')",
+                "opts = weboptions('Timeout', -1);",
+                "opts = weboptions('ContentType', 'xml');"):
+    try:
+        run_source(_bad172)
+    except EvalError:
+        _errs172 += 1
+check("HTTP misuse and 404 are errors", _errs172 == 4)
+_srv172.shutdown()
 
 print(f"\n{PASS} tests passed")

@@ -45,7 +45,7 @@ from fractions import Fraction
 
 import numpy as np
 
-VERSION = "1.60.0"
+VERSION = "1.61.0"
 
 # ---------------------------------------------------------------- lexer
 TOKEN_RE = re.compile(r"""
@@ -33678,6 +33678,217 @@ def _writestruct_builtin(it, a):
     return path
 
 
+# ---------------------------------------------------------------- HTTP
+# webread/webwrite/weboptions over urllib. The egress proxy from
+# the environment (ALL_PROXY/https_proxy) is honoured for remote
+# hosts and bypassed for localhost, so a local test server works
+# in the same environment. JSON responses decode to struct/cell/
+# matrix like jsondecode; text stays char. Only http/https.
+
+def _weboptions_default():
+    return {"Timeout": _scalar_array(5.0),
+            "HeaderFields": CellArray([[]]),
+            "MediaType": "",
+            "ContentType": "auto",
+            "CharacterEncoding": "UTF-8",
+            "Username": "",
+            "Password": "",
+            "RequestMethod": "auto"}
+
+
+def _weboptions_builtin(it, a):
+    opts = _weboptions_default()
+    given = _name_value("weboptions", a, list(opts))
+    for key, val in given.items():
+        opts[key] = val
+    _web_options_check(opts)
+    fields = list(opts)
+    return StructArray(fields, [[opts]])
+
+
+def _web_options_check(opts):
+    timeout = scalar(opts["Timeout"])
+    if not np.isfinite(timeout) or timeout <= 0:
+        raise EvalError("weboptions: Timeout ثانیهٔ مثبت است")
+    for key in ("MediaType", "CharacterEncoding", "Username",
+                "Password"):
+        if _text_of(opts[key]) is None:
+            raise EvalError(f"weboptions: {key} رشته است")
+    ct = (_text_of(opts["ContentType"]) or "").strip().lower()
+    if ct not in ("auto", "text", "json"):
+        raise EvalError("weboptions: ContentType یکی از 'auto' و "
+                        "'text' و 'json' است")
+    method = (_text_of(opts["RequestMethod"]) or "").strip().lower()
+    if method not in ("auto", "get", "post", "put", "delete"):
+        raise EvalError("weboptions: RequestMethod یکی از 'auto' و "
+                        "'get' و 'post' و 'put' و 'delete' است")
+    headers = opts["HeaderFields"]
+    if isinstance(headers, CellArray) and headers.size:
+        if headers.shape[1] != 2 or not all(
+                _text_of(x) is not None
+                for x in headers.flat_column_major()):
+            raise EvalError("weboptions: HeaderFields سلول Nx2 "
+                            "رشته‌ای است: {'Accept', 'text/plain'}")
+    elif not isinstance(headers, CellArray) \
+            and not (type(headers) is np.ndarray
+                     and headers.size == 0):
+        raise EvalError("weboptions: HeaderFields سلول Nx2 "
+                        "رشته‌ای است: {'Accept', 'text/plain'}")
+    return opts
+
+
+def _web_split_options(name, args):
+    """Trailing weboptions struct off the argument list."""
+    if args and isinstance(args[-1], StructArray) \
+            and args[-1].size == 1 and "Timeout" in args[-1].fields \
+            and "HeaderFields" in args[-1].fields:
+        opts = _weboptions_default()
+        given = args[-1].data[0][0]
+        for key in opts:
+            if key in given:
+                opts[key] = given[key]
+        return args[:-1], _web_options_check(opts)
+    return args, _weboptions_default()
+
+
+def _web_query_value(v):
+    text = _text_of(v)
+    if text is not None:
+        return text
+    if type(v) is np.ndarray and v.size == 1:
+        if v.dtype == bool:
+            return "true" if v[0, 0] else "false"
+        return _xml_num_text(float(v[0, 0]))
+    raise EvalError("webread: مقدار پرس‌وجو اسکالر یا رشته است")
+
+
+def _web_request(name, url, opts, body=None, content_type=None):
+    import urllib.error
+    import urllib.parse
+    import urllib.request
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+        raise EvalError(f"{name}: نشانی http یا https کامل "
+                        f"می‌خواهد: {url!r}")
+    headers = {"User-Agent": f"Taraz/{VERSION}"}
+    given = opts["HeaderFields"]
+    if isinstance(given, CellArray):
+        for row in given.data:
+            if len(row) == 2:
+                headers[_text_of(row[0])] = _text_of(row[1])
+    username = _text_of(opts["Username"]) or ""
+    if username:
+        import base64
+        token = base64.b64encode(
+            f"{username}:{_text_of(opts['Password']) or ''}"
+            .encode("utf-8")).decode("ascii")
+        headers["Authorization"] = f"Basic {token}"
+    if content_type and "Content-Type" not in headers:
+        headers["Content-Type"] = content_type
+    method = (_text_of(opts["RequestMethod"]) or "auto").lower()
+    if method == "auto":
+        method = "POST" if body is not None else "GET"
+    request = urllib.request.Request(
+        url, data=body, headers=headers, method=method.upper())
+    host = (parsed.hostname or "").lower()
+    proxy = None
+    if host not in ("localhost", "127.0.0.1", "::1") \
+            and not host.startswith("127."):
+        proxy = os.environ.get("ALL_PROXY") \
+            or os.environ.get("all_proxy") \
+            or os.environ.get(f"{parsed.scheme}_proxy") \
+            or os.environ.get(f"{parsed.scheme.upper()}_PROXY")
+    opener = urllib.request.build_opener(
+        urllib.request.ProxyHandler(
+            {parsed.scheme: proxy} if proxy else {}))
+    try:
+        with opener.open(request,
+                         timeout=float(scalar(opts["Timeout"]))) \
+                as response:
+            raw = response.read()
+            ctype = response.headers.get_content_type() \
+                if response.headers else ""
+            charset = response.headers.get_content_charset() \
+                if response.headers else None
+    except urllib.error.HTTPError as e:
+        raise EvalError(f"{name}: سرور {e.code} {e.reason} "
+                        f"برگرداند ({url})") from None
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        reason = getattr(e, "reason", e)
+        raise EvalError(f"{name}: اتصال نشد ({reason})") from None
+    if not raw:
+        return _empty_array()
+    encoding = charset or _text_of(opts["CharacterEncoding"]) \
+        or "utf-8"
+    try:
+        text = raw.decode(encoding, errors="replace")
+    except LookupError:
+        text = raw.decode("utf-8", errors="replace")
+    want = (_text_of(opts["ContentType"]) or "auto").lower()
+    if want == "json" or want == "auto" and (
+            ctype == "application/json"
+            or ctype.endswith("+json")):
+        try:
+            return _from_json(json.loads(text))
+        except json.JSONDecodeError as e:
+            raise EvalError(f"{name}: پاسخ JSON نامعتبر است "
+                            f"({e.msg})") from None
+    return text
+
+
+def _webread_builtin(it, a):
+    if not a or _text_of(a[0]) is None:
+        raise EvalError("webread نشانی می‌خواهد: "
+                        "data = webread('https://example.com')")
+    rest, opts = _web_split_options("webread", a[1:])
+    url = _text_of(a[0])
+    if rest:
+        if len(rest) % 2:
+            raise EvalError("webread: پرس‌وجو جفت نام-مقدار است: "
+                            "webread(url, 'q', 'x')")
+        query = []
+        for i in range(0, len(rest), 2):
+            key = _text_of(rest[i])
+            if key is None:
+                raise EvalError("webread: نام پرس‌وجو رشته است")
+            query.append((key, _web_query_value(rest[i + 1])))
+        import urllib.parse
+        sep = "&" if "?" in url else "?"
+        url = url + sep + urllib.parse.urlencode(query)
+    return _web_request("webread", url, opts)
+
+
+def _webwrite_builtin(it, a):
+    if len(a) < 2 or _text_of(a[0]) is None:
+        raise EvalError("webwrite نشانی و داده می‌خواهد: "
+                        "webwrite(url, data)")
+    rest, opts = _web_split_options("webwrite", a[2:])
+    if rest:
+        raise EvalError("webwrite: ورودی اضافه؛ گزینه‌ها را با "
+                        "weboptions بده")
+    url, data = _text_of(a[0]), a[1]
+    media = (_text_of(opts["MediaType"]) or "").strip().lower()
+    text = _text_of(data)
+    if text is not None:
+        body = text.encode("utf-8")
+        ctype = media or "text/plain; charset=utf-8"
+    elif media == "application/json" or (
+            _text_of(opts["ContentType"]) or "").lower() == "json":
+        body = _jsonencode_builtin(it, [data]).encode("utf-8")
+        ctype = "application/json"
+    elif isinstance(data, StructArray) and data.size == 1:
+        import urllib.parse
+        fields = [(f, _web_query_value(data.data[0][0][f]))
+                  for f in data.fields]
+        body = urllib.parse.urlencode(fields).encode("utf-8")
+        ctype = media or "application/x-www-form-urlencoded"
+    else:
+        raise EvalError("webwrite: داده رشته یا ساختار اسکالر "
+                        "است (برای JSON گزینهٔ MediaType را "
+                        "'application/json' کن)")
+    return _web_request("webwrite", url, opts, body, ctype)
+
+
 # ---------------------------------------------------------------- plotting
 # ASCII rendering: a figure is collected (plot/title/xlabel/ylabel/
 # hold/grid) and printed when the program ends, or when a fresh plot
@@ -46043,6 +46254,7 @@ _HELP_CATEGORIES = [
                      "writecell", "jsonencode", "jsondecode",
                      "xmlread", "xmlwrite", "readstruct",
                      "writestruct", "yamlencode", "yamldecode",
+                     "webread", "webwrite", "weboptions",
                      "fopen", "fclose", "fgetl", "fgets", "feof",
                      "frewind", "ftell", "fseek", "fread", "fwrite",
                      "dir", "ls", "pwd", "cd", "mkdir", "rmdir",
@@ -47898,6 +48110,13 @@ BUILTIN_HELP = {
     "yamldecode": "v = yamldecode('a: 1')\n"
                   "YAML را می‌خواند: نگاشت ساختار، فهرست عددی بردار سطری، فهرست نگاشت‌های هم‌کلید آرایهٔ ساختار، مقدار flow با [ ] و { } و بلوک متنی با | و >؛ لنگر و alias خطای صریح است.\n"
                   "مثال: v = yamldecode('a: [1, 2]')",
+    "webread": "data = webread('https://example.com/api')  یا  webread(url, 'q', 'x', weboptions('Timeout', 10))\n"
+               "GET می‌زند و پاسخ JSON را ساختار/سلول/ماتریس و متن را رشته برمی‌گرداند؛ جفت‌های نام-مقدار پرس‌وجوی نشانی می‌شوند و خطای HTTP با کد وضعیت گزارش می‌شود. پروکسی محیط برای میزبان دوردست رعایت و برای localhost دور زده می‌شود.",
+    "webwrite": "resp = webwrite(url, data)  یا  webwrite(url, s, weboptions('MediaType', 'application/json'))\n"
+                "POST می‌زند: ساختار اسکالر فرم urlencoded، رشته متن خام و با MediaType برابر application/json بدنه JSON است؛ پاسخ مثل webread خوانده می‌شود.",
+    "weboptions": "opts = weboptions('Timeout', 10, 'HeaderFields', {'Accept', 'application/json'})\n"
+                  "گزینه‌های webread و webwrite: Timeout ثانیه، HeaderFields سلول Nx2، MediaType و ContentType ('auto'/'text'/'json') و CharacterEncoding و Username/Password برای Basic و RequestMethod.\n"
+                  "مثال: opts = weboptions('Timeout', 10)",
     "fopen": "fid = fopen('data.txt', 'r')  یا  [fid, msg] = fopen('out.txt', 'w')\n"
              "فایل را با اجازهٔ r/w/a (و + اختیاری) باز می‌کند؛ fid دست‌کم ۳ است و در شکست ‎-1 با پیام msg. fopen('all') فهرست بازها.",
     "fclose": "status = fclose(fid)  یا  fclose('all')\n"
@@ -48868,6 +49087,8 @@ BUILTIN_ARITY = {
     "xmlread": (1, 1), "xmlwrite": (-1, 1),
     "readstruct": (1, 1), "writestruct": (2, 1),
     "yamlencode": (1, 1), "yamldecode": (1, 1),
+    "webread": (-1, 1), "webwrite": (-1, 1),
+    "weboptions": (-1, 1),
     "fopen": (-1, 2), "fclose": (1, 1), "fgetl": (1, 1),
     "fgets": (1, 1), "feof": (1, 1), "frewind": (1, 0),
     "ftell": (1, 1), "fseek": (3, 1), "fread": (-1, 1),
@@ -49597,6 +49818,9 @@ BUILTINS = {
     "writestruct": _writestruct_builtin,
     "yamlencode": _yamlencode_builtin,
     "yamldecode": _yamldecode_builtin,
+    "webread": _webread_builtin,
+    "webwrite": _webwrite_builtin,
+    "weboptions": _weboptions_builtin,
     "fopen": _fopen_builtin, "fclose": _fclose_builtin,
     "fgetl": lambda it, a: _fgetl_builtin(it, a),
     "fgets": lambda it, a: _fgetl_builtin(it, a, True),

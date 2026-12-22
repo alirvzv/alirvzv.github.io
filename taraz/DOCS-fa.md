@@ -343,7 +343,7 @@ disp(t >= 0)
 
 ### فایل و زمان
 
-`readmatrix`، `writematrix`، `readcell`، `writecell`، `jsonencode`، `jsondecode`، `fopen`، `fclose`، `fgetl`، `fgets`، `feof`، `frewind`، `ftell`، `fseek`، `fread`، `fwrite`، `dir`، `ls`، `pwd`، `cd`، `mkdir`، `rmdir`، `delete`، `exist`، `fileparts`، `fullfile`، `filesep`، `pathsep`، `tempdir`، `tempname`، `getenv`، `now`، `date`، `clock`، `datestr`، `datenum`، `datevec`، `pause`، `run`، `eval`، `addpath`، `rmpath`، `path`، `which`، `mlxcode`
+`readmatrix`، `writematrix`، `readcell`، `writecell`، `jsonencode`، `jsondecode`، `xmlread`، `xmlwrite`، `readstruct`، `writestruct`، `yamlencode`، `yamldecode`، `webread`، `webwrite`، `weboptions`، `fopen`، `fclose`، `fgetl`، `fgets`، `feof`، `frewind`، `ftell`، `fseek`، `fread`، `fwrite`، `dir`، `ls`، `pwd`، `cd`، `mkdir`، `rmdir`، `delete`، `exist`، `fileparts`، `fullfile`، `filesep`، `pathsep`، `tempdir`، `tempname`، `getenv`، `now`، `date`، `clock`، `datestr`، `datenum`، `datevec`، `pause`، `run`، `eval`، `addpath`، `rmpath`، `path`، `which`، `mlxcode`
 
 ### سرعت و پروفایل
 
@@ -357,3 +357,29 @@ disp(t >= 0)
 ### تست واحد
 
 `runtests`، `assertSuccess`
+
+### توابع افزونهٔ کمپین و هستهٔ تازه
+
+`abcclass`، `acker`، `agereplace`، `aggplan`، `alphacheck`، `audioinfo`، `audioread`، `audiowrite`
+`balance`، `base64decode`، `base64encode`، `binpack`، `blackscholes`، `bode`، `bondprice`، `busdate`
+`busday`، `butter2`، `canoncorr`، `care`، `centrality`، `cheby1`، `clsp`، `conncomp`
+`conv2`، `convhull`، `crc32`، `cronnext`، `csaps`، `csvsummary`، `dare`، `deabcc`
+`deaccr`، `delaunay`، `discretize`، `dlyap`، `doe2k`، `echelon`، `filehash`، `flowshopcds`
+`flowshopneh`، `forecastsel`، `freqz2`، `fspecial`، `gallery`، `garch`، `garchfc`، `garchforecast`
+`gauss2d`، `geodest`، `geodist`، `glmfit2`، `graphcolor`، `groupsummary`، `hadamard`، `hess`
+`hmmdecode`، `hmmtrain`، `hmmviterbi`، `hotelling`، `hungarian2`، `ilu`، `imgradient`، `impulse`
+`imresize`، `imrotate`، `inspopt`، `integral2d`، `irr`، `isbusday`، `jsonpath`، `kmcurve`
+`kmeans2`، `knap01`، `kstest`، `kstest2`، `levenshtein`، `logrank`، `lpsens`، `lqr`
+`lscov`، `lsim`، `lyap`، `magic`، `margin`، `maxflow2`، `mcint`، `md5`
+`minspantree`، `mstkruskal`، `multiobj`، `neareststr`، `nlinfit`، `nlparci`، `npv`، `nyquist`
+`otsuthresh`، `pagerank`، `particlefilter`، `pascal`، `pca2`، `place`، `polyarea`، `polycentroid`
+`polycompanion`، `polycontains`، `polyfromroots`، `polyintersect`، `polyperimeter`، `polyroots`، `polyshape`، `polyunion`
+`portopt`، `prioqueue`، `projectcrash`، `pwelch2`، `queuenet2`، `rcpspsched`، `relblock`، `riskvar`
+`robustfit`، `rsf2csf`، `rsm`، `rtsmooth`، `schedpm`، `schur`، `seasinv`، `semvercmp`
+`semverparse`، `semvervalid`، `setcover`، `sha1`، `sha256`، `shortestpath`، `silhouette`، `simopt`
+`sixsigma`، `snratio`، `spcrule`، `spectrogram2`، `spsolve`، `stepinfo`، `stepwise`، `struct2xml`
+`sunpos`، `svdimg`، `taguchi`، `taguchieffects`، `tar`، `textstats`، `tf`، `timer`
+`timerdelete`، `timerrun`، `timerstart`، `timerstatus`، `timerstop`، `tobit`، `toolboxinfo`، `toposort`
+`tsp2opt`، `unitconv`، `untar`، `unzip`، `urldecode`، `urlencode`، `voronoi`، `voronoin`
+`vrpsavings`، `vrptw`، `wavedec`، `waverec`، `webfetch`، `webpost`، `xcorr`، `xirr`
+`xml2struct`، `yamlread`، `yamlwrite`، `zip`
