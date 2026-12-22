@@ -1,6 +1,6 @@
 # Taraz Function Reference (English)
 
-Taraz is a MATLAB successor for industrial engineering. This reference is generated from the built-in help registry (Taraz 1.61.0); it lists 1843 functions. Signatures and examples are shown exactly as the interpreter accepts them, and the original Persian description of each function is kept in a labelled block.
+Taraz is a MATLAB successor for industrial engineering. This reference is generated from the built-in help registry (Taraz 2.0.0-alpha.1); it lists 1873 functions. Signatures and examples are shown exactly as the interpreter accepts them, and the original Persian description of each function is kept in a labelled block.
 
 ## Contents
 
@@ -34,6 +34,7 @@ Taraz is a MATLAB successor for industrial engineering. This reference is genera
 - **Speed and profiling** (32): `tic`, `toc`, `profile`, `timeit`, `version`, `publish`, `profileflame`, `astcache`, `profileReport`, `hotspots`, `callGraph`, `benchmark`, `functionCoverage`, `benchPrecise`, `vmap`, `chunkmap`, `lazyarray`, `lazyOp`, `lazyEval`, `blockmatmul`, `exprjit`, `loopfusion`, `constfold`, `deadcode`, `inlineopt`, `tailcall`, `automemo`, `automemoInfo`, `automemoClear`, `mempool`, `memprofile`, `bottleneck`
 - **Workspace and debugging** (18): `save`, `load`, `whos`, `diary`, `echo`, `format`, `dbstop`, `dbclear`, `dbstatus`, `dbstack`, `dbcont`, `dbstep`, `dbquit`, `keyboard`, `breakpointList`, `callStackInfo`, `traceCalls`, `debugInfo`
 - **Unit testing** (19): `runtests`, `assertSuccess`, `verifyEqual`, `assertEqual`, `verifyTrue`, `verifyFalse`, `verifyEmpty`, `verifyNotEmpty`, `verifySize`, `verifyLength`, `verifyClass`, `verifySubstring`, `verifyGreaterThan`, `verifyGreaterThanOrEqualTo`, `verifyLessThan`, `verifyLessThanOrEqualTo`, `verifyError`, `propertyTest`, `testReport`
+- **Developer tools** (43): `releasecertificate`, `semverparse`, `semvercmp`, `semvervalid`, `alphacheck`, `sha512`, `hmac`, `pbkdf2`, `enreference`, `matlabcompat`, `migrationlint`, `examplegallery`, `changeloggen`, `versionbump`, `wheelbuild`, `installscriptgen`, `errcatalog`, `fuzzyhelp`, `doclint`, `apistability`, `deprecations`, `releasechecklist`, `doccoverage`, `oneclickinstall`, `sdistbuild`, `pypimetacheck`, `entrypointgen`, `selftestcmd`, `doctorcheck`, `updatecheck`, `uninstallplan`, `portablezip`, `releasemanifest`, `errhelpaudit`, `releasenotesgen`, `alphagate`, `knownlimitsgen`, `roadmapgen`, `contribguidegen`, `licenseaudit`, `codesecurityscan`, `dependencyaudit`, `finalsmokesuite`
 - **Linear systems and control** (7): `stepinfo`, `lsim`, `impulse`, `tf`, `bode`, `nyquist`, `margin`
 - **Control systems** (41): `lyap`, `dlyap`, `care`, `dare`, `place`, `acker`, `lqr`, `nichols`, `rlocus`, `c2d`, `d2c`, `step`, `initial`, `sysbandwidth`, `dcgain`, `damp`, `pidtune`, `kalmd`, `estim`, `lqg`, `dlqr`, `pzmap`, `ctrb`, `obsv`, `gram`, `isstable`, `mpc`, `hinfsyn`, `musyn`, `lmi`, `slidingmode`, `backstepping`, `adaptivecontrol`, `fuzzycontrol`, `neuralcontrol`, `repetitivecontrol`, `internalmodel`, `smithpredictor`, `gain_scheduling`, `faulttolerant`, `eventtriggered`
 - **Computational geometry** (13): `delaunay`, `voronoi`, `voronoin`, `convhull`, `delaunayTriangulation`, `pointLocation`, `circumcenter`, `voronoiDiagram`, `convhulln`, `inconvexhull`, `inpolygon`, `triangulatePolygon`, `minboundcircle`
@@ -41,7 +42,6 @@ Taraz is a MATLAB successor for industrial engineering. This reference is genera
 - **Signal and image processing** (18): `rtsmooth`, `particlefilter`, `svdimg`, `compressed_sensing`, `sparsecoding`, `dictionarylearn`, `ica`, `nmf`, `robustpca`, `tensordecomp`, `graphsignal`, `wavelet2`, `emd`, `vmd`, `synchrosqueeze`, `chirplet`, `fractionalft`, `hilbert2`
 - **Graphs and optimization** (41): `pagerank`, `tsp2opt`, `fminunc`, `fminimax`, `patternsearch`, `bintprog`, `particleswarm`, `hits`, `katzCentrality`, `harmonicCentrality`, `bridges`, `articulationpoints`, `biconnectedcomponents`, `secondmst`, `maxspantree`, `boruvka`, `daglongestpath`, `isdag`, `reachability`, `floydwarshall`, `kshortestpaths`, `astarpath`, `stoerWagner`, `gomoryHu`, `disjointPaths`, `differentialevolution`, `basinhopping`, `dualannealing`, `shgo`, `cmaes`, `firefly`, `cuckoo`, `bat`, `greywolf`, `whale`, `harmonysearch`, `tabusearch`, `vns`, `grasp`, `nsga2`, `roadroute`
 - **Text and strings** (29): `textstats`, `levenshtein`, `neareststr`, `base64encode`, `base64decode`, `urlencode`, `urldecode`, `extractBetween`, `extractAfter`, `extractBefore`, `insertAfter`, `insertBefore`, `pad`, `reverse`, `tokenize`, `tfidf`, `word2vec`, `sentiment`, `textclass`, `topicmodel`, `summarizer`, `ner`, `pos_tagger`, `spellcheck`, `stemmer`, `languagedetect`, `readability`, `regex2`, `stringdist`
-- **Developer tools** (22): `semverparse`, `semvercmp`, `semvervalid`, `alphacheck`, `sha512`, `hmac`, `pbkdf2`, `enreference`, `matlabcompat`, `migrationlint`, `examplegallery`, `changeloggen`, `versionbump`, `wheelbuild`, `installscriptgen`, `errcatalog`, `fuzzyhelp`, `doclint`, `apistability`, `deprecations`, `releasechecklist`, `doccoverage`
 - **Time and place** (7): `geodist`, `geodest`, `sunpos`, `gispoints`, `mapproj`, `revgeocode`, `planetpos`
 - **Statistical quality control** (1): `mcusum`
 - **Machine learning** (42): `fitcdiscr`, `predictDiscr`, `fitcensemble`, `predictEnsemble`, `fitcsvm`, `predictSVM`, `fitcgp`, `predictGP`, `fitcnb`, `predictNB`, `fitgmdist`, `posteriorGMM`, `clusterGMM`, `pdfGMM`, `tsne`, `hdbscan`, `spectralcluster`, `fitrlinear`, `fitrtree`, `predictRTree`, `cvpartition`, `cvTraining`, `cvTest`, `confusionmat`, `perfcurve`, `fitnet`, `predictNet`, `qlearning`, `dqn`, `policygradient`, `actorcritic`, `ppo`, `mcts`, `bandit`, `bayesopt`, `hyperparam`, `automl`, `featureeng`, `imbalanced`, `anomaly2`, `recommender`, `matrixfactor`
@@ -57,7 +57,7 @@ Taraz is a MATLAB successor for industrial engineering. This reference is genera
 - **Energy and environment** (16): `powerflow`, `dcopf`, `unitcommitment`, `economicdispatch`, `batteryarbitrage`, `solarpv`, `windturbine`, `hydroreservoir`, `carbonfootprint`, `lca`, `emissionstrading`, `hardycross`, `gaussplume`, `degreedays`, `renewableforecast`, `frequencyresponse`
 - **Health and epidemiology** (17): `sirsim`, `seirsim`, `r0est`, `nowcast`, `doseresponse`, `pk1comp`, `pk2comp`, `trialpower`, `metaanalysis`, `rocdiag`, `bedqueue`, `vaccinopt`, `qalyicer`, `markovcea`, `farrington`, `wastewater`, `lifetable`
 - **Sports and games** (15): `elorating`, `glicko2`, `trueskill`, `bracket`, `roundrobin`, `leaguetable`, `poissongoals`, `plusminus`, `draftopt`, `mixednash`, `auctionformats`, `pokerequity`, `chessengine`, `sudoku`, `maze`
-- **Testing and verification** (15): `propcheck`, `covfuzz`, `difftest`, `muttest`, `symexec`, `satsolve`, `ctlcheck`, `invinfer`, `contractcheck`, `snaptest`, `goldenmaster`, `chaostest`, `loadtest`, `boundarygen`, `branchcov`
+- **Testing and verification** (24): `propcheck`, `covfuzz`, `difftest`, `muttest`, `symexec`, `satsolve`, `ctlcheck`, `invinfer`, `contractcheck`, `snaptest`, `goldenmaster`, `chaostest`, `loadtest`, `boundarygen`, `branchcov`, `orscriptsuite`, `statscriptsuite`, `ctrlscriptsuite`, `iescriptsuite`, `compatcorpus`, `perfregress`, `memregress`, `startuptime`, `bigmatstress`
 
 ## Matrices and numbers
 
@@ -24119,6 +24119,782 @@ Persian description (original help):
 
 > خلاصهٔ نتیجهٔ runtests: شمار کل و گذشت و شکست و ناتمام، نرخ گذشت، زمان کل و نام تست‌های شکست‌خورده و ناتمام؛ خروجی دوم گزارش متنی است.
 
+## Developer tools
+
+### `releasecertificate`
+
+`releasecertificate` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = releasecertificate(version, artifactSha256, testPassPct, date)
+```
+
+Example:
+
+```matlab
+[md, info] = releasecertificate('1.0.0-alpha.1', 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad', 100, '2026-12-22')
+```
+
+Persian description (original help):
+
+> گواهی انتشار با امضای درهم‌سازی: نسخهٔ معنایی و SHA-256 مصنوع و نرخ قبولی تست و تاریخ را در یک بار مفید متعارف می‌بندد و امضا SHA-256 همان رشته است تا هر کس از روی میدان‌های چاپ‌شده بازحسابش کند؛ حکم CERTIFIED نرخ قبولی دست‌کم ۹۹ می‌خواهد و پایین‌تر از آن سند صادقانه NOT CERTIFIED صادر می‌شود.
+
+### `semverparse`
+
+`semverparse` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+v = semverparse(version)
+```
+
+Example:
+
+```matlab
+v = semverparse('1.2.3-rc.1+build5')
+```
+
+Persian description (original help):
+
+> تجزیهٔ سخت‌گیرانهٔ نسخهٔ معنایی (SemVer 2.0) به ساختار major و minor و patch و prerelease و build و isPrerelease؛ قالب نادرست یا صفر پیشرو خطاست.
+
+### `semvercmp`
+
+`semvercmp` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+c = semvercmp(a, b)
+```
+
+Example:
+
+```matlab
+c = semvercmp('1.0.0-alpha', '1.0.0')
+```
+
+Persian description (original help):
+
+> مقایسهٔ تقدم دو نسخهٔ معنایی: ‎-1‎ اگر a پیش‌تر، 0 اگر هم‌تقدم و 1 اگر a پس‌تر باشد. پیش‌انتشار پیش از انتشار نهایی می‌آید و فرادادهٔ ساخت در تقدم بی‌اثر است.
+
+### `semvervalid`
+
+`semvervalid` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+ok = semvervalid(version)
+```
+
+Example:
+
+```matlab
+ok = semvervalid('2.0.0')
+```
+
+Persian description (original help):
+
+> درستی قالب نسخهٔ معنایی را بی‌خطا می‌سنجد و منطقی برمی‌گرداند؛ برای تجزیهٔ کامل semverparse را به کار ببر.
+
+### `alphacheck`
+
+`alphacheck` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+r = alphacheck()  یا  r = alphacheck('run', true)
+```
+
+Example:
+
+```matlab
+r = alphacheck()
+```
+
+Persian description (original help):
+
+> سنجش آمادگی انتشار آلفا: شمار ماژول‌های ext و فایل‌های تست و تابع‌های ثبت‌شده و مثال‌های help، کامل‌بودن متن راهنمای هر تابع (امضا، شرح، مثال) و حکم ready. با گزینهٔ 'run' هر مثال help واقعاً اجرا و گذر و شکستش شمرده می‌شود.
+
+### `sha512`
+
+`sha512` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+h = sha512(text)
+```
+
+Example:
+
+```matlab
+h = sha512('abc')
+```
+
+Persian description (original help):
+
+> هش SHA-512 متن (UTF-8) به صورت رشتهٔ هگز 128 نویسه‌ای.
+
+### `hmac`
+
+`hmac` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+h = hmac(key, msg, algo)
+```
+
+Example:
+
+```matlab
+h = hmac('key', 'message', 'sha256')
+```
+
+Persian description (original help):
+
+> کد احراز هویت پیام با کلید (RFC 2104)؛ algo پیش‌فرض 'sha256' و خروجی هگز است.
+
+### `pbkdf2`
+
+`pbkdf2` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+k = pbkdf2(password, salt, iterations, keyLen, algo)
+```
+
+Example:
+
+```matlab
+k = pbkdf2('password', 'salt', 100000, 32)
+```
+
+Persian description (original help):
+
+> اشتقاق کلید از گذرواژه (RFC 8018)؛ پیش‌فرض 100000 تکرار، کلید 32 بایتی و 'sha256'؛ خروجی هگز است.
+
+### `enreference`
+
+`enreference` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = enreference(names)
+```
+
+Example:
+
+```matlab
+[md, info] = enreference({'zeros', 'ones'})
+```
+
+Persian description (original help):
+
+> مرجع انگلیسی توابع را به صورت Markdown از BUILTIN_HELP می‌سازد: فهرست مطالب رده‌بندی‌شده، برای هر تابع جملهٔ خلاصهٔ انگلیسی، امضای فراخوانی و مثال اجراشدنی، و متن توضیح فارسی اصلی در بلوک برچسب‌خورده تا چیزی گم نشود. بی‌ورودی همهٔ توابع را می‌آورد؛ با نام یا فهرست نام‌ها همان زیرمجموعه را. فایل FUNCTIONS-en.md خروجی همین تابع است.
+
+### `matlabcompat`
+
+`matlabcompat` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[score, info] = matlabcompat(code)
+```
+
+Example:
+
+```matlab
+[score, info] = matlabcompat('x = zeros(3); y = mean(x);')
+```
+
+Persian description (original help):
+
+> سازگاری اسکریپت متلب با تراز را ایستا وارسی می‌کند: هر فراخوانی یا تابع داخلی تراز است، یا تابعی که خود اسکریپت تعریف کرده، یا ناشناخته؛ سازه‌های پشتیبانی‌نشده مانند classdef و parfor و syms و پل‌های COM و Java و Python و Simulink نیز پرچم می‌خورند. توضیح‌ها و رشته‌ها پیش از اسکن خنثی می‌شوند تا فراخوانی خیالی نسازند. امتیاز درصد فراخوانی‌های شناخته‌شده منهای ده نمره به ازای هر گونه سازهٔ پشتیبانی‌نشده است.
+
+### `migrationlint`
+
+`migrationlint` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[nIssues, info] = migrationlint(code)
+```
+
+Example:
+
+```matlab
+[nIssues, info] = migrationlint('eval(x); clear all;')
+```
+
+Persian description (original help):
+
+> لینت مهاجرت کد متلب به تراز: فراخوانی‌های eval و str2num، توابع تاریخ قدیمی، clear all، global، مقایسهٔ برابری با '' و NaN، feval رشته‌ای، input تعاملی، توابع رشته‌ای منسوخ و خاموش‌کردن همهٔ هشدارها. هر یافته شناسهٔ قاعده، شمارهٔ خط، شدت و درمان فارسی دارد و امتیاز از صد با کسر ۱۵ و ۸ و ۳ به ازای شدت بالا و میانی و پایین به دست می‌آید. توضیح‌ها قاعده‌ای را برنمی‌انگیزند.
+
+### `examplegallery`
+
+`examplegallery` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[passed, info] = examplegallery(names)
+```
+
+Example:
+
+```matlab
+[passed, info] = examplegallery({'zeros', 'ones'})
+```
+
+Persian description (original help):
+
+> مثال راهنمای هر تابع نام‌برده را در مفسر تازه اجرا می‌کند و وضعیت هر یک را گزارش می‌دهد: passed یا failed یا unknown یا no-example، با خط نخست خطا. این اثبات اجراشدنی است که مثال‌های مستندات هنوز کار می‌کنند؛ هر اجرا حداکثر ۵۰ نام می‌گیرد تا کران‌دار بماند.
+
+### `changeloggen`
+
+`changeloggen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = changeloggen(entries, version, date)
+```
+
+Example:
+
+```matlab
+[md, info] = changeloggen({'feat: add solver', 'fix: crash'}, '1.62.0', '2026-12-22')
+```
+
+Persian description (original help):
+
+> دفتر تغییرات یک انتشار را به قالب Keep a Changelog می‌سازد: ورودی‌های پیشونددار feat و fix و change و remove و deprecate و security و docs و breaking در بخش‌های ثابت و به ترتیب ورودی می‌نشینند و ورودی بی‌پیشوند در Changed می‌رود؛ نشانهٔ ! پس از پیشوند تغییر شکننده است. نسخه معنایی و تاریخ، اگر بیاید، تاریخ واقعی YYYY-MM-DD است.
+
+### `versionbump`
+
+`versionbump` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[newVersion, info] = versionbump(version, kind, step)
+```
+
+Example:
+
+```matlab
+[newVersion, info] = versionbump('1.61.0', 'minor')
+```
+
+Persian description (original help):
+
+> نسخهٔ معنایی را افزایش می‌دهد: major و minor و patch با گام اختیاری مثبت، prerelease که شناسهٔ عددی پایانی را بالا می‌برد (alpha.1 به alpha.2 و نسخهٔ بی‌پیش‌انتشار alpha.1 می‌گیرد) و release که پیش‌انتشار و فرادادهٔ ساخت را می‌زداید. فرادادهٔ ساخت در هیچ افزایشی نمی‌ماند.
+
+### `wheelbuild`
+
+`wheelbuild` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bytes, info] = wheelbuild(name, version, files)
+```
+
+Example:
+
+```matlab
+[bytes, info] = wheelbuild('taraz', '1.0.0', {'taraz/__init__.py=VERSION = 1'})
+```
+
+Persian description (original help):
+
+> بستهٔ wheel واقعی و قطعی پایتون خالص را در حافظه می‌سازد: فایل‌های کاربر به صورت path=content به‌همراه METADATA و WHEEL و RECORD که چکیده‌های sha256 آن با محتوای آرشیو راستی‌آزمایی می‌شوند. ورودی‌های ذخیره‌ای با مبدأ زمانی ۱۹۸۰، ورودی یکسان را به بایت یکسان می‌رسانند. خروجی بایت‌های wheel به صورت بردار عددی و نام فایل و sha256 کل آرشیو است.
+
+### `installscriptgen`
+
+`installscriptgen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[script, info] = installscriptgen(name, version, kind, command)
+```
+
+Example:
+
+```matlab
+[script, info] = installscriptgen('taraz', '1.61.0', 'sh')
+```
+
+Persian description (original help):
+
+> اسکریپت نصب نسخهٔ سنجاق‌شده برای sh یا PowerShell یا cmd می‌سازد: وارسی حضور مفسر، نصب دقیق name==version با pip، راستی‌آزمایی با pip show و آزمون دود --version فرمان نصب‌شده. نام و نسخه و فرمان با مجموعه‌نویسهٔ سخت‌گیرانه اعتبارسنجی می‌شوند تا تزریق پوسته‌ای در اسکریپت سوار نشود.
+
+### `errcatalog`
+
+`errcatalog` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[text, info] = errcatalog(query)
+```
+
+Example:
+
+```matlab
+[text, info] = errcatalog('index')
+```
+
+Persian description (original help):
+
+> فهرست دوازده خانوادهٔ خطایی است که کاربر تراز و متلب واقعاً می‌بیند: اندیس، ابعاد، ناشناخته، شمار ورودی، گونه، نگارش، فایل، تکینی، هم‌گرایی، دسترسی، حافظه و کدگذاری؛ هر یک با شناسهٔ متلب، علت فارسی و درمان فارسی. جست‌وجو با کلید یا شناسهٔ متلب یا زیررشته است و بی‌ورودی کل فهرست می‌آید.
+
+### `fuzzyhelp`
+
+`fuzzyhelp` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[names, info] = fuzzyhelp(query, k)
+```
+
+Example:
+
+```matlab
+[names, info] = fuzzyhelp('zero', 3)
+```
+
+Persian description (original help):
+
+> جست‌وجوی فازی در نام همهٔ توابع داخلی: تطابق دقیق ۱۰۰، پیشوند ۹۰ منهای اختلاف طول، زیررشته ۷۵، زیردنباله ۶۰ و در غیر این صورت شباهت لونشتاین؛ تساوی‌ها الفبایی شکسته می‌شوند تا نتیجه کاملاً قطعی باشد. موتور «منظورت این بود؟» برای نام اشتباه تایپ‌شده است.
+
+### `doclint`
+
+`doclint` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[score, info] = doclint(text)
+```
+
+Example:
+
+```matlab
+[score, info] = doclint('zeros')
+```
+
+Persian description (original help):
+
+> لینت مستندات بر قالب سه‌بخشی خانه: خط امضا، توضیح و خط مثال اجراشدنی. شناسهٔ یگانه‌ای که نام تابع داخلی باشد راهنمای ثبت‌شدهٔ همان تابع را می‌سنجد و هر متن دیگر عیناً سنجیده می‌شود تا پیش‌نویس پیش از ثبت وارسی شود. امتیاز از صد با کسر هر یافته به دست می‌آید.
+
+### `apistability`
+
+`apistability` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bump, info] = apistability(oldNames, newNames)
+```
+
+Example:
+
+```matlab
+[bump, info] = apistability({'a', 'b', 'c'}, {'a', 'b', 'd'})
+```
+
+Persian description (original help):
+
+> پایداری API را با سنجش دو فهرست نام عمومی وارسی می‌کند: نام حذف‌شده تغییر شکننده و افزایش major، نام افزوده‌شده ویژگی تازه و افزایش minor و هیچ‌کدام patch است. مجموعه‌های دقیق حذف‌شده و افزوده‌شده و مانده و امتیاز پایداری، سهم مانده از سطح قدیمی، گزارش می‌شوند.
+
+### `deprecations`
+
+`deprecations` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[msg, info] = deprecations(op, ...)
+```
+
+Example:
+
+```matlab
+deprecations('reset'); [msg, info] = deprecations('add', 'oldfn', '1.60.0', '2.0.0', 'newfn')
+```
+
+Persian description (original help):
+
+> مدیر منسوخ‌سازی نشست: add با نام و since و removeIn و جایگزین اختیاری ثبت می‌کند، check وضعیت نام را در نسخهٔ کنونی می‌گوید (active یا deprecated یا removed یا unknown) و list و remove و reset ثبت را اداره می‌کنند. removeIn باید پس از since باشد تا دست‌کم یک انتشار هشدار به کاربر داده شود.
+
+### `releasechecklist`
+
+`releasechecklist` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[pct, info] = releasechecklist(doneKeys)
+```
+
+Example:
+
+```matlab
+[pct, info] = releasechecklist({'tests', 'docs', 'changelog'})
+```
+
+Persian description (original help):
+
+> اعتبارسنج چک‌لیست انتشار: با یک ورودی می‌گوید کدام یک از دوازده مورد متعارف انتشار (تست، مستندات، دفتر تغییرات، نسخه، wheel، نصب، پروانه، README، مثال‌ها، سازگاری، پشتیبان و برچسب) انجام شده و چه مانده است؛ با دو ورودی فهرست سفارشی را با نقاب صفر و یک می‌سنجد. آماده یعنی همه انجام شده، نه درصد گرد‌شده.
+
+### `doccoverage`
+
+`doccoverage` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[pct, info] = doccoverage(names)
+```
+
+Example:
+
+```matlab
+[pct, info] = doccoverage({'zeros', 'ones'})
+```
+
+Persian description (original help):
+
+> گزارش پوشش مستندات ثبت راهنما یا زیرمجموعهٔ نام‌برده: سهم دارای مثال اجراشدنی، سهم دارای امضای فراخوانی، سهم قالب کامل سه‌بخشی، میانگین طول توضیح، نام‌های بی‌مثال و پوشش مثال هر رده. بی‌ورودی همهٔ توابع سنجیده می‌شوند.
+
+### `oneclickinstall`
+
+`oneclickinstall` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sh, info] = oneclickinstall(name, version, sha256)
+```
+
+Example:
+
+```matlab
+[sh, info] = oneclickinstall('taraz', '1.61.0')
+```
+
+Persian description (original help):
+
+> بستهٔ نصب یک‌کلیکهٔ انتشار سنجاق‌شده را برای هر دو پوسته می‌سازد: اسکریپت sh در خروجی نخست و PowerShell در info.ps1. هر دو دروازهٔ پایتون ۳٫۱۰ به بالا، محیط مجازی جدا و بازاستفاده‌شونده در اجرای دوباره، به‌روزرسانی pip، نصب دقیق نسخه و آزمون دود --version دارند و با sha256 اختیاری نصب با درهم‌سازی سنجاق می‌شود. نام و نسخه و درهم‌سازی سخت‌گیرانه اعتبارسنجی می‌شوند تا تزریق پوسته‌ای سوار نشود.
+
+### `sdistbuild`
+
+`sdistbuild` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bytes, info] = sdistbuild(name, version, files)
+```
+
+Example:
+
+```matlab
+[bytes, info] = sdistbuild('taraz', '1.61.0', {'mr.py=# taraz'})
+```
+
+Persian description (original help):
+
+> بستهٔ منبع sdist واقعی و قطعی با قالب tar.gz را در حافظه می‌سازد: فایل‌های path=content زیر ریشهٔ name-version می‌نشینند و PKG-INFO و pyproject.toml اگر نباشند ساخته می‌شوند. عضوهای tar مرتب با uid و gid صفر و زمان صفر و سربرگ gzip با mtime صفر است، پس ورودی یکسان بایت یکسان می‌دهد. خروجی بایت‌ها و نام فایل و sha256 است.
+
+### `pypimetacheck`
+
+`pypimetacheck` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[score, info] = pypimetacheck(lines)
+```
+
+Example:
+
+```matlab
+[score, info] = pypimetacheck({'Name: taraz', 'Version: 1.61.0', 'Summary: Taraz'})
+```
+
+Persian description (original help):
+
+> فرادادهٔ بسته را چنان که PyPI می‌سنجد وارسی می‌کند: خط‌های Key: Value با نام و نسخه و خلاصهٔ واجب، نسخهٔ PEP 440، طول خلاصه، قید Requires-Python، قالب دسته‌بند Trove، فهرست سفید نوع محتوا، قالب Project-URL، رایانامه‌های تماس و تکرار میدان تکین. امتیاز از صد آغاز می‌شود و هر کاستی وزن ثابت خود را کم می‌کند؛ ok یعنی هیچ کاستی نیست.
+
+### `entrypointgen`
+
+`entrypointgen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[text, info] = entrypointgen(specs)
+```
+
+Example:
+
+```matlab
+[text, info] = entrypointgen({'taraz=mr:console_main'})
+```
+
+Persian description (original help):
+
+> مشخصه‌های command=module:function را به متن دقیق entry_points.txt که wheel حمل می‌کند و برش همتای [project.scripts] در pyproject بدل می‌کند. نام فرمان و مسیر نقطه‌ای ماژول و نام تابع شناسه‌وار اعتبارسنجی و فرمان تکراری رد می‌شود و ورودی‌ها بر نام فرمان مرتب می‌شوند.
+
+### `selftestcmd`
+
+`selftestcmd` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[passed, info] = selftestcmd(level)
+```
+
+Example:
+
+```matlab
+[passed, info] = selftestcmd('quick')
+```
+
+Persian description (original help):
+
+> فرمان خودآزمایی درون‌ساخته: وارسی‌های عددی قطعی را بر پاسخ‌های دست‌حساب می‌سنجد؛ حل دستگاه خطی، رفت‌وبرگشت FFT، مقادیر ویژه، مرتب‌سازی، ضرب ماتریسی و حضور توابع پایه در ثبت. سطح quick سه وارسی نخست و full هر شش را می‌راند و passed تنها وقتی یک است که همهٔ مانده‌ها زیر 1e-9 باشند. ماندهٔ هر وارسی جدا گزارش می‌شود.
+
+### `doctorcheck`
+
+`doctorcheck` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[score, info] = doctorcheck(modules)
+```
+
+Example:
+
+```matlab
+[score, info] = doctorcheck({'numpy', 'scipy'})
+```
+
+Persian description (original help):
+
+> تشخیص‌گر محیط اجرا: پایتون ۳٫۱۰ به بالا، حضور numpy و scipy با نسخه‌شان، نوشتنی‌بودن پوشهٔ موقت و هر ماژول اضافی نام‌برده. ماژول گمشده خطا نیست، وارسی مردود است؛ کار doctor همین است. امتیاز صد برابر سهم وارسی‌های گذشته است و هر وارسی با جزئیاتش گزارش می‌شود.
+
+### `updatecheck`
+
+`updatecheck` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[available, info] = updatecheck(current, candidates)
+```
+
+Example:
+
+```matlab
+[available, info] = updatecheck('1.61.0', {'1.61.1', '1.62.0a1'})
+```
+
+Persian description (original help):
+
+> نسخهٔ نصب‌شده را با نامزدهای انتشار بر ترتیب PEP 440 می‌سنجد: epoch و چندتایی انتشار و پیش‌انتشارهای a و b و rc و پسوندهای post و dev. تازه‌ترین نامزد، تازه‌ترین پایدار، بودن به‌روزرسانی و گونهٔ آن (major یا minor یا patch) گزارش می‌شود. پیش‌انتشار به‌روزرسانی شمرده نمی‌شود مگر ورودی سوم prerelease باشد.
+
+### `uninstallplan`
+
+`uninstallplan` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[plan, info] = uninstallplan(name, record)
+```
+
+Example:
+
+```matlab
+[plan, info] = uninstallplan('taraz', {'taraz/mr.py,sha256=abc,100', 'config/taraz.toml,sha256=def,20'})
+```
+
+Persian description (original help):
+
+> برنامهٔ حذف نصب تمیز را از خط‌های RECORD نصب‌شده (path,sha256=...,size) یا مسیر ساده می‌سازد: فایل‌های بسته و dist-info و __pycache__ ژرف‌ترین‌نخست حذف می‌شوند و پیکربندی و دادهٔ کاربر و مسیرهای بیرون از پیشوند و فایل‌های مشترک با دلیل گفته‌شده نگه داشته می‌شوند. بایت‌های آزادشده و فرمان pip گزارش می‌شود.
+
+### `portablezip`
+
+`portablezip` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bytes, info] = portablezip(name, version, files)
+```
+
+Example:
+
+```matlab
+[bytes, info] = portablezip('taraz', '1.61.0', {'taraz/__init__.py=VERSION = 1'})
+```
+
+Persian description (original help):
+
+> بستهٔ قابل‌حمل zip قطعی می‌سازد: فایل‌های path=content زیر ریشهٔ name-version به‌همراه راه‌اندازهای run.sh اجرایی و run.bat و README-PORTABLE.txt و MANIFEST.sha256 که همهٔ ورودی‌های دیگر را پوشش می‌دهد. ورودی‌ها با مبدأ زمانی ۱۹۸۰ ذخیره می‌شوند تا ورودی یکسان بایت یکسان دهد؛ در مقصد نصب لازم نیست، گشودن و اجرا بس است.
+
+### `releasemanifest`
+
+`releasemanifest` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[manifest, info] = releasemanifest(files, root)
+```
+
+Example:
+
+```matlab
+[manifest, info] = releasemanifest({'taraz-1.61.0.tar.gz=abc', 'taraz-1.61.0-py3-none-any.whl=def'})
+```
+
+Persian description (original help):
+
+> مانیفست انتشار را از فایل‌های path=content با درهم‌سازی هر فایل می‌سازد: خط‌های مرتب sha256 و اندازه و مسیر، به‌همراه ریشهٔ مرکل روی چکیده‌ها؛ برگ‌ها چکیدهٔ خام به ترتیب مسیرند، والد sha256 چسبیدهٔ دو فرزند است و برگ تنها تکثیر می‌شود. ریشهٔ مورد انتظار اختیاری وارسی و در matches گزارش می‌شود تا دست‌کاری هر فایل آشکار شود.
+
+### `errhelpaudit`
+
+`errhelpaudit` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[score, info] = errhelpaudit(names)
+```
+
+Example:
+
+```matlab
+[score, info] = errhelpaudit({'zeros', 'ones'})
+```
+
+Persian description (original help):
+
+> ممیزی پیام‌های خطا و کامل‌بودن help در یک امتیاز: هر تابع ثبت‌شده (یا زیرمجموعهٔ نام‌برده) برای خط امضای نام‌برندهٔ تابع، توضیح دست‌کم ده نویسه و خط مثالی که واقعاً همان تابع را فرا می‌خواند وارسی می‌شود (قالب کامل سه‌بخشی) و شش اسکریپت شکسته اجرا می‌شود تا پیام خطای هر یک ناتهی و فارسی باشد. امتیاز 0.7 برابر سهم سه‌بخشی به‌علاوهٔ 0.3 برابر سهم خطای فارسی است و info همهٔ سهم‌ها، نام‌های بی‌مثال و متن پیام‌ها را دارد.
+
+### `releasenotesgen`
+
+`releasenotesgen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = releasenotesgen(entries, version, date)
+```
+
+Example:
+
+```matlab
+[md, info] = releasenotesgen({'highlight: solver', 'fix: crash'}, '1.0.0-alpha.1', '2026-12-22')
+```
+
+Persian description (original help):
+
+> یادداشت انتشار کاربرمحور نسخهٔ آلفا را می‌سازد: هر ورودی پیشوند highlight یا feature یا fix یا breaking یا upgrade یا note دارد و در بخش فارسی خودش می‌نشیند؛ نسخهٔ alpha یا beta هشدار پیش‌نمایش می‌گیرد و هر breaking یا upgrade پرچم upgradeRequired را برمی‌افرازد. دست‌کم یک highlight یا feature واجب است و زمان خواندن با نرخ ۲۰۰ واژه در دقیقه برآورد می‌شود.
+
+### `alphagate`
+
+`alphagate` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[verdict, info] = alphagate(metrics, thresholds)
+```
+
+Example:
+
+```matlab
+[verdict, info] = alphagate([100 85 95 0 1 97 2 0.05])
+```
+
+Persian description (original help):
+
+> دروازهٔ انتشار آلفا: هشت سنجهٔ [testPassPct, coveragePct, docCoveragePct, openCritical, openHigh, compatPct, perfRegressionPct, crashRatePct] با آستانه‌های پیش‌فرض [98, 80, 90, 0, 2, 95, 5, 0.1] سنجیده می‌شوند؛ نرخ‌ها کف و اشکال‌ها و پس‌رفت و کرش سقف دارند. حکم GO فقط وقتی است که هر هشت دروازه بگذرند و امتیاز سهم سادهٔ دروازه‌های گذشته است.
+
+### `knownlimitsgen`
+
+`knownlimitsgen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = knownlimitsgen(entries)
+```
+
+Example:
+
+```matlab
+[md, info] = knownlimitsgen({'solver|high|no sparse LU|use dense', 'plot|low|no 3D view|-'})
+```
+
+Persian description (original help):
+
+> سند محدودیت‌های شناخته‌شده را می‌سازد: هر ورودی قالب 'area|severity|description|workaround' دارد و شدت یکی از low و medium و high و critical است؛ جدول از بحرانی‌ترین محدودیت آغاز می‌شود و راه‌حل موقتِ '-' یا 'none' بی‌راه‌حل شمرده می‌شود. شرح تکراری رد می‌شود.
+
+### `roadmapgen`
+
+`roadmapgen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = roadmapgen(items)
+```
+
+Example:
+
+```matlab
+[md, info] = roadmapgen({'991|release notes|done|1.0.0', '1000|certificate|planned|1.0.0'})
+```
+
+Persian description (original help):
+
+> نقشهٔ راه را می‌سازد: هر مورد قالب 'phase|title|status|targetVersion' دارد و وضعیت یکی از done و in-progress و planned و blocked است؛ ترتیب بر پایهٔ نسخهٔ هدف عددی است (1.10 پس از 1.9) و سپس شمارهٔ فاز. پیشرفت سهم سادهٔ انجام‌شده‌هاست و نقطهٔ عطف بعدی نخستین مورد ناتمام در همان ترتیب است.
+
+### `contribguidegen`
+
+`contribguidegen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = contribguidegen(project, testCommand, styleGuide)
+```
+
+Example:
+
+```matlab
+[md, info] = contribguidegen('Taraz', 'python3 -m pytest -q')
+```
+
+Persian description (original help):
+
+> راهنمای مشارکت را با شش بخش ثابت (راه‌اندازی، گردش کار، تست‌ها، سبک کد، پیام‌های کامیت و چک‌لیست درخواست ادغام با شش مورد) پیرامون نام پروژه و فرمان تست خودش می‌سازد؛ فرمان عیناً در بلوک کد می‌نشیند و خط تازه یا بک‌تیک در آن رد می‌شود تا سند نشکند. راهنمای سبک پیش‌فرض PEP 8 است.
+
+### `licenseaudit`
+
+`licenseaudit` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = licenseaudit(entries)
+```
+
+Example:
+
+```matlab
+[md, info] = licenseaudit({'numpy|BSD-3-Clause|runtime', 'scipy|BSD-3-Clause|runtime'})
+```
+
+Persian description (original help):
+
+> ممیزی مجوز وابستگی‌ها: هر ورودی قالب 'package|license|usage' دارد و کاربرد runtime یا dev یا optional است؛ مجوزها در رده‌های permissive و weak-copyleft و strong-copyleft و unknown می‌نشینند. مجوز قوی یا ناشناخته در runtime انتشار آزاد را مسدود می‌کند و در dev فقط هشدار است؛ امتیاز خطر جمع وزنی منتشرشده با سقف ۱۰۰ است.
+
+### `codesecurityscan`
+
+`codesecurityscan` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[score, info] = codesecurityscan(lines)
+```
+
+Example:
+
+```matlab
+[score, info] = codesecurityscan({'x = 1', 'y = x + 2'})
+```
+
+Persian description (original help):
+
+> پویش امنیتی ایستای کد، خط‌به‌خط و بدون اجرا: eval و exec و اجرای پوسته و pickle و yaml.load ناامن و راز سخت‌کدشده و قالب‌بندی رشته‌ای SQL و هش ضعیف و except برهنه و تصادف پیش‌بینی‌پذیر را با شمارهٔ خط و شدت گزارش می‌کند؛ خط‌های توضیح نادیده گرفته می‌شوند و امتیاز از ۱۰۰ با وزن شدت کم می‌شود.
+
+### `dependencyaudit`
+
+`dependencyaudit` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[md, info] = dependencyaudit(entries)
+```
+
+Example:
+
+```matlab
+[md, info] = dependencyaudit({'numpy|1.26.0|2.0.0|0', 'scipy|1.11.0|1.11.0|0'})
+```
+
+Persian description (original help):
+
+> ممیزی تازگی وابستگی‌ها: هر ورودی قالب 'name|current|latest' یا با شمار آسیب‌پذیری شناخته‌شده در ستون چهارم است؛ نسخه‌ها عددی سنجیده می‌شوند و پیش‌انتشار زیر انتشار خودش است. گونهٔ به‌روزرسانی (major و minor و patch) و آسیب‌پذیری‌ها امتیاز خطر منتشرشده با سقف ۱۰۰ را می‌سازند و نسخهٔ جلوتر از تازه‌ترین پنهان نمی‌شود.
+
+### `finalsmokesuite`
+
+`finalsmokesuite` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[passed, info] = finalsmokesuite(toleranceScale)
+```
+
+Example:
+
+```matlab
+[passed, info] = finalsmokesuite()
+```
+
+Persian description (original help):
+
+> مجموعه آزمون دود نهایی: ده وارسی قطعی درون‌پردازشی (حل خطی، بازسازی ویژه‌مقدار، پارسوال FFT، انتگرال سینوس، مرتب‌سازی، بردار شناخته‌شدهٔ SHA-256، رفت‌وبرگشت JSON، میانگین RNG با بذر ثابت، درون‌یابی در گره و همانی وارون ماتریس) با خطای اندازه‌گرفته‌شده در برابر تلرانس هر یک؛ مقیاس اختیاری همهٔ تلرانس‌ها را ضرب می‌کند.
+
 ## Linear systems and control
 
 ### `stepinfo`
@@ -28218,404 +28994,6 @@ Example:
 Persian description (original help):
 
 > فاصلهٔ رشته با شش سنجه: levenshtein و damerau (دامراو-لونشتاین راستین با جابه‌جایی) و jaro و jarowinkler (تقویت پیشوند مشترک) و hamming و lcs؛ همیشه هر دو dist و sim برمی‌گردد و دو cellstr ماتریس فاصلهٔ زوجی می‌سازند. گزینهٔ 'ignorecase' بزرگی حروف را نادیده می‌گیرد.
-
-## Developer tools
-
-### `semverparse`
-
-`semverparse` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-v = semverparse(version)
-```
-
-Example:
-
-```matlab
-v = semverparse('1.2.3-rc.1+build5')
-```
-
-Persian description (original help):
-
-> تجزیهٔ سخت‌گیرانهٔ نسخهٔ معنایی (SemVer 2.0) به ساختار major و minor و patch و prerelease و build و isPrerelease؛ قالب نادرست یا صفر پیشرو خطاست.
-
-### `semvercmp`
-
-`semvercmp` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-c = semvercmp(a, b)
-```
-
-Example:
-
-```matlab
-c = semvercmp('1.0.0-alpha', '1.0.0')
-```
-
-Persian description (original help):
-
-> مقایسهٔ تقدم دو نسخهٔ معنایی: ‎-1‎ اگر a پیش‌تر، 0 اگر هم‌تقدم و 1 اگر a پس‌تر باشد. پیش‌انتشار پیش از انتشار نهایی می‌آید و فرادادهٔ ساخت در تقدم بی‌اثر است.
-
-### `semvervalid`
-
-`semvervalid` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-ok = semvervalid(version)
-```
-
-Example:
-
-```matlab
-ok = semvervalid('2.0.0')
-```
-
-Persian description (original help):
-
-> درستی قالب نسخهٔ معنایی را بی‌خطا می‌سنجد و منطقی برمی‌گرداند؛ برای تجزیهٔ کامل semverparse را به کار ببر.
-
-### `alphacheck`
-
-`alphacheck` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-r = alphacheck()  یا  r = alphacheck('run', true)
-```
-
-Example:
-
-```matlab
-r = alphacheck()
-```
-
-Persian description (original help):
-
-> سنجش آمادگی انتشار آلفا: شمار ماژول‌های ext و فایل‌های تست و تابع‌های ثبت‌شده و مثال‌های help، کامل‌بودن متن راهنمای هر تابع (امضا، شرح، مثال) و حکم ready. با گزینهٔ 'run' هر مثال help واقعاً اجرا و گذر و شکستش شمرده می‌شود.
-
-### `sha512`
-
-`sha512` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-h = sha512(text)
-```
-
-Example:
-
-```matlab
-h = sha512('abc')
-```
-
-Persian description (original help):
-
-> هش SHA-512 متن (UTF-8) به صورت رشتهٔ هگز 128 نویسه‌ای.
-
-### `hmac`
-
-`hmac` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-h = hmac(key, msg, algo)
-```
-
-Example:
-
-```matlab
-h = hmac('key', 'message', 'sha256')
-```
-
-Persian description (original help):
-
-> کد احراز هویت پیام با کلید (RFC 2104)؛ algo پیش‌فرض 'sha256' و خروجی هگز است.
-
-### `pbkdf2`
-
-`pbkdf2` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-k = pbkdf2(password, salt, iterations, keyLen, algo)
-```
-
-Example:
-
-```matlab
-k = pbkdf2('password', 'salt', 100000, 32)
-```
-
-Persian description (original help):
-
-> اشتقاق کلید از گذرواژه (RFC 8018)؛ پیش‌فرض 100000 تکرار، کلید 32 بایتی و 'sha256'؛ خروجی هگز است.
-
-### `enreference`
-
-`enreference` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[md, info] = enreference(names)
-```
-
-Example:
-
-```matlab
-[md, info] = enreference({'zeros', 'ones'})
-```
-
-Persian description (original help):
-
-> مرجع انگلیسی توابع را به صورت Markdown از BUILTIN_HELP می‌سازد: فهرست مطالب رده‌بندی‌شده، برای هر تابع جملهٔ خلاصهٔ انگلیسی، امضای فراخوانی و مثال اجراشدنی، و متن توضیح فارسی اصلی در بلوک برچسب‌خورده تا چیزی گم نشود. بی‌ورودی همهٔ توابع را می‌آورد؛ با نام یا فهرست نام‌ها همان زیرمجموعه را. فایل FUNCTIONS-en.md خروجی همین تابع است.
-
-### `matlabcompat`
-
-`matlabcompat` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[score, info] = matlabcompat(code)
-```
-
-Example:
-
-```matlab
-[score, info] = matlabcompat('x = zeros(3); y = mean(x);')
-```
-
-Persian description (original help):
-
-> سازگاری اسکریپت متلب با تراز را ایستا وارسی می‌کند: هر فراخوانی یا تابع داخلی تراز است، یا تابعی که خود اسکریپت تعریف کرده، یا ناشناخته؛ سازه‌های پشتیبانی‌نشده مانند classdef و parfor و syms و پل‌های COM و Java و Python و Simulink نیز پرچم می‌خورند. توضیح‌ها و رشته‌ها پیش از اسکن خنثی می‌شوند تا فراخوانی خیالی نسازند. امتیاز درصد فراخوانی‌های شناخته‌شده منهای ده نمره به ازای هر گونه سازهٔ پشتیبانی‌نشده است.
-
-### `migrationlint`
-
-`migrationlint` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[nIssues, info] = migrationlint(code)
-```
-
-Example:
-
-```matlab
-[nIssues, info] = migrationlint('eval(x); clear all;')
-```
-
-Persian description (original help):
-
-> لینت مهاجرت کد متلب به تراز: فراخوانی‌های eval و str2num، توابع تاریخ قدیمی، clear all، global، مقایسهٔ برابری با '' و NaN، feval رشته‌ای، input تعاملی، توابع رشته‌ای منسوخ و خاموش‌کردن همهٔ هشدارها. هر یافته شناسهٔ قاعده، شمارهٔ خط، شدت و درمان فارسی دارد و امتیاز از صد با کسر ۱۵ و ۸ و ۳ به ازای شدت بالا و میانی و پایین به دست می‌آید. توضیح‌ها قاعده‌ای را برنمی‌انگیزند.
-
-### `examplegallery`
-
-`examplegallery` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[passed, info] = examplegallery(names)
-```
-
-Example:
-
-```matlab
-[passed, info] = examplegallery({'zeros', 'ones'})
-```
-
-Persian description (original help):
-
-> مثال راهنمای هر تابع نام‌برده را در مفسر تازه اجرا می‌کند و وضعیت هر یک را گزارش می‌دهد: passed یا failed یا unknown یا no-example، با خط نخست خطا. این اثبات اجراشدنی است که مثال‌های مستندات هنوز کار می‌کنند؛ هر اجرا حداکثر ۵۰ نام می‌گیرد تا کران‌دار بماند.
-
-### `changeloggen`
-
-`changeloggen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[md, info] = changeloggen(entries, version, date)
-```
-
-Example:
-
-```matlab
-[md, info] = changeloggen({'feat: add solver', 'fix: crash'}, '1.62.0', '2026-12-22')
-```
-
-Persian description (original help):
-
-> دفتر تغییرات یک انتشار را به قالب Keep a Changelog می‌سازد: ورودی‌های پیشونددار feat و fix و change و remove و deprecate و security و docs و breaking در بخش‌های ثابت و به ترتیب ورودی می‌نشینند و ورودی بی‌پیشوند در Changed می‌رود؛ نشانهٔ ! پس از پیشوند تغییر شکننده است. نسخه معنایی و تاریخ، اگر بیاید، تاریخ واقعی YYYY-MM-DD است.
-
-### `versionbump`
-
-`versionbump` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[newVersion, info] = versionbump(version, kind, step)
-```
-
-Example:
-
-```matlab
-[newVersion, info] = versionbump('1.61.0', 'minor')
-```
-
-Persian description (original help):
-
-> نسخهٔ معنایی را افزایش می‌دهد: major و minor و patch با گام اختیاری مثبت، prerelease که شناسهٔ عددی پایانی را بالا می‌برد (alpha.1 به alpha.2 و نسخهٔ بی‌پیش‌انتشار alpha.1 می‌گیرد) و release که پیش‌انتشار و فرادادهٔ ساخت را می‌زداید. فرادادهٔ ساخت در هیچ افزایشی نمی‌ماند.
-
-### `wheelbuild`
-
-`wheelbuild` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[bytes, info] = wheelbuild(name, version, files)
-```
-
-Example:
-
-```matlab
-[bytes, info] = wheelbuild('taraz', '1.0.0', {'taraz/__init__.py=VERSION = 1'})
-```
-
-Persian description (original help):
-
-> بستهٔ wheel واقعی و قطعی پایتون خالص را در حافظه می‌سازد: فایل‌های کاربر به صورت path=content به‌همراه METADATA و WHEEL و RECORD که چکیده‌های sha256 آن با محتوای آرشیو راستی‌آزمایی می‌شوند. ورودی‌های ذخیره‌ای با مبدأ زمانی ۱۹۸۰، ورودی یکسان را به بایت یکسان می‌رسانند. خروجی بایت‌های wheel به صورت بردار عددی و نام فایل و sha256 کل آرشیو است.
-
-### `installscriptgen`
-
-`installscriptgen` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[script, info] = installscriptgen(name, version, kind, command)
-```
-
-Example:
-
-```matlab
-[script, info] = installscriptgen('taraz', '1.61.0', 'sh')
-```
-
-Persian description (original help):
-
-> اسکریپت نصب نسخهٔ سنجاق‌شده برای sh یا PowerShell یا cmd می‌سازد: وارسی حضور مفسر، نصب دقیق name==version با pip، راستی‌آزمایی با pip show و آزمون دود --version فرمان نصب‌شده. نام و نسخه و فرمان با مجموعه‌نویسهٔ سخت‌گیرانه اعتبارسنجی می‌شوند تا تزریق پوسته‌ای در اسکریپت سوار نشود.
-
-### `errcatalog`
-
-`errcatalog` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[text, info] = errcatalog(query)
-```
-
-Example:
-
-```matlab
-[text, info] = errcatalog('index')
-```
-
-Persian description (original help):
-
-> فهرست دوازده خانوادهٔ خطایی است که کاربر تراز و متلب واقعاً می‌بیند: اندیس، ابعاد، ناشناخته، شمار ورودی، گونه، نگارش، فایل، تکینی، هم‌گرایی، دسترسی، حافظه و کدگذاری؛ هر یک با شناسهٔ متلب، علت فارسی و درمان فارسی. جست‌وجو با کلید یا شناسهٔ متلب یا زیررشته است و بی‌ورودی کل فهرست می‌آید.
-
-### `fuzzyhelp`
-
-`fuzzyhelp` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[names, info] = fuzzyhelp(query, k)
-```
-
-Example:
-
-```matlab
-[names, info] = fuzzyhelp('zero', 3)
-```
-
-Persian description (original help):
-
-> جست‌وجوی فازی در نام همهٔ توابع داخلی: تطابق دقیق ۱۰۰، پیشوند ۹۰ منهای اختلاف طول، زیررشته ۷۵، زیردنباله ۶۰ و در غیر این صورت شباهت لونشتاین؛ تساوی‌ها الفبایی شکسته می‌شوند تا نتیجه کاملاً قطعی باشد. موتور «منظورت این بود؟» برای نام اشتباه تایپ‌شده است.
-
-### `doclint`
-
-`doclint` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[score, info] = doclint(text)
-```
-
-Example:
-
-```matlab
-[score, info] = doclint('zeros')
-```
-
-Persian description (original help):
-
-> لینت مستندات بر قالب سه‌بخشی خانه: خط امضا، توضیح و خط مثال اجراشدنی. شناسهٔ یگانه‌ای که نام تابع داخلی باشد راهنمای ثبت‌شدهٔ همان تابع را می‌سنجد و هر متن دیگر عیناً سنجیده می‌شود تا پیش‌نویس پیش از ثبت وارسی شود. امتیاز از صد با کسر هر یافته به دست می‌آید.
-
-### `apistability`
-
-`apistability` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[bump, info] = apistability(oldNames, newNames)
-```
-
-Example:
-
-```matlab
-[bump, info] = apistability({'a', 'b', 'c'}, {'a', 'b', 'd'})
-```
-
-Persian description (original help):
-
-> پایداری API را با سنجش دو فهرست نام عمومی وارسی می‌کند: نام حذف‌شده تغییر شکننده و افزایش major، نام افزوده‌شده ویژگی تازه و افزایش minor و هیچ‌کدام patch است. مجموعه‌های دقیق حذف‌شده و افزوده‌شده و مانده و امتیاز پایداری، سهم مانده از سطح قدیمی، گزارش می‌شوند.
-
-### `deprecations`
-
-`deprecations` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[msg, info] = deprecations(op, ...)
-```
-
-Example:
-
-```matlab
-deprecations('reset'); [msg, info] = deprecations('add', 'oldfn', '1.60.0', '2.0.0', 'newfn')
-```
-
-Persian description (original help):
-
-> مدیر منسوخ‌سازی نشست: add با نام و since و removeIn و جایگزین اختیاری ثبت می‌کند، check وضعیت نام را در نسخهٔ کنونی می‌گوید (active یا deprecated یا removed یا unknown) و list و remove و reset ثبت را اداره می‌کنند. removeIn باید پس از since باشد تا دست‌کم یک انتشار هشدار به کاربر داده شود.
-
-### `releasechecklist`
-
-`releasechecklist` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[pct, info] = releasechecklist(doneKeys)
-```
-
-Example:
-
-```matlab
-[pct, info] = releasechecklist({'tests', 'docs', 'changelog'})
-```
-
-Persian description (original help):
-
-> اعتبارسنج چک‌لیست انتشار: با یک ورودی می‌گوید کدام یک از دوازده مورد متعارف انتشار (تست، مستندات، دفتر تغییرات، نسخه، wheel، نصب، پروانه، README، مثال‌ها، سازگاری، پشتیبان و برچسب) انجام شده و چه مانده است؛ با دو ورودی فهرست سفارشی را با نقاب صفر و یک می‌سنجد. آماده یعنی همه انجام شده، نه درصد گرد‌شده.
-
-### `doccoverage`
-
-`doccoverage` belongs to the Developer tools group. Its call form is shown below together with a worked, self-contained example.
-
-```matlab
-[pct, info] = doccoverage(names)
-```
-
-Example:
-
-```matlab
-[pct, info] = doccoverage({'zeros', 'ones'})
-```
-
-Persian description (original help):
-
-> گزارش پوشش مستندات ثبت راهنما یا زیرمجموعهٔ نام‌برده: سهم دارای مثال اجراشدنی، سهم دارای امضای فراخوانی، سهم قالب کامل سه‌بخشی، میانگین طول توضیح، نام‌های بی‌مثال و پوشش مثال هر رده. بی‌ورودی همهٔ توابع سنجیده می‌شوند.
 
 ## Time and place
 
@@ -33094,3 +33472,165 @@ Example:
 Persian description (original help):
 
 > تحلیل پوشش شاخه: program آرایهٔ سلولی رشته‌های دستور است (انتساب، 'if' و 'else' و 'end'، 'while' و 'end' و 'assert') و روی هر سطر ورودی X با ابزارگذاری اجرا می‌شود ــ متغیرها x1 تا xd یا نام‌های Inputs. پوشش شاخه (پیامدهای تصمیم گرفته‌شده از همهٔ سایت‌های if و while)، پوشش خط با شمارش اجرای هر خط، شاخه‌های ناپوشیده با شمارهٔ خط و MC/DC گزارش می‌شود: برای هر تصمیم مرکب، کدام شرط‌های اتمی با جفتی از اجراها که تنها در همان شرط فرق دارند اثر مستقلشان بر پیامد نشان داده شده است. شرط مرکب هر دو سو را ارزیابی می‌کند تا مقدار هر شرط اتمی ثبت شود.
+
+### `orscriptsuite`
+
+`orscriptsuite` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = orscriptsuite(tol)
+```
+
+Example:
+
+```matlab
+[ok, info] = orscriptsuite()
+```
+
+Persian description (original help):
+
+> مجموعهٔ اسکریپت درسی تحقیق در عملیات با پاسخ معلوم: هشت اسکریپت خودبسنده (برنامه‌ریزی خطی و رأس بهینه، کوله‌پشتی، کوتاه‌ترین مسیر، بیشینهٔ جریان، درخت پوشای کمینه، تخصیص و صف M/M/1) با مفسر واقعی اجرا و با پاسخ کتابی سنجیده می‌شود. ok یعنی همهٔ موارد درون tol نسبی‌اند (پیش‌فرض 1e-6) و info شمار قبولی، نرخ قبولی، بیشینهٔ خطا، نام و خطای هر مورد و مقدار موردانتظار و واقعی را دارد.
+
+### `statscriptsuite`
+
+`statscriptsuite` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = statscriptsuite(tol)
+```
+
+Example:
+
+```matlab
+[ok, info] = statscriptsuite()
+```
+
+Persian description (original help):
+
+> مجموعهٔ اسکریپت درسی آمار با پاسخ معلوم: ده اسکریپت خودبسنده (میانگین و واریانس و انحراف معیار، تابع توزیع و چندک نرمال، توزیع دوجمله‌ای و پواسون، همبستگی، چندک و میانه و رگرسیون خطی دقیق) با مفسر واقعی اجرا و با پاسخ معلوم سنجیده می‌شود. ok یعنی همهٔ موارد درون tol نسبی‌اند (پیش‌فرض 1e-6) و info شمار و نرخ قبولی، بیشینهٔ خطا، نام و خطای هر مورد و مقدار موردانتظار و واقعی را دارد.
+
+### `ctrlscriptsuite`
+
+`ctrlscriptsuite` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = ctrlscriptsuite(tol)
+```
+
+Example:
+
+```matlab
+[ok, info] = ctrlscriptsuite()
+```
+
+Persian description (original help):
+
+> مجموعهٔ اسکریپت درسی کنترل با پاسخ معلوم: نه اسکریپت خودبسنده (پاسخ پله و ضربهٔ مرتبهٔ یک و مقدار ماندگار، بهرهٔ DC، میرایی 1/(s^2+s+1)، قطب‌های ماتریس همراه، اندازه و فاز بود در w=1 و دترمینان کنترل‌پذیری) با مفسر واقعی اجرا و با پاسخ تحلیلی سنجیده می‌شود. ok یعنی همهٔ موارد درون tol نسبی‌اند (پیش‌فرض 1e-6) و info شمار و نرخ قبولی، بیشینهٔ خطا و جزئیات هر مورد را دارد.
+
+### `iescriptsuite`
+
+`iescriptsuite` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = iescriptsuite(tol)
+```
+
+Example:
+
+```matlab
+[ok, info] = iescriptsuite()
+```
+
+Persian description (original help):
+
+> مجموعهٔ اسکریپت درسی مهندسی صنایع با پاسخ معلوم: هشت اسکریپت خودبسنده (EOQ و EPQ، نقطهٔ سفارش با ذخیرهٔ اطمینان، OEE، زمان تاکت، نقطهٔ سربه‌سر، روزنامه‌فروش و قانون لیتل) با مفسر واقعی اجرا و با پاسخ کتابی سنجیده می‌شود. ok یعنی همهٔ موارد درون tol نسبی‌اند (پیش‌فرض 1e-6) و info شمار و نرخ قبولی، بیشینهٔ خطا، نام و خطای هر مورد و مقدار موردانتظار و واقعی را دارد.
+
+### `compatcorpus`
+
+`compatcorpus` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = compatcorpus(category)
+```
+
+Example:
+
+```matlab
+[ok, info] = compatcorpus('matrix')
+```
+
+Persian description (original help):
+
+> پیکرهٔ سازگاری متلب: چهارده قطعهٔ کوچک به سبک متلب در پنج ردهٔ matrix و syntax و data و function و text با مفسر واقعی اجرا و با مقداری که معنای متلب حکم می‌کند سنجیده می‌شود؛ ورودی اختیاری نام رده است و بی‌ورودی همهٔ پیکره اجرا می‌شود. ok یعنی همهٔ قطعه‌های برگزیده درست‌اند و info شمار و نرخ قبولی، نرخ هر رده و خطای هر مورد را دارد.
+
+### `perfregress`
+
+`perfregress` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = perfregress(baseline, threshold)
+```
+
+Example:
+
+```matlab
+[ok, info] = perfregress([1 1 1 1], 1.25)
+```
+
+Persian description (original help):
+
+> رگرسیون عملکرد: چهار بار کاری بسته (ضرب ماتریس 120×120، FFT با 8192 نقطه، مرتب‌سازی 20000 مقدار و اسکریپت برداری مفسر) هر یک سه بار زمان‌گیری و میانه نگه داشته می‌شود و هر بار چکسام خود را نیز وارسی می‌کند تا اجرای سریعِ نادرست نگذرد. با baseline چهار زمان میانهٔ ثانیه‌ای، نسبت‌ها گزارش و هر نسبت بالای threshold (پیش‌فرض 1.25) رگرسیون شمرده می‌شود؛ بی baseline، ok یعنی همهٔ چکسام‌ها درست‌اند.
+
+### `memregress`
+
+`memregress` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = memregress(baseline, threshold)
+```
+
+Example:
+
+```matlab
+[ok, info] = memregress([], 1.25)
+```
+
+Persian description (original help):
+
+> رگرسیون حافظه: چهار تخصیص بسته (200×200 و 100×1000 و 50×50×20 و حاصل ضرب ترانهادهٔ 1000×100) دوگونه سنجیده می‌شود: بایت نظری دقیق (شمار عنصر × 8 برای double) و اوج tracemalloc هنگام زنده‌بودن تخصیص. با baseline چهار شمار بایت، نسبت‌های نظری گزارش و هر نسبت بالای threshold (پیش‌فرض 1.25) رگرسیون شمرده می‌شود؛ بی baseline، ok یعنی اوج هر تخصیص بایت نظری‌اش را پوشانده است.
+
+### `startuptime`
+
+`startuptime` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = startuptime(repeats, budgetSec)
+```
+
+Example:
+
+```matlab
+[ok, info] = startuptime(1, 10)
+```
+
+Persian description (original help):
+
+> زمان آغازبه‌کار سرد راستین سنجیده می‌شود: زیرفرایند تازهٔ مفسر، کل ماژول تراز را با افزونه‌هایش وارد می‌کند و نسخه را چاپ می‌کند؛ repeats بار (1 تا 5، پیش‌فرض 3) با سقف زمانی سخت هر بار. کنارش هزینهٔ درون‌فرایندی اجرای اسکریپت بدیهی (میانهٔ پنج بار) گزارش می‌شود. ok یعنی میانهٔ آغاز سرد درون budgetSec (پیش‌فرض 10 ثانیه) است.
+
+### `bigmatstress`
+
+`bigmatstress` belongs to the Testing and verification group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ok, info] = bigmatstress(n, seed)
+```
+
+Example:
+
+```matlab
+[ok, info] = bigmatstress(80, 42)
+```
+
+Persian description (original help):
+
+> فشار ماتریس بزرگ: A = G + n*I ساخته می‌شود که G نرمال استاندارد از default_rng(seed) است (پیش‌فرض n=300 و seed=42 و n میان 10 و 1200)؛ سپس چکسام ضرب ماتریسی، حل دستگاه با بردار یک‌ها و مانده‌اش، مقادیر تکین حدی و برآورد عدد شرطی و مقادیر ویژهٔ حدی بخش متقارن زمان‌گیری و وارسی می‌شود. ok یعنی ماندهٔ حل نسبت به n ناچیز و همهٔ ارقام متناهی‌اند و info زمان‌ها و بایت نظری را نیز دارد.

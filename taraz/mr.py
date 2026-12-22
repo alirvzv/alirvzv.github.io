@@ -45,7 +45,7 @@ from fractions import Fraction
 
 import numpy as np
 
-VERSION = "1.61.0"
+VERSION = "2.0.0-alpha.1"
 
 # ---------------------------------------------------------------- lexer
 TOKEN_RE = re.compile(r"""
