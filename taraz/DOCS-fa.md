@@ -442,3 +442,32 @@ disp(t >= 0)
 `rqpolicy`، `rsm2`، `safetyrisk`، `singlemachine`، `sixsigma2`، `smed`، `spareparts`، `spccharts`
 `splitplot`، `sportssched`، `tandemqueue`، `timestudy`، `topsis`، `vacationqueue`، `valueengineering`، `vendor_managed`
 `vikor`، `warranty`، `weibullfit`، `work_sampling`، `workforce`
+
+### افزونه‌های کمپین پنجم (فازهای ۵۷۱ تا ۶۷۰)
+
+`addCause`، `aes`، `assertEqual`، `audioio`، `benchmark`، `blockchain`، `boxplot`، `breakpointList`
+`calconvert`، `callGraph`، `callStackInfo`، `categorical2`، `cellstr2`، `classGraph`، `classInfo`، `clearAllMemoizedCaches`
+`clearGlobals`، `clearListeners`، `clearPersistent`، `climateidx`، `closureInfo`، `codegenInfo`، `composeFunction`، `contourdata`
+`counterCall`، `database`، `datetime2`، `debugInfo`، `deepCopy`، `diffiehellman`، `digitalsign`، `discretize2`
+`duration2`، `ecc`، `enumFromName`، `enumFromOrdinal`، `enumFromValue`، `enumInfo`، `enumMember`، `enumNames`
+`enumOrdinal`، `enumValues`، `errorInfo`، `events`، `excelio`، `exceptionChain`، `feval`، `fillmissing`
+`flipFunction`، `func2str`، `functionCoverage`، `functions`، `generateC`، `getGlobal`، `getPersistent`، `getReport`
+`gispoints`، `globalVars`، `groupsummary2`، `handleId`، `hashchain`، `hdf5`، `heatmapdata`، `histogram2`
+`homomorphic`، `hotspots`، `imageio`، `importList`، `isClosure`، `isGlobal`، `isHandleClass`، `isenum`
+`jsonencode2`، `jwt`، `languagedetect`، `listenerCount`، `listeners`، `makeCounter`، `mapproj`، `matfile`
+`memoize`، `memoizeInfo`، `memoizedCall`، `merkle`، `metaClass`، `metaEvent`، `metaMethod`، `metaProperty`
+`methodInfo`، `mustBeA`، `mustBeFinite`، `mustBeGreaterThan`، `mustBeGreaterThanOrEqual`، `mustBeInRange`، `mustBeInteger`، `mustBeLessThan`
+`mustBeLessThanOrEqual`، `mustBeMember`، `mustBeNegative`، `mustBeNonNan`، `mustBeNonempty`، `mustBeNonmissing`، `mustBeNonnegative`، `mustBeNonpositive`
+`mustBeNonzero`، `mustBeNumeric`، `mustBeNumericOrLogical`، `mustBePositive`، `mustBeReal`، `mustBeScalarOrEmpty`، `mustBeText`، `mustBeTextScalar`
+`mustBeVector`، `narginchk`، `nargoutchk`، `ner`، `normalize`، `objectGraph`، `packageList`، `packageMembers`
+`packageOf`، `parallelcoords`، `parquet`، `partialApply`، `passwordhash`، `persistentInfo`، `persistentVars`، `pivot_table`
+`planetpos`، `plotdata`، `polarplot`، `pos_tagger`، `profileReport`، `propertyInfo`، `propertyTest`، `qualifiedName`
+`quiverdata`، `radarplot`، `readability`، `readmatrix2`، `readtable2`، `regex2`، `resolveName`، `revgeocode`
+`rmmissing`، `roadroute`، `rsa`، `sameHandle`، `sankey`، `scsrunoff`، `seisstats`، `sentiment`
+`setGlobal`، `setListenersEnabled`، `setPersistent`، `setSharedVariable`، `shamir`، `sharedVariables`، `spellcheck`، `stemmer`
+`str2func`، `streamplot`، `stringarray`، `stringdist`، `structfun2`، `summarizer`، `superclasses`، `surfacedata`
+`synchronize`، `tablejoin`، `ternaryplot`، `testReport`، `textclass`، `tfidf`، `throwAsCaller`، `timetable2`
+`tls_handshake`، `tokenize`، `topicmodel`، `totp`، `traceCalls`، `treemap`، `tryCatch`، `validateattributes`
+`verifyClass`، `verifyEmpty`، `verifyEqual`، `verifyError`، `verifyFalse`، `verifyGreaterThan`، `verifyGreaterThanOrEqualTo`، `verifyLength`
+`verifyLessThan`، `verifyLessThanOrEqualTo`، `verifyNotEmpty`، `verifySize`، `verifySubstring`، `verifyTrue`، `videoio`، `violinplot`
+`webapi`، `word2vec`، `writetable2`، `wxindices`، `xmlread2`، `yaml2`، `zeroknowledge`
