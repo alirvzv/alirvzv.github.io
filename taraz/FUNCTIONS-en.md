@@ -1,31 +1,31 @@
 # Taraz Function Reference (English)
 
-Taraz is a MATLAB successor for industrial engineering. This reference is generated from the built-in help registry (Taraz 2.0.0-alpha.1); it lists 1873 functions. Signatures and examples are shown exactly as the interpreter accepts them, and the original Persian description of each function is kept in a labelled block.
+Taraz is a MATLAB successor for industrial engineering. This reference is generated from the built-in help registry (Taraz 2.0.0-alpha.1); it lists 2524 functions. Signatures and examples are shown exactly as the interpreter accepts them, and the original Persian description of each function is kept in a labelled block.
 
 ## Contents
 
-- **Matrices and numbers** (81): `zeros`, `ones`, `eye`, `size`, `length`, `isempty`, `sum`, `mean`, `prod`, `cumsum`, `cumprod`, `min`, `max`, `sqrt`, `abs`, `round`, `floor`, `ceil`, `mod`, `inv`, `det`, `sin`, `cos`, `tan`, `asin`, `acos`, `atan`, `atan2`, `sinh`, `cosh`, `tanh`, `exp`, `log`, `log2`, `log10`, `hypot`, `sign`, `complex`, `angle`, `unwrap`, `cplxpair`, `rem`, `fix`, `eps`, `realmax`, `realmin`, `flintmax`, `intmax`, `isequal`, `isequaln`, `flip`, `fliplr`, `flipud`, `rot90`, `tril`, `triu`, `linspace`, `logspace`, `isnan`, `isinf`, `isfinite`, `gcd`, `lcm`, `bitand`, `bitor`, `bitxor`, `bitcmp`, `bitget`, `bitset`, `bitshift`, `dec2bin`, `bin2dec`, `dec2hex`, `hex2dec`, `dec2base`, `base2dec`, `gallery`, `hadamard`, `pascal`, `magic`, `unitconv`
-- **Multidimensional arrays** (15): `reshape`, `permute`, `ipermute`, `squeeze`, `cat`, `horzcat`, `vertcat`, `repmat`, `ndims`, `numel`, `isscalar`, `isvector`, `ismatrix`, `isrow`, `iscolumn`
-- **Strings and printing** (34): `disp`, `sprintf`, `fprintf`, `strcat`, `num2str`, `str2double`, `strcmp`, `strcmpi`, `lower`, `upper`, `strtrim`, `ischar`, `string`, `strings`, `isstring`, `strlength`, `contains`, `startsWith`, `endsWith`, `count`, `erase`, `replace`, `split`, `join`, `strip`, `ismissing`, `missing`, `char`, `cellstr`, `regexp`, `regexpi`, `regexprep`, `regexptranslate`, `stringarray`
+- **Matrices and numbers** (183): `zeros`, `ones`, `eye`, `size`, `length`, `isempty`, `sum`, `mean`, `prod`, `cumsum`, `cumprod`, `cummin`, `cummax`, `movmean`, `movsum`, `movprod`, `movmedian`, `movmin`, `movmax`, `movstd`, `movvar`, `movmad`, `isoutlier`, `filloutliers`, `rmoutliers`, `smoothdata`, `rescale`, `standardizeMissing`, `min`, `max`, `bounds`, `accumarray`, `blkdiag`, `kron`, `sqrt`, `abs`, `round`, `floor`, `ceil`, `mod`, `inv`, `det`, `sin`, `cos`, `tan`, `asin`, `acos`, `atan`, `atan2`, `sinh`, `cosh`, `tanh`, `exp`, `log`, `log2`, `log10`, `hypot`, `sign`, `complex`, `angle`, `unwrap`, `cplxpair`, `rem`, `fix`, `eps`, `realmax`, `realmin`, `flintmax`, `intmax`, `isequal`, `isequaln`, `flip`, `fliplr`, `flipud`, `rot90`, `tril`, `triu`, `linspace`, `logspace`, `isnan`, `isinf`, `isfinite`, `gcd`, `lcm`, `dot`, `cross`, `pow2`, `bitand`, `bitor`, `bitxor`, `bitcmp`, `bitget`, `bitset`, `bitshift`, `dec2bin`, `bin2dec`, `dec2hex`, `hex2dec`, `dec2base`, `base2dec`, `sind`, `cosd`, `tand`, `secd`, `cscd`, `cotd`, `asind`, `acosd`, `atand`, `atan2d`, `asecd`, `acscd`, `acotd`, `sec`, `csc`, `cot`, `asec`, `acsc`, `acot`, `coth`, `sech`, `csch`, `asinh`, `acosh`, `atanh`, `acoth`, `asech`, `acsch`, `expm1`, `log1p`, `nthroot`, `realpow`, `reallog`, `realsqrt`, `deg2rad`, `rad2deg`, `cart2pol`, `pol2cart`, `cart2sph`, `sph2cart`, `factorial`, `nchoosek`, `perms`, `primes`, `isprime`, `factor`, `gamma`, `gammaln`, `beta`, `betaln`, `erf`, `erfc`, `erfinv`, `erfcinv`, `psi`, `besselj`, `bessely`, `besseli`, `besselk`, `besselh`, `airy`, `legendre`, `betainc`, `gammainc`, `erfcx`, `ellipke`, `ellipj`, `ellipkinc`, `ellipeinc`, `expint`, `sinint`, `cosint`, `fresnelc`, `fresnels`, `dawson`, `erfi`, `betaincinv`, `gammaincinv`, `gallery`, `hadamard`, `pascal`, `magic`, `unitconv`
+- **Multidimensional arrays** (23): `reshape`, `permute`, `ipermute`, `squeeze`, `cat`, `horzcat`, `vertcat`, `repmat`, `repelem`, `circshift`, `shiftdim`, `flipdim`, `sub2ind`, `ind2sub`, `mat2cell`, `pagefun`, `ndims`, `numel`, `isscalar`, `isvector`, `ismatrix`, `isrow`, `iscolumn`
+- **Strings and printing** (50): `disp`, `sprintf`, `fprintf`, `strcat`, `num2str`, `str2double`, `strcmp`, `strcmpi`, `lower`, `upper`, `strtrim`, `ischar`, `string`, `strings`, `isstring`, `strlength`, `contains`, `startsWith`, `endsWith`, `count`, `erase`, `replace`, `split`, `join`, `strip`, `ismissing`, `missing`, `char`, `cellstr`, `regexp`, `regexpi`, `regexprep`, `regexptranslate`, `strfind`, `strrep`, `strncmp`, `strncmpi`, `strtok`, `deblank`, `blanks`, `int2str`, `mat2str`, `str2num`, `hex2num`, `num2hex`, `sscanf`, `strsplit`, `strjoin`, `iscellstr`, `stringarray`
 - **Categorical arrays** (14): `categorical`, `categories`, `iscategorical`, `isordinal`, `isundefined`, `addcats`, `removecats`, `renamecats`, `reordercats`, `mergecats`, `setcats`, `countcats`, `double`, `categorical2`
 - **gpuArray and CPU transfer** (6): `gpuArray`, `existsOnGPU`, `classUnderlying`, `gpuDevice`, `gpuDeviceCount`, `wait`
 - **Tall arrays and datastores** (11): `tall`, `istall`, `gather`, `preview`, `datastore`, `tabularTextDatastore`, `spreadsheetDatastore`, `readall`, `read`, `hasdata`, `reset`
 - **Tables** (21): `table`, `istable`, `timetable`, `istimetable`, `retime`, `height`, `width`, `summary`, `head`, `tail`, `readtable`, `writetable`, `addvars`, `removevars`, `renamevars`, `table2array`, `array2table`, `struct2table`, `table2struct`, `tablejoin`, `pivot_table`
 - **Dates and time** (30): `datetime`, `duration`, `isdatetime`, `isduration`, `NaT`, `years`, `days`, `hours`, `minutes`, `seconds`, `milliseconds`, `year`, `month`, `day`, `hour`, `minute`, `second`, `weekday`, `isbusday`, `busday`, `busdate`, `cronnext`, `busdaycount`, `eomdate`, `yearfrac`, `timetable2`, `synchronize`, `datetime2`, `duration2`, `calconvert`
 - **Logical operations** (11): `logical`, `islogical`, `any`, `all`, `and`, `or`, `xor`, `not`, `nnz`, `true`, `false`
-- **Sets** (5): `unique`, `union`, `intersect`, `setdiff`, `setxor`
-- **Sorting and searching** (4): `sort`, `sortrows`, `find`, `ismember`
-- **Linear algebra** (61): `eig`, `eigs`, `svd`, `svds`, `sparse`, `issparse`, `full`, `nzmax`, `nonzeros`, `speye`, `sprand`, `sprandn`, `spdiags`, `pcg`, `gmres`, `bicgstab`, `qr`, `lu`, `chol`, `norm`, `rank`, `pinv`, `cond`, `diag`, `trace`, `expm`, `logm`, `sqrtm`, `funm`, `linsolve`, `lsqminnorm`, `mldivide`, `mrdivide`, `pagemldivide`, `pagemrdivide`, `real`, `imag`, `conj`, `isreal`, `spsolve`, `ilu`, `schur`, `hess`, `balance`, `rsf2csf`, `polyeig`, `ordschur`, `ordeig`, `condeig`, `subspace`, `hankel`, `toeplitz`, `vander`, `compan`, `gsvd`, `lsqr`, `ichol`, `symrcm`, `bandwidth`, `qrupdate`, `cholupdate`
+- **Sets** (7): `unique`, `union`, `intersect`, `setdiff`, `setxor`, `uniquetol`, `ismembertol`
+- **Sorting and searching** (9): `sort`, `sortrows`, `find`, `ismember`, `issorted`, `issortedrows`, `mink`, `maxk`, `topkrows`
+- **Linear algebra** (78): `eig`, `eigs`, `svd`, `svds`, `sparse`, `issparse`, `full`, `nzmax`, `nonzeros`, `speye`, `sprand`, `sprandn`, `spdiags`, `pcg`, `gmres`, `bicgstab`, `qr`, `lu`, `chol`, `norm`, `rank`, `pinv`, `cond`, `diag`, `trace`, `expm`, `logm`, `sqrtm`, `funm`, `linsolve`, `lsqminnorm`, `mldivide`, `mrdivide`, `hilb`, `invhilb`, `rosser`, `wilkinson`, `peaks`, `hist`, `histc`, `rat`, `rats`, `wrapToPi`, `wrapTo2Pi`, `wrapTo180`, `wrapTo360`, `pagemldivide`, `pagemrdivide`, `real`, `imag`, `conj`, `isreal`, `spsolve`, `ilu`, `schur`, `hess`, `balance`, `rsf2csf`, `orth`, `null`, `rcond`, `qz`, `polyeig`, `ordschur`, `ordeig`, `condeig`, `subspace`, `hankel`, `toeplitz`, `vander`, `compan`, `gsvd`, `lsqr`, `ichol`, `symrcm`, `bandwidth`, `qrupdate`, `cholupdate`
 - **Interpolation and fitting** (28): `interp1`, `interp2`, `griddata`, `scatteredInterpolant`, `griddedInterpolant`, `meshgrid`, `ndgrid`, `polyfit`, `polyval`, `polyder`, `polyint`, `roots`, `poly`, `deconv`, `residue`, `spline`, `csape`, `pchip`, `ppval`, `mkpp`, `unmkpp`, `fnval`, `fnder`, `chebfun`, `chebfit`, `chebval`, `chebpol`, `csaps`
 - **Numerical calculus** (72): `diff`, `gradient`, `trapz`, `cumtrapz`, `quad`, `integral`, `integral2`, `quad2d`, `dblquad`, `integral3`, `quad3d`, `fzero`, `fsolve`, `fminsearch`, `fminbnd`, `fmincon`, `quadprog`, `lsqlin`, `lsqnonneg`, `nnls`, `kalman`, `kalmansmooth`, `lsqnonlin`, `lsqcurvefit`, `ga`, `gamultiobj`, `simulannealbnd`, `gaoptimset`, `saoptimset`, `optimset`, `ode45`, `ode23`, `ode15s`, `ode23s`, `ode23t`, `ode23tb`, `dde23`, `ddeset`, `pdepe`, `ellipticpde`, `odeset`, `deval`, `bvp4c`, `bvpinit`, `bvpset`, `integral2d`, `gauss2d`, `polyroots`, `polyfromroots`, `polycompanion`, `mcint`, `quadgk`, `odebdf`, `rosenbrock23`, `ode15i`, `bvpcoll`, `ddesd`, `pdepe2`, `ode45ev`, `sde`, `fracode`, `delaydde`, `stiffchem`, `orbit`, `heat2d`, `wave1d`, `burgers`, `fem1d`, `fem2d`, `fdmlaplace`, `spectralmethod`, `boundarylayer`
-- **Signals and FFT** (48): `fft`, `ifft`, `fft2`, `ifft2`, `fftn`, `ifftn`, `fftshift`, `ifftshift`, `conv`, `filter`, `nextpow2`, `fir1`, `butter`, `freqz`, `hamming`, `hann`, `blackman`, `pwelch`, `periodogram`, `spectrogram`, `dwt`, `idwt`, `wfilters`, `wavedec`, `waverec`, `butter2`, `cheby1`, `freqz2`, `spectrogram2`, `pwelch2`, `xcorr`, `conv2`, `buttord`, `sosfilt`, `ellip`, `ellipord`, `cheb1ord`, `invfreqz`, `cpsd`, `mscohere`, `pyulear`, `lpc`, `levinson`, `xcov`, `hilbert`, `envelope`, `upfirdn`, `decimate`
-- **Image processing** (21): `imread`, `imwrite`, `imfilter`, `imresize`, `imrotate`, `fspecial`, `imgradient`, `otsuthresh`, `bicubicresize`, `lanczosresize`, `imgaussfilt`, `medfilt2`, `imsharpen`, `edge`, `bwlabel`, `bwconncomp`, `regionprops`, `histeq`, `imadjust`, `adapthisteq`, `imhist`
-- **Statistics and probability** (202): `rng`, `rand`, `randn`, `randi`, `randperm`, `normpdf`, `normcdf`, `norminv`, `normrnd`, `poisspdf`, `poisscdf`, `poissinv`, `poissrnd`, `exppdf`, `expcdf`, `expinv`, `exprnd`, `unifpdf`, `unifcdf`, `unifinv`, `unifrnd`, `tpdf`, `tcdf`, `tinv`, `chi2pdf`, `chi2cdf`, `chi2inv`, `ttest`, `ttest2`, `chi2gof`, `crosstab`, `fpdf`, `fcdf`, `finv`, `regress`, `ridge`, `lasso`, `factoran`, `rotatefactors`, `fitlme`, `multcompare`, `kmfit`, `coxphfit`, `fitlm`, `glmfit`, `fitglm`, `glmval`, `kmeans`, `pdist`, `pdist2`, `squareform`, `linkage`, `cluster`, `dendrogram`, `cophenet`, `pca`, `pcacov`, `pcares`, `classify`, `knnsearch`, `fitcknn`, `fitctree`, `mvnrnd`, `mvnpdf`, `mvncdf`, `copularnd`, `copulapdf`, `copulacdf`, `copulafit`, `copulastat`, `hotellingt2`, `t2chart`, `mewma`, `predict`, `anova1`, `anova2`, `anovan`, `fullfact`, `ff2n`, `ccdesign`, `bbdesign`, `rsmfit`, `rsmpredict`, `steepest`, `montecarlo`, `bootstrp`, `lhsdesign`, `std`, `var`, `median`, `mode`, `prctile`, `quantile`, `iqr`, `skewness`, `kurtosis`, `cov`, `corrcoef`, `corr`, `binopdf`, `binocdf`, `binoinv`, `binornd`, `geopdf`, `geocdf`, `geoinv`, `geornd`, `hygepdf`, `hygecdf`, `hygeinv`, `hygernd`, `betapdf`, `betacdf`, `betainv`, `betarnd`, `gampdf`, `gamcdf`, `gaminv`, `gamrnd`, `lognpdf`, `logncdf`, `logninv`, `lognrnd`, `wblpdf`, `wblcdf`, `wblinv`, `wblrnd`, `signrank`, `ranksum`, `kruskalwallis`, `fitdist`, `qqplot`, `acf`, `pacf`, `arima`, `dtmc`, `asymptotics`, `simulate`, `isergodic`, `mfpt`, `canoncorr`, `stepwise`, `robustfit`, `nlinfit`, `nlparci`, `garch`, `garchforecast`, `hmmviterbi`, `hmmdecode`, `hmmtrain`, `tobit`, `discretize`, `groupsummary`, `lscov`, `pca2`, `kmeans2`, `silhouette`, `glmfit2`, `kmcurve`, `logrank`, `kstest`, `kstest2`, `kernelpca`, `dbscan`, `mnrfit`, `kaplanmeier`, `coxph`, `adtest`, `jbtest`, `gevfit`, `gmmfit`, `distancecorr`, `partialcorr`, `kalmanfilter`, `varmodel`, `gjrgarch`, `metropolis`, `crossval`, `lassoglm`, `groupcounts`, `histcounts2`, `pivot`, `gibbs`, `hmc`, `nuts`, `slice`, `bayeslinreg`, `bayeslogreg`, `gpReg`, `dirichletprocess`, `vb`, `abc`, `smc`, `particlefilter2`, `kalmansmoother`, `bayesfactor`, `postpred`, `groupsummary2`, `fillmissing`, `rmmissing`, `normalize`, `discretize2`
+- **Signals and FFT** (311): `fft`, `ifft`, `fft2`, `ifft2`, `fftn`, `ifftn`, `fftshift`, `ifftshift`, `conv`, `filter`, `nextpow2`, `fir1`, `butter`, `freqz`, `freqspace`, `dftmtx`, `detrend`, `ischange`, `hampel`, `medfilt1`, `sgolay`, `sgolayfilt`, `chirp`, `square`, `sawtooth`, `gauspuls`, `rectpuls`, `tripuls`, `pulstran`, `upsample`, `downsample`, `resample`, `filtfilt`, `filter2`, `dct`, `idct`, `goertzel`, `czt`, `autocorr`, `parcorr`, `crosscorr`, `convn`, `cconv`, `findpeaks`, `islocalmax`, `islocalmin`, `islocalextrema`, `hamming`, `hann`, `blackman`, `bartlett`, `triang`, `rectwin`, `gausswin`, `tukeywin`, `kaiser`, `bohmanwin`, `flattopwin`, `nuttallwin`, `blackmanharris`, `barthannwin`, `window`, `grpdelay`, `phasez`, `impz`, `stepz`, `freqs`, `tf2zp`, `zp2tf`, `tf2ss`, `ss2tf`, `bilinear`, `residuez`, `cheby2`, `zp2sos`, `tf2sos`, `sos2tf`, `sos2zp`, `zp2ss`, `sos2ss`, `ss2sos`, `cheb2ord`, `besself`, `firls`, `firpm`, `firpmord`, `fir2`, `kaiserord`, `chebwin`, `mag2db`, `db2mag`, `pow2db`, `db2pow`, `aryule`, `arburg`, `arcov`, `armcov`, `pburg`, `pcov`, `pmcov`, `rssq`, `rms`, `peak2peak`, `peak2rms`, `bandpower`, `obw`, `powerbw`, `meanfreq`, `medfreq`, `snr`, `thd`, `sinad`, `sfdr`, `toi`, `enbw`, `statelevels`, `midcross`, `risetime`, `falltime`, `slewrate`, `pulsewidth`, `pulseperiod`, `pulsesep`, `dutycycle`, `filtord`, `filternorm`, `isfir`, `isminphase`, `ismaxphase`, `isallpass`, `islinphase`, `firtype`, `finddelay`, `alignsignals`, `dtw`, `edr`, `findsignal`, `ac2poly`, `ac2rc`, `poly2rc`, `rc2poly`, `poly2ac`, `rc2ac`, `rc2lar`, `lar2rc`, `rc2is`, `is2rc`, `poly2lsf`, `lsf2poly`, `cceps`, `icceps`, `rceps`, `dct2`, `idct2`, `dctmtx`, `fwht`, `ifwht`, `pwelch`, `periodogram`, `spectrogram`, `dwt`, `idwt`, `wfilters`, `ss`, `zpk`, `pid`, `feedback`, `series`, `parallel`, `pole`, `zero`, `freqresp`, `evalfr`, `frd`, `getPeakGain`, `allmargin`, `sigma`, `minreal`, `gensig`, `ssdata`, `tfdata`, `zpkdata`, `frdata`, `isct`, `isdt`, `isproper`, `tzero`, `balreal`, `hsvd`, `modred`, `xelim`, `balred`, `stabsep`, `augstate`, `append`, `canon`, `ss2zp`, `d2d`, `modsep`, `freqsep`, `sminreal`, `issiso`, `order`, `lqry`, `lqrd`, `lqi`, `reg`, `lqe`, `ctrbf`, `obsvf`, `lyapchol`, `esort`, `dsort`, `lsiminfo`, `covar`, `hinfnorm`, `l2gain`, `pade`, `getDelayMargin`, `sinc`, `diric`, `gmonopuls`, `buffer`, `uencode`, `udecode`, `compand`, `quantiz`, `ammod`, `amdemod`, `ssbmod`, `ssbdemod`, `fmmod`, `fmdemod`, `pmmod`, `pmdemod`, `pammod`, `pamdemod`, `pskmod`, `pskdemod`, `qammod`, `qamdemod`, `bi2de`, `de2bi`, `genqammod`, `genqamdemod`, `dpskmod`, `dpskdemod`, `awgn`, `biterr`, `symerr`, `convertSNR`, `poly2trellis`, `istrellis`, `convenc`, `vitdec`, `hammgen`, `cyclpoly`, `cyclgen`, `gen2par`, `syndtable`, `gfweight`, `encode`, `decode`, `intrlv`, `deintrlv`, `matintrlv`, `matdeintrlv`, `randintrlv`, `randdeintrlv`, `convintrlv`, `convdeintrlv`, `helintrlv`, `heldeintrlv`, `qfunc`, `qfuncinv`, `berawgn`, `berfading`, `berconfint`, `fskmod`, `fskdemod`, `mskmod`, `mskdemod`, `ofdmmod`, `ofdmdemod`, `apskmod`, `apskdemod`, `wavedec`, `waverec`, `butter2`, `cheby1`, `freqz2`, `spectrogram2`, `pwelch2`, `xcorr`, `conv2`, `buttord`, `sosfilt`, `ellip`, `ellipord`, `cheb1ord`, `invfreqz`, `cpsd`, `mscohere`, `pyulear`, `lpc`, `levinson`, `xcov`, `hilbert`, `envelope`, `upfirdn`, `decimate`
+- **Image processing** (157): `imread`, `imwrite`, `imfilter`, `rgb2gray`, `rgb2hsv`, `hsv2rgb`, `rgb2ycbcr`, `ycbcr2rgb`, `ind2rgb`, `mat2gray`, `im2double`, `im2uint8`, `graythresh`, `imbinarize`, `immse`, `psnr`, `strel`, `getnhood`, `imerode`, `imdilate`, `imopen`, `imclose`, `imtophat`, `imbothat`, `imfill`, `imclearborder`, `bwperim`, `bwareaopen`, `imregionalmax`, `imregionalmin`, `bwdist`, `bweuler`, `bwlabeln`, `bwconvhull`, `bwpropfilt`, `bwselect`, `labelmatrix`, `imreconstruct`, `imhmax`, `imhmin`, `imextendedmax`, `imextendedmin`, `imadd`, `imsubtract`, `immultiply`, `imdivide`, `imabsdiff`, `imlincomb`, `imcomplement`, `im2bw`, `stretchlim`, `bwareafilt`, `imcrop`, `imtranslate`, `imnoise`, `wiener2`, `entropy`, `stdfilt`, `rangefilt`, `imboxfilt`, `im2gray`, `gray2ind`, `ind2gray`, `label2rgb`, `rgb2lab`, `lab2rgb`, `rgb2xyz`, `xyz2rgb`, `rgb2ntsc`, `ntsc2rgb`, `rgb2ind`, `whitepoint`, `im2uint16`, `im2int16`, `im2single`, `im2logical`, `multithresh`, `imquantize`, `padarray`, `im2col`, `col2im`, `blockproc`, `nlfilter`, `colfilt`, `bestblk`, `watershed`, `imimposemin`, `bwboundaries`, `bwarea`, `bwskel`, `bwdistgeodesic`, `bwlookup`, `makelut`, `applylut`, `conndef`, `offsetstrel`, `bwfill`, `affine2d`, `projective2d`, `imref2d`, `imwarp`, `fitgeotrans`, `transformPointsForward`, `transformPointsInverse`, `invert`, `outputLimits`, `intrinsicToWorld`, `worldToIntrinsic`, `maketform`, `tformfwd`, `tforminv`, `imtransform`, `imgradientxy`, `entropyfilt`, `ordfilt2`, `modefilt`, `integralImage`, `integralBoxFilter`, `imguidedfilter`, `imbilatfilt`, `imdiffusefilt`, `imhistmatch`, `adaptthresh`, `deconvlucy`, `deconvwnr`, `deconvreg`, `edgetaper`, `psf2otf`, `otf2psf`, `hough`, `houghpeaks`, `houghlines`, `imfindcircles`, `corner`, `detectHarrisFeatures`, `detectMinEigenFeatures`, `detectFASTFeatures`, `extractFeatures`, `matchFeatures`, `imresize`, `imrotate`, `fspecial`, `imgradient`, `otsuthresh`, `bicubicresize`, `lanczosresize`, `imgaussfilt`, `medfilt2`, `imsharpen`, `edge`, `bwlabel`, `bwconncomp`, `regionprops`, `histeq`, `imadjust`, `adapthisteq`, `imhist`
+- **Statistics and probability** (283): `rng`, `rand`, `randn`, `randi`, `randperm`, `normpdf`, `normcdf`, `norminv`, `normrnd`, `poisspdf`, `poisscdf`, `poissinv`, `poissrnd`, `exppdf`, `expcdf`, `expinv`, `exprnd`, `unifpdf`, `unifcdf`, `unifinv`, `unifrnd`, `tpdf`, `tcdf`, `tinv`, `chi2pdf`, `chi2cdf`, `chi2inv`, `ttest`, `ttest2`, `chi2gof`, `crosstab`, `fpdf`, `fcdf`, `finv`, `regress`, `ridge`, `lasso`, `factoran`, `rotatefactors`, `fitlme`, `multcompare`, `kmfit`, `coxphfit`, `fitlm`, `glmfit`, `fitglm`, `glmval`, `kmeans`, `pdist`, `pdist2`, `squareform`, `linkage`, `cluster`, `dendrogram`, `cophenet`, `pca`, `pcacov`, `pcares`, `classify`, `knnsearch`, `fitcknn`, `fitctree`, `mvnrnd`, `mvnpdf`, `mvncdf`, `copularnd`, `copulapdf`, `copulacdf`, `copulafit`, `copulastat`, `hotellingt2`, `t2chart`, `mewma`, `predict`, `anova1`, `anova2`, `anovan`, `fullfact`, `ff2n`, `ccdesign`, `bbdesign`, `rsmfit`, `rsmpredict`, `steepest`, `montecarlo`, `bootstrp`, `lhsdesign`, `std`, `var`, `median`, `mode`, `prctile`, `quantile`, `iqr`, `skewness`, `kurtosis`, `range`, `mad`, `geomean`, `harmmean`, `trimmean`, `zscore`, `moment`, `cov`, `corrcoef`, `corr`, `binopdf`, `binocdf`, `binoinv`, `binornd`, `geopdf`, `geocdf`, `geoinv`, `geornd`, `hygepdf`, `hygecdf`, `hygeinv`, `hygernd`, `betapdf`, `betacdf`, `betainv`, `betarnd`, `gampdf`, `gamcdf`, `gaminv`, `gamrnd`, `lognpdf`, `logncdf`, `logninv`, `lognrnd`, `wblpdf`, `wblcdf`, `wblinv`, `wblrnd`, `signrank`, `ranksum`, `kruskalwallis`, `fitdist`, `normfit`, `expfit`, `poissfit`, `unifit`, `gamfit`, `betafit`, `lognfit`, `binofit`, `mle`, `raylpdf`, `raylcdf`, `raylinv`, `raylrnd`, `raylfit`, `evpdf`, `evcdf`, `evinv`, `evrnd`, `evfit`, `gevpdf`, `gevcdf`, `gevinv`, `gevrnd`, `gppdf`, `gpcdf`, `gpinv`, `gprnd`, `gpfit`, `nctpdf`, `nctcdf`, `nctinv`, `nctrnd`, `ncfpdf`, `ncfcdf`, `ncfinv`, `ncfrnd`, `ncx2pdf`, `ncx2cdf`, `ncx2inv`, `ncx2rnd`, `nbinpdf`, `nbincdf`, `nbininv`, `nbinrnd`, `unidpdf`, `unidcdf`, `unidinv`, `unidrnd`, `mnpdf`, `mnrnd`, `frnd`, `vartest`, `vartest2`, `vartestn`, `signtest`, `runstest`, `lillietest`, `friedman`, `fishertest`, `ztest`, `lbqtest`, `tabulate`, `grp2idx`, `dummyvar`, `grpstats`, `ecdf`, `bootci`, `jackknife`, `mahal`, `manova1`, `kmedoids`, `cmdscale`, `procrustes`, `clusterdata`, `qqplot`, `acf`, `pacf`, `arima`, `dtmc`, `asymptotics`, `simulate`, `isergodic`, `mfpt`, `canoncorr`, `stepwise`, `robustfit`, `nlinfit`, `nlparci`, `garch`, `garchforecast`, `hmmviterbi`, `hmmdecode`, `hmmtrain`, `tobit`, `discretize`, `groupsummary`, `lscov`, `pca2`, `kmeans2`, `silhouette`, `glmfit2`, `kmcurve`, `logrank`, `kstest`, `kstest2`, `kernelpca`, `dbscan`, `mnrfit`, `kaplanmeier`, `coxph`, `adtest`, `jbtest`, `gevfit`, `gmmfit`, `distancecorr`, `partialcorr`, `kalmanfilter`, `varmodel`, `gjrgarch`, `metropolis`, `crossval`, `lassoglm`, `groupcounts`, `histcounts2`, `pivot`, `gibbs`, `hmc`, `nuts`, `slice`, `bayeslinreg`, `bayeslogreg`, `gpReg`, `dirichletprocess`, `vb`, `abc`, `smc`, `particlefilter2`, `kalmansmoother`, `bayesfactor`, `postpred`, `groupsummary2`, `fillmissing`, `rmmissing`, `normalize`, `discretize2`
 - **Cell arrays** (6): `cell`, `iscell`, `cellfun`, `cell2mat`, `num2cell`, `cellstr2`
 - **Structures** (13): `struct`, `isstruct`, `fieldnames`, `isfield`, `rmfield`, `orderfields`, `structfun`, `getfield`, `setfield`, `struct2cell`, `cell2struct`, `deal`, `structfun2`
 - **containers.Map and dictionary** (11): `keys`, `values`, `isKey`, `remove`, `dictionary`, `entries`, `numEntries`, `lookup`, `insert`, `configureDictionary`, `isConfigured`
 - **Classes and objects** (43): `isa`, `class`, `isobject`, `properties`, `methods`, `isprop`, `ismethod`, `enumeration`, `addlistener`, `notify`, `copy`, `onCleanup`, `clear`, `clearvars`, `builtin`, `superclasses`, `classInfo`, `methodInfo`, `propertyInfo`, `sameHandle`, `handleId`, `isHandleClass`, `deepCopy`, `objectGraph`, `events`, `listeners`, `listenerCount`, `clearListeners`, `setListenersEnabled`, `enumNames`, `enumValues`, `isenum`, `enumMember`, `enumOrdinal`, `enumFromName`, `enumFromOrdinal`, `enumFromValue`, `enumInfo`, `metaClass`, `metaProperty`, `metaMethod`, `metaEvent`, `classGraph`
-- **Functions** (66): `help`, `nargin`, `nargout`, `toolboxinfo`, `mustBePositive`, `mustBeNegative`, `mustBeNonpositive`, `mustBeNonnegative`, `mustBeNonzero`, `mustBeInteger`, `mustBeFinite`, `mustBeNonNan`, `mustBeReal`, `mustBeNonempty`, `mustBeNumeric`, `mustBeNumericOrLogical`, `mustBeText`, `mustBeTextScalar`, `mustBeScalarOrEmpty`, `mustBeVector`, `mustBeNonmissing`, `mustBeGreaterThan`, `mustBeLessThan`, `mustBeGreaterThanOrEqual`, `mustBeLessThanOrEqual`, `mustBeInRange`, `mustBeMember`, `mustBeA`, `validateattributes`, `narginchk`, `nargoutchk`, `packageList`, `packageMembers`, `qualifiedName`, `packageOf`, `importList`, `resolveName`, `feval`, `func2str`, `str2func`, `functions`, `composeFunction`, `partialApply`, `flipFunction`, `memoize`, `memoizedCall`, `memoizeInfo`, `clearAllMemoizedCaches`, `closureInfo`, `sharedVariables`, `setSharedVariable`, `isClosure`, `makeCounter`, `counterCall`, `globalVars`, `persistentVars`, `persistentInfo`, `clearPersistent`, `clearGlobals`, `setGlobal`, `getGlobal`, `isGlobal`, `setPersistent`, `getPersistent`, `generateC`, `codegenInfo`
+- **Functions** (87): `help`, `nargin`, `nargout`, `arrayfun`, `bsxfun`, `plus`, `minus`, `uminus`, `uplus`, `times`, `rdivide`, `ldivide`, `mtimes`, `mpower`, `power`, `eq`, `ne`, `lt`, `le`, `gt`, `ge`, `transpose`, `ctranspose`, `colon`, `toolboxinfo`, `mustBePositive`, `mustBeNegative`, `mustBeNonpositive`, `mustBeNonnegative`, `mustBeNonzero`, `mustBeInteger`, `mustBeFinite`, `mustBeNonNan`, `mustBeReal`, `mustBeNonempty`, `mustBeNumeric`, `mustBeNumericOrLogical`, `mustBeText`, `mustBeTextScalar`, `mustBeScalarOrEmpty`, `mustBeVector`, `mustBeNonmissing`, `mustBeGreaterThan`, `mustBeLessThan`, `mustBeGreaterThanOrEqual`, `mustBeLessThanOrEqual`, `mustBeInRange`, `mustBeMember`, `mustBeA`, `validateattributes`, `narginchk`, `nargoutchk`, `packageList`, `packageMembers`, `qualifiedName`, `packageOf`, `importList`, `resolveName`, `feval`, `func2str`, `str2func`, `functions`, `composeFunction`, `partialApply`, `flipFunction`, `memoize`, `memoizedCall`, `memoizeInfo`, `clearAllMemoizedCaches`, `closureInfo`, `sharedVariables`, `setSharedVariable`, `isClosure`, `makeCounter`, `counterCall`, `globalVars`, `persistentVars`, `persistentInfo`, `clearPersistent`, `clearGlobals`, `setGlobal`, `getGlobal`, `isGlobal`, `setPersistent`, `getPersistent`, `generateC`, `codegenInfo`
 - **Errors and warnings** (13): `error`, `warning`, `MException`, `rethrow`, `lastwarn`, `lasterror`, `assert`, `getReport`, `addCause`, `throwAsCaller`, `errorInfo`, `exceptionChain`, `tryCatch`
 - **Industrial engineering toolbox** (332): `eoq`, `eoqshort`, `eoqjoint`, `elsp`, `jobshop`, `slinebal`, `multiechelon`, `dynprice`, `bcmp`, `phm`, `phmpolicy`, `facloc`, `agentsim`, `newsvendor`, `rop`, `epq`, `mm1`, `mmc`, `mg1`, `mmck`, `erlangb`, `erlangc`, `jackson`, `linprog`, `cpm`, `pert`, `mrp`, `rccp`, `crp`, `linebal`, `takt`, `johnson`, `jobsched`, `gantt`, `transport`, `assignment`, `intprog`, `intlinprog`, `desqueue`, `dijkstra`, `floyd`, `dynprog`, `knapsack`, `maxflow`, `mst`, `tsp`, `rcpsp`, `pmedian`, `weber`, `priqueue`, `vacqueue`, `agerep`, `grouprep`, `sspolicy`, `periodicrev`, `robustopt`, `prodplan`, `vrp`, `qap`, `flowshop`, `ulinebal`, `gordonnewell`, `relnet`, `fmea`, `fta`, `dea`, `revmgmt`, `overbook`, `dectree`, `emv`, `ahp`, `movavg`, `expsmooth`, `xbarr`, `wblfit`, `wblrel`, `mtbf`, `avail`, `sysrel`, `pchart`, `npchart`, `cchart`, `uchart`, `capability`, `holt`, `holtwinters`, `trendfc`, `seasidx`, `pareto`, `histogram`, `histcounts`, `mcapability`, `dpmo`, `sigmalevel`, `polyshape`, `polyarea`, `polyperimeter`, `polycentroid`, `polyintersect`, `polyunion`, `polycontains`, `centrality`, `conncomp`, `minspantree`, `toposort`, `aggplan`, `clsp`, `rcpspsched`, `vrptw`, `lpsens`, `prioqueue`, `seasinv`, `hotelling`, `taguchi`, `snratio`, `taguchieffects`, `multiobj`, `deaccr`, `deabcc`, `flowshopneh`, `flowshopcds`, `vrpsavings`, `echelon`, `inspopt`, `agereplace`, `abcclass`, `queuenet2`, `relblock`, `spcrule`, `doe2k`, `rsm`, `sixsigma`, `forecastsel`, `simopt`, `riskvar`, `knap01`, `setcover`, `graphcolor`, `maxflow2`, `shortestpath`, `mstkruskal`, `hungarian2`, `binpack`, `schedpm`, `projectcrash`, `deasbm`, `flowshopexact`, `vrpcw`, `fairshare`, `preemptqueue`, `delayinspect`, `robustdesign`, `paretofront`, `facilityloc`, `wagnerwhitin`, `assemblyline`, `mvaclosed`, `redundalloc`, `emsrb`, `desim`, `factorysim`, `hospitalsim`, `callcenter`, `trafficsim`, `epidemicsim`, `supplychainsim`, `inventorysim`, `maintsim`, `ports_sim`, `airportsim`, `warehoussim`, `productionsim`, `servicesim`, `simopt2`, `heatexchanger`, `pipeflow`, `pumpcurve`, `reactorcstr`, `distillation`, `jobshop2`, `openshop`, `singlemachine`, `parallelmachine`, `batchsched`, `nowait`, `blockingflow`, `reentrant`, `maintenancewindow`, `workforce`, `nurserostering`, `examtimetabling`, `coursetimetabling`, `sportssched`, `airlinesched`, `mpnewsvendor`, `base_stock`, `rqpolicy`, `perishable`, `spareparts`, `vendor_managed`, `consignment`, `dropship`, `crossdock`, `milk_run`, `hubspoke`, `greenlogistics`, `coldchain`, `returns`, `procurement`, `queueingexact`, `retrial`, `vacationqueue`, `polling`, `tandemqueue`, `lossnetwork`, `fluidqueue`, `heavytailed`, `weibullfit`, `acceleratedlife`, `burnin`, `warranty`, `phm2`, `faulttree`, `markovreliability`, `spccharts`, `cusum2`, `ewma2`, `capability2`, `msastudy`, `doe_full`, `rsm2`, `mixturedesign`, `splitplot`, `robustparam`, `acceptsampling`, `oc_curve`, `sixsigma2`, `fmea2`, `qfd`, `decisiontree`, `ahp2`, `topsis`, `electre`, `promethee`, `vikor`, `gametheory`, `auction`, `bargaining`, `leanflow`, `kanban`, `smed`, `oee`, `timestudy`, `work_sampling`, `linebalance2`, `facilitylayout`, `materialhandling`, `ergonomics`, `posture`, `noiseexposure`, `lighting`, `safetyrisk`, `humanerror`, `demandforecast`, `aggregateplan`, `mrp2`, `crp2`, `aps`, `bom2`, `routings`, `costaccounting`, `jobcost`, `activitycost`, `valueengineering`, `lwrflow`, `webstersignal`, `logitroute`, `tripgravity`, `transitfreq`, `vrpgensavings`, `tsp3opt`, `tdshortest`, `parkingqueue`, `congestionprice`, `alonsoland`, `accessibility`, `freightmode`, `runwaycap`, `berthcap`, `minimaxregret`, `shapleyvalue`, `stablematching`, `voting`, `envyfree`, `adjustedwinner`, `knapsackmd`, `multiknapsack`, `binpack2`, `puzzle15`, `taxishare`, `jointcost`, `inequality`, `threadpoolmap`, `processpoolmap`, `asyncfutures`, `cspchannel`, `actormodel`, `lockfreequeue`, `parallelsort`, `parallelreduce`, `workstealing`, `pipelineproc`, `pubsubbroker`, `tokenbucket`, `circuitbreaker`, `retrybackoff`, `rwlockfair`, `lexgen`, `parsercomb`, `prattparse`, `hindleymilner`, `abstractinterp`, `dataflow`, `ssabuild`, `regalloc`, `insnsched`, `markandsweep`, `gengc`, `bytecodevm`, `thompsonregex`, `dfaminimize`, `lrparse`
 - **Text plotting** (19): `plot`, `title`, `xlabel`, `ylabel`, `hold`, `grid`, `clf`, `drawnow`, `saveas`, `exportgraphics`, `print`, `figure`, `gcf`, `close`, `subplot`, `legend`, `sgtitle`, `openfig`, `savefig`
@@ -259,41 +259,419 @@ Persian description (original help):
 
 > حاصل‌ضرب تجمعی روی نخستین بعد ناتکی یا dim، با همان گزینه‌های cumsum.
 
-### `min`
+### `cummin`
 
-`min` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+`cummin` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
 
 ```matlab
-m = min(A)  یا  C = min(A, B)
+[M, I] = cummin(A)  یا  cummin(A, dim, 'reverse')
 ```
 
 Example:
 
 ```matlab
-m = min([3 1 4])
+M = cummin([3 1 4 1 5])
 ```
 
 Persian description (original help):
 
-> کوچک‌ترین عنصر A (همهٔ ماتریس، نه ستون‌به‌ستون)؛ با دو ورودی کمینهٔ عنصربه‌عنصر با پخش ضمنی و NaN نادیده گرفته می‌شود.
+> کمینهٔ تجمعی روی نخستین بعد ناتکی یا dim، با اندیس جای کمینه در خروجی دوم؛ NaN پیش‌فرض کنار گذاشته می‌شود و 'includenan' از نخستین NaN به بعد همه را NaN می‌کند و 'reverse' از انتها انباشته می‌کند.
+
+### `cummax`
+
+`cummax` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[M, I] = cummax(A)  یا  cummax(A, dim, 'reverse')
+```
+
+Example:
+
+```matlab
+M = cummax([3 1 4 1 5])
+```
+
+Persian description (original help):
+
+> بیشینهٔ تجمعی روی نخستین بعد ناتکی یا dim، با اندیس جای بیشینه در خروجی دوم و همان گزینه‌های cummin.
+
+### `movmean`
+
+`movmean` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movmean(A, k)  یا  movmean(A, [kb kf], dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+M = movmean([4 8 6 -1 -2 -3 -1 3 4 5], 3)
+```
+
+Persian description (original help):
+
+> میانگین متحرک پنجرهٔ لغزان: k فرد مرکز روی عنصر جاری و k زوج مرکز روی جاری و پیشین است و [kb kf] به‌اندازهٔ kb پس و kf پیش می‌رود؛ سرها پیش‌فرض کوچک می‌شوند ('Endpoints' با 'discard' یا 'fill' یا عدد هم هست) و NaN پیش‌فرض نتیجه را NaN می‌کند مگر 'omitnan'.
+
+### `movsum`
+
+`movsum` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movsum(A, k)  یا  movsum(A, [kb kf], dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+M = movsum([1 2 3 4], 3)
+```
+
+Persian description (original help):
+
+> مجموع متحرک پنجرهٔ لغزان با همان قاعدهٔ پنجره و سرهای movmean؛ پنجرهٔ سراسر NaN با 'omitnan' صفر می‌شود.
+
+### `movprod`
+
+`movprod` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movprod(A, k)  یا  movprod(A, [kb kf], dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+M = movprod([1 2 3 4], 3)
+```
+
+Persian description (original help):
+
+> حاصل‌ضرب متحرک پنجرهٔ لغزان با همان قاعدهٔ پنجره و سرهای movmean؛ پنجرهٔ سراسر NaN با 'omitnan' یک می‌شود.
+
+### `movmedian`
+
+`movmedian` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movmedian(A, k)  یا  movmedian(A, [kb kf], dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+M = movmedian([1 5 2 4], 3)
+```
+
+Persian description (original help):
+
+> میانهٔ متحرک پنجرهٔ لغزان با همان قاعدهٔ پنجره و سرهای movmean.
+
+### `movmin`
+
+`movmin` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movmin(A, k)  یا  movmin(A, [kb kf], dim, 'includenan')
+```
+
+Example:
+
+```matlab
+M = movmin([4 8 NaN -1 -2 -3 NaN 3 4 5], 3)
+```
+
+Persian description (original help):
+
+> کمینهٔ متحرک پنجرهٔ لغزان؛ بر خلاف movmean، NaN پیش‌فرض کنار گذاشته می‌شود و 'Endpoints' با 'fill' سرها را با Inf پر می‌کند تا کمینهٔ سرها بماند.
+
+### `movmax`
+
+`movmax` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movmax(A, k)  یا  movmax(A, [kb kf], dim, 'includenan')
+```
+
+Example:
+
+```matlab
+M = movmax([1 5 2 4], 3)
+```
+
+Persian description (original help):
+
+> بیشینهٔ متحرک پنجرهٔ لغزان؛ NaN پیش‌فرض کنار گذاشته می‌شود و 'Endpoints' با 'fill' سرها را با ‎-Inf پر می‌کند.
+
+### `movstd`
+
+`movstd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movstd(A, k)  یا  movstd(A, k, w, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+M = movstd([1 2 3], 3)
+```
+
+Persian description (original help):
+
+> انحراف معیار متحرک پنجرهٔ لغزان؛ وزن w صفر پیش‌فرض بر شمار پنجره منهای یک و w یک بر خود شمار تقسیم می‌کند و پنجرهٔ تک‌نقطه‌ای صفر است.
+
+### `movvar`
+
+`movvar` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movvar(A, k)  یا  movvar(A, k, w, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+M = movvar([1 2 3], 3)
+```
+
+Persian description (original help):
+
+> واریانس متحرک پنجرهٔ لغزان با همان وزن w در movstd.
+
+### `movmad`
+
+`movmad` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+M = movmad(A, k)  یا  movmad(A, [kb kf], dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+M = movmad([1 2 3], 3)
+```
+
+Persian description (original help):
+
+> میانهٔ انحراف مطلق متحرک پنجرهٔ لغزان: میانهٔ |x - median(x)| در هر پنجره، با همان قاعدهٔ پنجره و سرهای movmean.
+
+### `isoutlier`
+
+`isoutlier` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = isoutlier(A)  یا  [TF, L, U, C] = isoutlier(A, 'mean')
+```
+
+Example:
+
+```matlab
+TF = isoutlier([57 59 60 100 59 58 300])
+```
+
+Persian description (original help):
+
+> جای داده‌های پرت را منطقی نشان می‌دهد: پیش‌فرض بیش از سه MAD مقیاس‌شده از میانه، 'mean' بیش از سه انحراف معیار از میانگین، 'quartiles' بیش از 1.5 دامنهٔ چارکی، 'percentiles' بیرون صدک‌های داده‌شده، 'grubbs' و 'gesd' آزمون‌های تکراری و 'movmedian'/'movmean' صورت محلی پنجره‌ای. روی نخستین بعد ناتکی کار می‌کند مگر dim داده شود؛ L و U آستانه‌ها و C مرکز است و 'ThresholdFactor' ضریب آستانه را عوض می‌کند.
+
+### `filloutliers`
+
+`filloutliers` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = filloutliers(A, 'linear')  یا  [B, TF, L, U, C] = filloutliers(A, 'clip', 'mean')
+```
+
+Example:
+
+```matlab
+B = filloutliers([57 59 60 100 59 58 300], 'nearest')
+```
+
+Persian description (original help):
+
+> پرت‌ها را پیدا و جایگزین می‌کند: روش پرکردن عدد اسکالر یا 'center' یا 'clip' یا 'previous'/'next'/'nearest' یا درون‌یابی 'linear'/'spline'/'pchip'/'makima' است و روش تشخیص همان isoutlier است. 'OutlierLocations' جای‌های معلوم را می‌دهد و TF جای پرشده‌ها را نشان می‌دهد.
+
+### `rmoutliers`
+
+`rmoutliers` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = rmoutliers(A)  یا  [B, TF] = rmoutliers(A, 'quartiles')
+```
+
+Example:
+
+```matlab
+B = rmoutliers([57 59 60 100 59 58 300])
+```
+
+Persian description (original help):
+
+> پرت‌ها را حذف می‌کند: بردار عنصرهای پرت را از دست می‌دهد و ماتریس هر سطری را که در ستونی پرت دارد؛ TF جای حذف‌شده‌هاست. روش تشخیص همان isoutlier است.
+
+### `smoothdata`
+
+`smoothdata` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = smoothdata(A)  یا  [B, winsize] = smoothdata(A, 'movmedian', 5)
+```
+
+Example:
+
+```matlab
+B = smoothdata([4 8 6 -1 -2 -3 -1 3 4 5], 'movmean', 3)
+```
+
+Persian description (original help):
+
+> داده را هموار می‌کند: 'movmean' پیش‌فرض و 'movmedian' و 'gaussian' با انحراف معیار یک‌پنجم پنجره و 'lowess'/'loess' رگرسیون محلی خطی/درجه‌دو و 'rlowess'/'rloess' صورت استوار آن‌ها و 'sgolay' با 'Degree' پیش‌فرض 2. بی‌پنجره اندازهٔ پنجره از داده برآورد و در winsize برگردانده می‌شود؛ NaN پیش‌فرض کنار گذاشته می‌شود مگر 'includenan'.
+
+### `rescale`
+
+`rescale` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = rescale(A)  یا  B = rescale(A, -1, 1, 'InputMin', 0, 'InputMax', 10)
+```
+
+Example:
+
+```matlab
+B = rescale(1:5)
+```
+
+Persian description (original help):
+
+> عنصرها را به بازهٔ [l, u] می‌برد (پیش‌فرض [0, 1])؛ پیش از مقیاس، داده به ['InputMin', 'InputMax'] بریده می‌شود (پیش‌فرض کمینه و بیشینهٔ خود داده) و ورودی ثابت کران پایین را می‌دهد. کران‌ها می‌توانند برداری باشند تا هر ستون یا سطر جدا مقیاس شود.
+
+### `standardizeMissing`
+
+`standardizeMissing` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = standardizeMissing(A, -999)  یا  B = standardizeMissing(A, [-99 999])
+```
+
+Example:
+
+```matlab
+B = standardizeMissing([2 5 -999 4], -999)
+```
+
+Persian description (original help):
+
+> مقادیر نگهبانِ داده‌شده را به مقدار گمشدهٔ نوع داده بدل می‌کند: NaN برای عددی و <missing> برای رشته و NaT برای datetime، تا ismissing و fillmissing و rmmissing آن‌ها را ببینند.
+
+### `min`
+
+`min` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+m = min(A)  یا  [m, i] = min(A, [], dim)  یا  C = min(A, B)
+```
+
+Example:
+
+```matlab
+[m, i] = min([3 1 4])
+```
+
+Persian description (original help):
+
+> کوچک‌ترین عنصر A (بی‌dim همهٔ ماتریس، نه ستون‌به‌ستون — تفاوت D02)؛ با dim/vecdim/'all' روی همان بعد و i اندیس آن است. NaN پیش‌فرض نادیده گرفته می‌شود ('omitnan') و با 'includenan' نتیجه NaN است؛ مختلط با قدرمطلق و سپس فاز سنجیده می‌شود. با دو ورودی کمینهٔ عنصربه‌عنصر با پخش ضمنی است.
 
 ### `max`
 
 `max` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
 
 ```matlab
-m = max(A)  یا  C = max(A, B)
+m = max(A)  یا  [m, i] = max(A, [], dim)  یا  C = max(A, B)
 ```
 
 Example:
 
 ```matlab
-m = max([3 1 4])
+[m, i] = max([3 1 4])
 ```
 
 Persian description (original help):
 
-> بزرگ‌ترین عنصر A (همهٔ ماتریس، نه ستون‌به‌ستون)؛ با دو ورودی بیشینهٔ عنصربه‌عنصر با پخش ضمنی و NaN نادیده گرفته می‌شود.
+> بزرگ‌ترین عنصر A (بی‌dim همهٔ ماتریس، نه ستون‌به‌ستون — تفاوت D02)؛ با dim/vecdim/'all' روی همان بعد و i اندیس آن است. NaN پیش‌فرض نادیده گرفته می‌شود ('omitnan') و با 'includenan' نتیجه NaN است؛ مختلط با قدرمطلق و سپس فاز سنجیده می‌شود. با دو ورودی بیشینهٔ عنصربه‌عنصر با پخش ضمنی است.
+
+### `bounds`
+
+`bounds` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[lo, hi] = bounds(A, dim)  یا  bounds(A, 'all')
+```
+
+Example:
+
+```matlab
+[lo, hi] = bounds([2 4 -1 10])
+```
+
+Persian description (original help):
+
+> کمینه و بیشینه با هم روی نخستین بعد ناتکی یا dim یا vecdim یا همهٔ عنصرها؛ NaN پیش‌فرض کنار گذاشته می‌شود مگر 'includenan'.
+
+### `accumarray`
+
+`accumarray` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+A = accumarray(subs, val, sz, fun, fillval, issparse)
+```
+
+Example:
+
+```matlab
+A = accumarray([1;2;4;2;4], 101:105)
+```
+
+Persian description (original help):
+
+> انباشتن مقدارها در زیرنویس‌ها: subs برداری فهرست زیرنویس یک‌بعدی و subs ماتریسی هر سطرش یک زیرنویس و subs سلولی هر بردارش یک بعد است؛ val اسکالر برای همه تکرار می‌شود و پیش‌فرض جمع است. fun دستگیره‌ای است که بردار ستونی گروه را می‌گیرد و اسکالر (یا سلول 1x1 برای خروجی سلولی) می‌دهد؛ خانهٔ خالی fillval می‌گیرد و برای @min/@max پیش‌فرض NaN است؛ issparse خروجی sparse می‌دهد.
+
+### `blkdiag`
+
+`blkdiag` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Y = blkdiag(A, B, ...)
+```
+
+Example:
+
+```matlab
+Y = blkdiag([1 2; 3 4], 5)
+```
+
+Persian description (original help):
+
+> ماتریس بلوک‌قطری از بلوک‌های داده‌شده با صفر در بیرون بلوک‌ها؛ اگر بلوکی sparse باشد خروجی sparse است.
+
+### `kron`
+
+`kron` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+K = kron(A, B)
+```
+
+Example:
+
+```matlab
+K = kron([1 2; 3 4], [0 5; 6 7])
+```
+
+Persian description (original help):
+
+> حاصل‌ضرب کرونکر: هر عنصر A در کل B ضرب و بلوک‌ها کنار هم چیده می‌شوند؛ اگر یکی sparse باشد خروجی sparse است.
 
 ### `sqrt`
 
@@ -336,18 +714,18 @@ Persian description (original help):
 `round` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
 
 ```matlab
-B = round(A)
+B = round(A)  یا  B = round(A, n)
 ```
 
 Example:
 
 ```matlab
-x = round(2.6)
+x = round(2.5)
 ```
 
 Persian description (original help):
 
-> گردکردن عنصربه‌عنصر به نزدیک‌ترین عدد صحیح.
+> گردکردن عنصربه‌عنصر به نزدیک‌ترین مقدار؛ نیم از صفر دور می‌شود (round(2.5) برابر 3 و round(-2.5) برابر -3) و n رقم پس از ممیز را نگه می‌دارد.
 
 ### `floor`
 
@@ -365,7 +743,7 @@ x = floor(2.9)
 
 Persian description (original help):
 
-> کف عنصربه‌عنصر: بزرگ‌ترین عدد صحیحِ کوچک‌تر یا مساوی.
+> کف عنصربه‌عنصر: بزرگ‌ترین عدد صحیحِ کوچک‌تر یا مساوی؛ برای مختلط بخش حقیقی و موهومی جدا گرد می‌شوند.
 
 ### `ceil`
 
@@ -383,7 +761,7 @@ x = ceil(2.1)
 
 Persian description (original help):
 
-> سقف عنصربه‌عنصر: کوچک‌ترین عدد صحیحِ بزرگ‌تر یا مساوی.
+> سقف عنصربه‌عنصر: کوچک‌ترین عدد صحیحِ بزرگ‌تر یا مساوی؛ برای مختلط بخش حقیقی و موهومی جدا گرد می‌شوند.
 
 ### `mod`
 
@@ -396,12 +774,12 @@ r = mod(a, b)
 Example:
 
 ```matlab
-r = mod(17, 5)
+r = mod(-3, 2)
 ```
 
 Persian description (original help):
 
-> باقیماندهٔ تقسیم a بر b، هم‌علامت با b؛ عنصربه‌عنصر هم کار می‌کند.
+> باقیماندهٔ تقسیم a بر b، هم‌علامت با b؛ mod(a, 0) خود a است؛ عنصربه‌عنصر هم کار می‌کند.
 
 ### `inv`
 
@@ -660,18 +1038,18 @@ Persian description (original help):
 `log2` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
 
 ```matlab
-y = log2(x)
+y = log2(x)  یا  [F, E] = log2(x)
 ```
 
 Example:
 
 ```matlab
-y = log2(1024)
+[F, E] = log2(12)
 ```
 
 Persian description (original help):
 
-> لگاریتم در پایهٔ 2 عنصر‌به‌عنصر؛ log2(1024) برابر 10 است.
+> لگاریتم در پایهٔ 2 عنصر‌به‌عنصر؛ log2(1024) برابر 10 است. صورت دوخروجی عدد را می‌شکافد: x = F.*2.^E با 0.5 <= abs(F) < 1 و برای صفر F و E هر دو صفرند.
 
 ### `log10`
 
@@ -833,7 +1211,7 @@ x = fix(-1.7)
 
 Persian description (original help):
 
-> گردکردن به سوی صفر عنصربه‌عنصر: fix(-1.7) برابر -1 است.
+> گردکردن به سوی صفر عنصربه‌عنصر: fix(-1.7) برابر -1 است؛ برای مختلط بخش حقیقی و موهومی جدا گرد می‌شوند.
 
 ### `eps`
 
@@ -1164,18 +1542,18 @@ Persian description (original help):
 `gcd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
 
 ```matlab
-g = gcd(a, b)
+g = gcd(a, b)  یا  [g, c, d] = gcd(a, b)
 ```
 
 Example:
 
 ```matlab
-g = gcd(12, 18)
+[g, c, d] = gcd(12, 18)
 ```
 
 Persian description (original help):
 
-> بزرگ‌ترین مقسوم‌علیه مشترک عددهای صحیح، عنصربه‌عنصر؛ gcd(0,0) برابر 0 است.
+> بزرگ‌ترین مقسوم‌علیه مشترک عددهای صحیح، عنصربه‌عنصر؛ gcd(0,0) برابر 0 است. صورت سه‌خروجی ضرایب بزو را هم می‌دهد: g = a.*c + b.*d.
 
 ### `lcm`
 
@@ -1194,6 +1572,60 @@ m = lcm(4, 6)
 Persian description (original help):
 
 > کوچک‌ترین مضرب مشترک عددهای صحیح، عنصربه‌عنصر.
+
+### `dot`
+
+`dot` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+c = dot(A, B)  یا  c = dot(A, B, dim)
+```
+
+Example:
+
+```matlab
+c = dot([1 2 3], [4 5 6])
+```
+
+Persian description (original help):
+
+> ضرب داخلی sum(conj(A).*B) روی نخستین بعد ناتکی یا dim؛ بردارهای هم‌طول هر جهتی داشته باشند ستونی خوانده می‌شوند و ماتریس‌ها هم‌اندازه ستون‌به‌ستون ضرب داخلی می‌گیرند.
+
+### `cross`
+
+`cross` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+c = cross(A, B)  یا  c = cross(A, B, dim)
+```
+
+Example:
+
+```matlab
+c = cross([1 0 0], [0 1 0])
+```
+
+Persian description (original help):
+
+> ضرب خارجی بردارهای سه‌تایی روی نخستین بعد با اندازهٔ 3 یا dim؛ A و B هم‌اندازه‌اند و هر بردار سه‌تایی متناظر جدا ضرب خارجی می‌گیرد.
+
+### `pow2`
+
+`pow2` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = pow2(e)  یا  y = pow2(x, e)
+```
+
+Example:
+
+```matlab
+y = pow2(1.5, 10)
+```
+
+Persian description (original help):
+
+> pow2(e) برابر 2.^e است و pow2(x, e) برابر x.*2.^fix(e)، مقیاس دقیق دودویی بی‌خطای گردکردن.
 
 ### `bitand`
 
@@ -1428,6 +1860,1410 @@ d = base2dec('Z', 36)
 Persian description (original help):
 
 > رشتهٔ رقم‌های مبنای 2 تا 36 به عدد؛ سلول رشته‌ها بردار ستونی است و رقم بیرون از مبنا خطاست.
+
+### `sind`
+
+`sind` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = sind(x)
+```
+
+Example:
+
+```matlab
+y = sind(30)
+```
+
+Persian description (original help):
+
+> سینوس زاویهٔ درجه‌ای عنصر‌به‌عنصر؛ در زاویه‌های خاص دقیق است: sind(30) برابر 0.5 و sind(180) برابر 0.
+
+### `cosd`
+
+`cosd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = cosd(x)
+```
+
+Example:
+
+```matlab
+y = cosd(60)
+```
+
+Persian description (original help):
+
+> کسینوس زاویهٔ درجه‌ای عنصر‌به‌عنصر؛ cosd(90) دقیقاً 0 و cosd(60) دقیقاً 0.5 است.
+
+### `tand`
+
+`tand` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = tand(x)
+```
+
+Example:
+
+```matlab
+y = tand(45)
+```
+
+Persian description (original help):
+
+> تانژانت زاویهٔ درجه‌ای عنصر‌به‌عنصر؛ tand(45) برابر 1 و tand(90) برابر Inf است.
+
+### `secd`
+
+`secd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = secd(x)
+```
+
+Example:
+
+```matlab
+y = secd(60)
+```
+
+Persian description (original help):
+
+> سکانت زاویهٔ درجه‌ای: 1/cosd(x) عنصر‌به‌عنصر؛ secd(90) برابر Inf است.
+
+### `cscd`
+
+`cscd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = cscd(x)
+```
+
+Example:
+
+```matlab
+y = cscd(30)
+```
+
+Persian description (original help):
+
+> کسکانت زاویهٔ درجه‌ای: 1/sind(x) عنصر‌به‌عنصر؛ cscd(30) برابر 2 است.
+
+### `cotd`
+
+`cotd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = cotd(x)
+```
+
+Example:
+
+```matlab
+y = cotd(45)
+```
+
+Persian description (original help):
+
+> کتانژانت زاویهٔ درجه‌ای: 1/tand(x) عنصر‌به‌عنصر؛ cotd(45) برابر 1 و cotd(90) برابر 0 است.
+
+### `asind`
+
+`asind` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = asind(x)
+```
+
+Example:
+
+```matlab
+y = asind(0.5)
+```
+
+Persian description (original help):
+
+> آرک‌سینوس با خروجی درجه در [-90,90]؛ بیرون [-1,1] خروجی مختلط است.
+
+### `acosd`
+
+`acosd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acosd(x)
+```
+
+Example:
+
+```matlab
+y = acosd(0.5)
+```
+
+Persian description (original help):
+
+> آرک‌کسینوس با خروجی درجه در [0,180]؛ بیرون [-1,1] خروجی مختلط است.
+
+### `atand`
+
+`atand` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = atand(x)
+```
+
+Example:
+
+```matlab
+y = atand(1)
+```
+
+Persian description (original help):
+
+> آرک‌تانژانت با خروجی درجه در (-90,90).
+
+### `atan2d`
+
+`atan2d` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+p = atan2d(y, x)
+```
+
+Example:
+
+```matlab
+p = atan2d(1, -1)
+```
+
+Persian description (original help):
+
+> آرک‌تانژانت چهارربعی با خروجی درجه در (-180,180]؛ atan2d(1,-1) برابر 135 است.
+
+### `asecd`
+
+`asecd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = asecd(x)
+```
+
+Example:
+
+```matlab
+y = asecd(2)
+```
+
+Persian description (original help):
+
+> آرک‌سکانت با خروجی درجه: acosd(1/x).
+
+### `acscd`
+
+`acscd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acscd(x)
+```
+
+Example:
+
+```matlab
+y = acscd(2)
+```
+
+Persian description (original help):
+
+> آرک‌کسکانت با خروجی درجه: asind(1/x).
+
+### `acotd`
+
+`acotd` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acotd(x)
+```
+
+Example:
+
+```matlab
+y = acotd(1)
+```
+
+Persian description (original help):
+
+> آرک‌کتانژانت با خروجی درجه در (0,180)؛ acotd(-1) برابر 135 است.
+
+### `sec`
+
+`sec` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = sec(x)
+```
+
+Example:
+
+```matlab
+y = sec(0)
+```
+
+Persian description (original help):
+
+> سکانت رادیانی عنصر‌به‌عنصر: 1/cos(x).
+
+### `csc`
+
+`csc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = csc(x)
+```
+
+Example:
+
+```matlab
+y = csc(pi/2)
+```
+
+Persian description (original help):
+
+> کسکانت رادیانی عنصر‌به‌عنصر: 1/sin(x).
+
+### `cot`
+
+`cot` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = cot(x)
+```
+
+Example:
+
+```matlab
+y = cot(pi/4)
+```
+
+Persian description (original help):
+
+> کتانژانت رادیانی عنصر‌به‌عنصر: 1/tan(x).
+
+### `asec`
+
+`asec` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = asec(x)
+```
+
+Example:
+
+```matlab
+y = asec(2)
+```
+
+Persian description (original help):
+
+> آرک‌سکانت رادیانی: acos(1/x).
+
+### `acsc`
+
+`acsc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acsc(x)
+```
+
+Example:
+
+```matlab
+y = acsc(2)
+```
+
+Persian description (original help):
+
+> آرک‌کسکانت رادیانی: asin(1/x).
+
+### `acot`
+
+`acot` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acot(x)
+```
+
+Example:
+
+```matlab
+y = acot(1)
+```
+
+Persian description (original help):
+
+> آرک‌کتانژانت رادیانی در (0,pi)؛ acot(0) برابر pi/2 و acot(-1) برابر 3*pi/4 است.
+
+### `coth`
+
+`coth` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = coth(x)
+```
+
+Example:
+
+```matlab
+y = coth(1)
+```
+
+Persian description (original help):
+
+> کتانژانت هذلولوی عنصر‌به‌عنصر: 1/tanh(x)؛ coth(0) برابر Inf است.
+
+### `sech`
+
+`sech` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = sech(x)
+```
+
+Example:
+
+```matlab
+y = sech(0)
+```
+
+Persian description (original help):
+
+> سکانت هذلولوی عنصر‌به‌عنصر: 1/cosh(x)؛ sech(0) برابر 1 است.
+
+### `csch`
+
+`csch` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = csch(x)
+```
+
+Example:
+
+```matlab
+y = csch(1)
+```
+
+Persian description (original help):
+
+> کسکانت هذلولوی عنصر‌به‌عنصر: 1/sinh(x).
+
+### `asinh`
+
+`asinh` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = asinh(x)
+```
+
+Example:
+
+```matlab
+y = asinh(1)
+```
+
+Persian description (original help):
+
+> آرک‌سینوس هذلولوی عنصر‌به‌عنصر.
+
+### `acosh`
+
+`acosh` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acosh(x)
+```
+
+Example:
+
+```matlab
+y = acosh(2)
+```
+
+Persian description (original help):
+
+> آرک‌کسینوس هذلولوی عنصر‌به‌عنصر؛ برای x کوچک‌تر از 1 خروجی مختلط است.
+
+### `atanh`
+
+`atanh` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = atanh(x)
+```
+
+Example:
+
+```matlab
+y = atanh(0.5)
+```
+
+Persian description (original help):
+
+> آرک‌تانژانت هذلولوی عنصر‌به‌عنصر؛ بیرون (-1,1) خروجی مختلط است.
+
+### `acoth`
+
+`acoth` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acoth(x)
+```
+
+Example:
+
+```matlab
+y = acoth(2)
+```
+
+Persian description (original help):
+
+> آرک‌کتانژانت هذلولوی: atanh(1/x).
+
+### `asech`
+
+`asech` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = asech(x)
+```
+
+Example:
+
+```matlab
+y = asech(1)
+```
+
+Persian description (original help):
+
+> آرک‌سکانت هذلولوی: acosh(1/x)؛ asech(1) برابر 0 است.
+
+### `acsch`
+
+`acsch` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = acsch(x)
+```
+
+Example:
+
+```matlab
+y = acsch(1)
+```
+
+Persian description (original help):
+
+> آرک‌کسکانت هذلولوی: asinh(1/x).
+
+### `expm1`
+
+`expm1` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = expm1(x)
+```
+
+Example:
+
+```matlab
+y = expm1(1)
+```
+
+Persian description (original help):
+
+> e^x منهای 1 با دقت کامل برای x کوچک، بی‌حذف رقم: expm1(1e-16) برابر 1e-16 است نه 0.
+
+### `log1p`
+
+`log1p` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = log1p(x)
+```
+
+Example:
+
+```matlab
+y = log1p(0.5)
+```
+
+Persian description (original help):
+
+> log(1+x) با دقت کامل برای x کوچک، بی‌حذف رقم.
+
+### `nthroot`
+
+`nthroot` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = nthroot(x, n)
+```
+
+Example:
+
+```matlab
+y = nthroot(27, 3)
+```
+
+Persian description (original help):
+
+> ریشهٔ nام حقیقی؛ برای x منفی n باید صحیح فرد باشد: nthroot(-27,3) برابر -3 است.
+
+### `realpow`
+
+`realpow` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = realpow(x, p)
+```
+
+Example:
+
+```matlab
+y = realpow(-2, 3)
+```
+
+Persian description (original help):
+
+> توان حقیقی؛ پایهٔ منفی با توان غیرصحیح خطاست، بر خلاف x.^p که مختلط می‌دهد.
+
+### `reallog`
+
+`reallog` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = reallog(x)
+```
+
+Example:
+
+```matlab
+y = reallog(exp(1))
+```
+
+Persian description (original help):
+
+> لگاریتم طبیعی حقیقی؛ ورودی منفی خطاست، بر خلاف log که مختلط می‌دهد.
+
+### `realsqrt`
+
+`realsqrt` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = realsqrt(x)
+```
+
+Example:
+
+```matlab
+y = realsqrt(4)
+```
+
+Persian description (original help):
+
+> جذر حقیقی؛ ورودی منفی خطاست، بر خلاف sqrt که مختلط می‌دهد.
+
+### `deg2rad`
+
+`deg2rad` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+r = deg2rad(d)
+```
+
+Example:
+
+```matlab
+r = deg2rad(180)
+```
+
+Persian description (original help):
+
+> بدل درجه به رادیان عنصر‌به‌عنصر: deg2rad(180) برابر pi است.
+
+### `rad2deg`
+
+`rad2deg` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+d = rad2deg(r)
+```
+
+Example:
+
+```matlab
+d = rad2deg(pi)
+```
+
+Persian description (original help):
+
+> بدل رادیان به درجه عنصر‌به‌عنصر: rad2deg(pi) برابر 180 است.
+
+### `cart2pol`
+
+`cart2pol` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[theta, rho] = cart2pol(x, y)  یا  [theta, rho, z] = cart2pol(x, y, z)
+```
+
+Example:
+
+```matlab
+[theta, rho] = cart2pol(1, 1)
+```
+
+Persian description (original help):
+
+> مختصات دکارتی به قطبی (رادیان)؛ z اگر داده شود دست‌نخورده برمی‌گردد.
+
+### `pol2cart`
+
+`pol2cart` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[x, y] = pol2cart(theta, rho)  یا  [x, y, z] = pol2cart(theta, rho, z)
+```
+
+Example:
+
+```matlab
+[x, y] = pol2cart(pi/4, sqrt(2))
+```
+
+Persian description (original help):
+
+> مختصات قطبی (رادیان) به دکارتی؛ z اگر داده شود دست‌نخورده برمی‌گردد.
+
+### `cart2sph`
+
+`cart2sph` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[az, el, r] = cart2sph(x, y, z)
+```
+
+Example:
+
+```matlab
+[az, el, r] = cart2sph(1, 0, 0)
+```
+
+Persian description (original help):
+
+> مختصات دکارتی به کروی: آزیموت و ارتفاع رادیانی و شعاع.
+
+### `sph2cart`
+
+`sph2cart` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[x, y, z] = sph2cart(az, el, r)
+```
+
+Example:
+
+```matlab
+[x, y, z] = sph2cart(0, 0, 1)
+```
+
+Persian description (original help):
+
+> مختصات کروی (آزیموت و ارتفاع رادیانی و شعاع) به دکارتی.
+
+### `factorial`
+
+`factorial` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+f = factorial(n)
+```
+
+Example:
+
+```matlab
+f = factorial(5)
+```
+
+Persian description (original help):
+
+> فاکتوریل عدد صحیح نامنفی عنصر‌به‌عنصر؛ factorial(0) برابر 1 و از 171 به بعد Inf است.
+
+### `nchoosek`
+
+`nchoosek` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+c = nchoosek(n, k)  یا  C = nchoosek(v, k)
+```
+
+Example:
+
+```matlab
+c = nchoosek(5, 2)
+```
+
+Persian description (original help):
+
+> با n اسکالر ضریب دوجمله‌ای دقیق است؛ با بردار v همهٔ ترکیب‌های kتایی، هر ترکیب یک سطر.
+
+### `perms`
+
+`perms` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+P = perms(v)
+```
+
+Example:
+
+```matlab
+P = perms(1:3)
+```
+
+Persian description (original help):
+
+> همهٔ جایگشت‌های v، هر جایگشت یک سطر، به ترتیب وارونهٔ لغت‌نامه‌ای متلب.
+
+### `primes`
+
+`primes` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+p = primes(n)
+```
+
+Example:
+
+```matlab
+p = primes(20)
+```
+
+Persian description (original help):
+
+> عددهای اول تا n به صورت بردار سطری؛ primes(10) برابر [2 3 5 7] است.
+
+### `isprime`
+
+`isprime` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tf = isprime(n)
+```
+
+Example:
+
+```matlab
+tf = isprime([2 3 4])
+```
+
+Persian description (original help):
+
+> آیا هر عنصر عدد اول است؛ خروجی منطقی هم‌اندازهٔ ورودی.
+
+### `factor`
+
+`factor` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+f = factor(n)
+```
+
+Example:
+
+```matlab
+f = factor(360)
+```
+
+Persian description (original help):
+
+> عامل‌های اول n با تکرار، صعودی، بردار سطری؛ factor(360) برابر [2 2 2 3 3 5] است.
+
+### `gamma`
+
+`gamma` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gamma(x)
+```
+
+Example:
+
+```matlab
+y = gamma(0.5)
+```
+
+Persian description (original help):
+
+> تابع گاما عنصر‌به‌عنصر؛ gamma(0.5) برابر sqrt(pi) و gamma(5) برابر 24 است.
+
+### `gammaln`
+
+`gammaln` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gammaln(x)
+```
+
+Example:
+
+```matlab
+y = gammaln(5)
+```
+
+Persian description (original help):
+
+> لگاریتم قدرمطلق تابع گاما، برای x بزرگ بی‌سرریز.
+
+### `beta`
+
+`beta` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = beta(a, b)
+```
+
+Example:
+
+```matlab
+y = beta(2, 3)
+```
+
+Persian description (original help):
+
+> تابع بتا: gamma(a)gamma(b)/gamma(a+b) عنصر‌به‌عنصر.
+
+### `betaln`
+
+`betaln` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = betaln(a, b)
+```
+
+Example:
+
+```matlab
+y = betaln(2, 3)
+```
+
+Persian description (original help):
+
+> لگاریتم تابع بتا، بی‌سرریز برای آرگومان بزرگ.
+
+### `erf`
+
+`erf` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = erf(x)
+```
+
+Example:
+
+```matlab
+y = erf(1)
+```
+
+Persian description (original help):
+
+> تابع خطا عنصر‌به‌عنصر؛ erf(0) برابر 0 و erf(1) تقریباً 0.8427 است.
+
+### `erfc`
+
+`erfc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = erfc(x)
+```
+
+Example:
+
+```matlab
+y = erfc(1)
+```
+
+Persian description (original help):
+
+> تابع خطای مکمل: 1-erf(x) با دقت کامل برای x بزرگ.
+
+### `erfinv`
+
+`erfinv` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = erfinv(x)
+```
+
+Example:
+
+```matlab
+y = erfinv(0.5)
+```
+
+Persian description (original help):
+
+> وارون تابع خطا؛ erfinv(1) برابر Inf است.
+
+### `erfcinv`
+
+`erfcinv` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = erfcinv(x)
+```
+
+Example:
+
+```matlab
+y = erfcinv(0.5)
+```
+
+Persian description (original help):
+
+> وارون تابع خطای مکمل.
+
+### `psi`
+
+`psi` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = psi(x)  یا  y = psi(k, x)
+```
+
+Example:
+
+```matlab
+y = psi(1)
+```
+
+Persian description (original help):
+
+> تابع دیگاما psi(x) و پلی‌گامای مرتبهٔ k با psi(k,x)؛ psi(1) برابر منفی ثابت اویلر است.
+
+### `besselj`
+
+`besselj` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[J, ierr] = besselj(nu, Z, scale)
+```
+
+Example:
+
+```matlab
+j = besselj(0, 1)
+```
+
+Persian description (original help):
+
+> تابع بسل نوع نخست J_nu(Z) با مرتبهٔ حقیقی nu و آرگومان مختلط Z؛ nu و Z پخش می‌شوند و nu سطری در برابر Z ستونی جدول مقدار می‌سازد. scale=1 خروجی را در exp(-abs(imag(Z))) ضرب می‌کند تا برای بخش موهومی بزرگ سرریز نشود؛ ierr صفر است مگر سرریز که 2 است. besselj(0,1) تقریباً 0.7652 است.
+
+### `bessely`
+
+`bessely` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Y, ierr] = bessely(nu, Z, scale)
+```
+
+Example:
+
+```matlab
+y = bessely(0, 1)
+```
+
+Persian description (original help):
+
+> تابع بسل نوع دوم Y_nu(Z) با مرتبهٔ حقیقی نامنفی nu؛ scale=1 مقیاس exp(-abs(imag(Z))) است و ierr صفر است مگر سرریز که 2 است. bessely(0,1) تقریباً 0.08826 است و bessely(0,0) برابر -Inf است.
+
+### `besseli`
+
+`besseli` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[I, ierr] = besseli(nu, Z, scale)
+```
+
+Example:
+
+```matlab
+i = besseli(0, 1)
+```
+
+Persian description (original help):
+
+> تابع بسل اصلاح‌شدهٔ نوع نخست I_nu(Z)؛ scale=1 مقیاس exp(-abs(real(Z))) است و besseli(0,1000,1) متناهی می‌ماند آنجا که صورت بی‌مقیاس Inf می‌شود؛ ierr سرریز 2 است. besseli(0,1) تقریباً 1.2661 است.
+
+### `besselk`
+
+`besselk` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[K, ierr] = besselk(nu, Z, scale)
+```
+
+Example:
+
+```matlab
+k = besselk(0, 1)
+```
+
+Persian description (original help):
+
+> تابع بسل اصلاح‌شدهٔ نوع دوم K_nu(Z)؛ scale=1 مقیاس exp(Z) است و ierr صفر است مگر سرریز که 2 است. besselk(0,1) تقریباً 0.4210 است.
+
+### `besselh`
+
+`besselh` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[H, ierr] = besselh(nu, K, Z, scale)
+```
+
+Example:
+
+```matlab
+h = besselh(0, 1, 1)
+```
+
+Persian description (original help):
+
+> تابع هنکل نوع K=1 یا 2: H = J + iY برای K=1 و J - iY برای K=2؛ scale=1 برای K=1 مقیاس exp(-iZ) و برای K=2 مقیاس exp(iZ) است. besselh(0,1,1) تقریباً 0.7652+0.08826i است.
+
+### `airy`
+
+`airy` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[w, ierr] = airy(k, Z, scale)
+```
+
+Example:
+
+```matlab
+w = airy(0)
+```
+
+Persian description (original help):
+
+> توابع ایری: k=0 یعنی Ai و k=1 مشتقش و k=2 یعنی Bi و k=3 مشتقش؛ airy(Z) همان airy(0,Z) است. scale=1 مقیاس نمایی مستند با zeta=2/3*Z*sqrt(Z) است. airy(0) تقریباً 0.3550 و airy(2,0) تقریباً 0.6149 است و Ai*Bi'-Ai'*Bi برابر 1/pi است.
+
+### `legendre`
+
+`legendre` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+P = legendre(n, X, normalization)
+```
+
+Example:
+
+```matlab
+p = legendre(2, 0:0.1:0.2)
+```
+
+Persian description (original help):
+
+> توابع لژاندر وابستهٔ درجهٔ n برای همهٔ مرتبه‌های m=0 تا n روی X در [-1,1] با عامل (-1)^m؛ برای X برداری هر سطر یک m است. normalization یکی از 'unnorm' پیش‌فرض و 'sch' و 'norm' است. legendre(2,0) برابر [-0.5; 0; 3] است.
+
+### `betainc`
+
+`betainc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = betainc(x, a, b, type)
+```
+
+Example:
+
+```matlab
+y = betainc(0.5, 2, 3)
+```
+
+Persian description (original help):
+
+> تابع بتای ناقص نرمال‌شده I_x(a,b) برای x در [0,1] و a و b مثبت، عنصر‌به‌عنصر با پخش؛ type='upper' مکمل آن است. betainc(0.5,2,3) دقیقاً 0.6875 است.
+
+### `gammainc`
+
+`gammainc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gammainc(x, a, type)
+```
+
+Example:
+
+```matlab
+y = gammainc(1, 1)
+```
+
+Persian description (original help):
+
+> تابع گامای ناقص نرمال‌شدهٔ پایینی P(x,a) برای x و a نامنفی؛ type یکی از 'lower' پیش‌فرض و 'upper' و 'scaledlower' و 'scaledupper' است و صورت مقیاس‌شده در Gamma(a+1)*exp(x)/x^a ضرب می‌شود. gammainc(1,1) برابر 1-exp(-1) است.
+
+### `erfcx`
+
+`erfcx` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = erfcx(x)
+```
+
+Example:
+
+```matlab
+y = erfcx(1)
+```
+
+Persian description (original help):
+
+> تابع خطای مکمل مقیاس‌شده exp(x^2)*erfc(x) عنصر‌به‌عنصر، برای x بزرگ بی‌ازدست‌رفتن دقت؛ erfcx(0) برابر 1 و erfcx(1) تقریباً 0.4276 است.
+
+### `ellipke`
+
+`ellipke` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[K, E] = ellipke(m, tol)
+```
+
+Example:
+
+```matlab
+[K, E] = ellipke(0.5)
+```
+
+Persian description (original help):
+
+> انتگرال‌های بیضوی کامل نوع نخست K(m) و نوع دوم E(m) با پارامتر m=k^2 در [0,1]، عنصر‌به‌عنصر؛ ellipke(0) هر دو pi/2 و ellipke(1) برابر K=Inf و E=1 است و ellipke(0.5) تقریباً K=1.8541 و E=1.3506 می‌دهد.
+
+### `ellipj`
+
+`ellipj` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sn, cn, dn] = ellipj(u, m, tol)
+```
+
+Example:
+
+```matlab
+[sn, cn, dn] = ellipj(1, 0.5)
+```
+
+Persian description (original help):
+
+> توابع بیضوی ژاکوبی sn و cn و dn با پارامتر m در [0,1] و پخش u و m؛ m=0 یعنی sin و cos و 1 و m=1 یعنی tanh و sech و sech، و sn^2+cn^2 برابر 1 است.
+
+### `ellipkinc`
+
+`ellipkinc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+F = ellipkinc(phi, m, tol)
+```
+
+Example:
+
+```matlab
+F = ellipkinc(pi/4, 0.5)
+```
+
+Persian description (original help):
+
+> انتگرال بیضوی ناقص نوع نخست F(phi|m) با دامنهٔ phi و پارامتر m در [0,1]؛ ellipkinc(pi/2,m) همان K(m) کامل است و m=0 یعنی خود phi.
+
+### `ellipeinc`
+
+`ellipeinc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+E = ellipeinc(phi, m, tol)
+```
+
+Example:
+
+```matlab
+E = ellipeinc(pi/4, 0.5)
+```
+
+Persian description (original help):
+
+> انتگرال بیضوی ناقص نوع دوم E(phi|m) با دامنهٔ phi و پارامتر m در [0,1]؛ ellipeinc(pi/2,m) همان E(m) کامل است و m=0 یعنی خود phi.
+
+### `expint`
+
+`expint` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = expint(x)
+```
+
+Example:
+
+```matlab
+y = expint(1)
+```
+
+Persian description (original help):
+
+> انتگرال نمایی E1(x) عنصر‌به‌عنصر؛ expint(1) تقریباً 0.2194 و expint(0) برابر Inf است و روی محور حقیقی منفی برش شاخه دارد: expint(-1) برابر -1.8951-3.1416i است.
+
+### `sinint`
+
+`sinint` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = sinint(x)
+```
+
+Example:
+
+```matlab
+y = sinint(1)
+```
+
+Persian description (original help):
+
+> انتگرال سینوسی Si(x) عنصر‌به‌عنصر و فرد؛ sinint(1) تقریباً 0.9461 و sinint(Inf) برابر pi/2 است.
+
+### `cosint`
+
+`cosint` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = cosint(x)
+```
+
+Example:
+
+```matlab
+y = cosint(1)
+```
+
+Persian description (original help):
+
+> انتگرال کسینوسی Ci(x) عنصر‌به‌عنصر؛ cosint(1) تقریباً 0.3374 و cosint(Inf) برابر 0 است.
+
+### `fresnelc`
+
+`fresnelc` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = fresnelc(x)
+```
+
+Example:
+
+```matlab
+y = fresnelc(1)
+```
+
+Persian description (original help):
+
+> انتگرال فرنل C(x) عنصر‌به‌عنصر و فرد؛ fresnelc(1) تقریباً 0.7799 و fresnelc(Inf) برابر 0.5 است.
+
+### `fresnels`
+
+`fresnels` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = fresnels(x)
+```
+
+Example:
+
+```matlab
+y = fresnels(1)
+```
+
+Persian description (original help):
+
+> انتگرال فرنل S(x) عنصر‌به‌عنصر و فرد؛ fresnels(1) تقریباً 0.4383 و fresnels(Inf) برابر 0.5 است.
+
+### `dawson`
+
+`dawson` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = dawson(x)
+```
+
+Example:
+
+```matlab
+y = dawson(1)
+```
+
+Persian description (original help):
+
+> انتگرال داوسون exp(-x^2) ضرب در انتگرال exp(t^2) از 0 تا x، عنصر‌به‌عنصر و فرد؛ dawson(1) تقریباً 0.5381 است.
+
+### `erfi`
+
+`erfi` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = erfi(x)
+```
+
+Example:
+
+```matlab
+y = erfi(1)
+```
+
+Persian description (original help):
+
+> تابع خطای موهومی erfi(x) = -i*erf(i*x) عنصر‌به‌عنصر؛ erfi(1) تقریباً 1.6504 و erfi(1i) برابر 0.8427i است.
+
+### `betaincinv`
+
+`betaincinv` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = betaincinv(y, a, b, type)
+```
+
+Example:
+
+```matlab
+x = betaincinv(0.6875, 2, 3)
+```
+
+Persian description (original help):
+
+> وارون بتای ناقص نرمال‌شده: x چنان‌که betainc(x,a,b) برابر y شود، برای y در [0,1] و a و b مثبت؛ type='upper' مکمل را وارون می‌کند. betaincinv(0.6875,2,3) برابر 0.5 است.
+
+### `gammaincinv`
+
+`gammaincinv` belongs to the Matrices and numbers group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = gammaincinv(y, a, type)
+```
+
+Example:
+
+```matlab
+x = gammaincinv(0.5, 2)
+```
+
+Persian description (original help):
+
+> وارون گامای ناقص نرمال‌شده: x چنان‌که gammainc(x,a) برابر y شود، برای y در [0,1] و a مثبت؛ type='upper' مکمل را وارون می‌کند. gammaincinv(1-exp(-1),1) برابر 1 است.
 
 ### `gallery`
 
@@ -1664,6 +3500,150 @@ B = repmat([1 2], 2, 3)
 Persian description (original help):
 
 > A را کاشی‌وار تکرار می‌کند؛ repmat(A,k) یعنی k×k کاشی و بعد سوم صفحه‌های تکراری می‌سازد.
+
+### `repelem`
+
+`repelem` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = repelem(A, r1, ..., rN)  یا  u = repelem(v, n)
+```
+
+Example:
+
+```matlab
+B = repelem([1 2; 3 4], 3, 2)
+```
+
+Persian description (original help):
+
+> تکرار هر عنصر: در صورت برداری n اسکالر یا هم‌طول v است و صفر عنصر را حذف می‌کند؛ در صورت ماتریسی هر ri اسکالر یا هم‌طول بعد i است و هر عنصر بلوک r1 در r2 می‌شود.
+
+### `circshift`
+
+`circshift` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Y = circshift(A, K)  یا  circshift(A, K, dim)
+```
+
+Example:
+
+```matlab
+Y = circshift([1 2 3 4 5], 2)
+```
+
+Persian description (original help):
+
+> جابه‌جایی چرخه‌ای: K اسکالر روی نخستین بعد ناتکی و K برداری در هر بعد به‌اندازهٔ مؤلفه‌اش جابه‌جا می‌کند؛ مثبت به سوی انتهای بعد است و از طول بعد که گذشت می‌پیچد.
+
+### `shiftdim`
+
+`shiftdim` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = shiftdim(A, n)  یا  [B, n] = shiftdim(A)
+```
+
+Example:
+
+```matlab
+B = shiftdim([1 2 3], 1)
+```
+
+Persian description (original help):
+
+> بعدها را n گام به چپ می‌چرخاند و n منفی بعد تکی به آغاز می‌افزاید؛ صورت تک‌ورودی بعدهای تکی آغازین را برمی‌دارد و شمارشان را برمی‌گرداند.
+
+### `flipdim`
+
+`flipdim` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = flipdim(A, dim)
+```
+
+Example:
+
+```matlab
+B = flipdim([1 2; 3 4], 1)
+```
+
+Persian description (original help):
+
+> ترتیب عنصرها را در بعد dim وارونه می‌کند؛ صورت قدیمی flip(A, dim) است و بعد فراتر از بعدهای آرایه چیزی را عوض نمی‌کند.
+
+### `sub2ind`
+
+`sub2ind` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+ind = sub2ind(sz, row, col)
+```
+
+Example:
+
+```matlab
+ind = sub2ind([3 3], [2 3], [1 2])
+```
+
+Persian description (original help):
+
+> زیرنویس‌های سطر و ستون (و بعدهای بالاتر) را به اندیس خطی ستون‌به‌ستون بدل می‌کند؛ زیرنویس اسکالر گسترش می‌یابد و زیرنویس کمتر از بعدها یعنی آخری بقیهٔ بعدها را با هم می‌گیرد.
+
+### `ind2sub`
+
+`ind2sub` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[row, col] = ind2sub(sz, ind)
+```
+
+Example:
+
+```matlab
+[row, col] = ind2sub([3 3], [1 5 9])
+```
+
+Persian description (original help):
+
+> اندیس خطی را به زیرنویس‌های هر بعد برمی‌گرداند؛ خروجی کمتر از شمار بعدها یعنی خروجی آخر بقیهٔ بعدها را با هم دارد. وارون sub2ind است.
+
+### `mat2cell`
+
+`mat2cell` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = mat2cell(A, rowDist, colDist)
+```
+
+Example:
+
+```matlab
+C = mat2cell([1 2 3; 4 5 6], [1 1], [2 1])
+```
+
+Persian description (original help):
+
+> ماتریس را به سلول‌آرایه‌ای از زیرماتریس‌ها می‌برد؛ مجموع هر توزیع باید اندازهٔ همان بعد باشد و توزیع صفر تکهٔ تهی می‌دهد.
+
+### `pagefun`
+
+`pagefun` belongs to the Multidimensional arrays group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = pagefun(@f, A)  یا  pagefun(@f, A, B)
+```
+
+Example:
+
+```matlab
+B = pagefun(@mtimes, cat(3, [1 2; 3 4], [5 6; 7 8]), cat(3, [1 0; 0 1], [1 0; 0 1]))
+```
+
+Persian description (original help):
+
+> تابع f را روی هر صفحهٔ دوبعدی آرایهٔ چندبعدی اعمال می‌کند؛ بعدهای صفحه با گسترش تکی هم‌خوان می‌شوند و اندازهٔ صفحهٔ خروجی می‌تواند با ورودی فرق کند.
 
 ### `ndims`
 
@@ -2386,6 +4366,294 @@ e = regexptranslate('escape', 'a+b')
 Persian description (original help):
 
 > 'escape' همهٔ نویسه‌های خاص عبارت منظم را می‌گریزاند تا s عیناً تطابق یابد؛ 'wildcard' ستاره و پرسش را .* و . می‌کند و بقیه را می‌گریزاند. نتیجه هم‌نوع ورودی است.
+
+### `strfind`
+
+`strfind` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+k = strfind(str, pattern)
+```
+
+Example:
+
+```matlab
+k = strfind('Find the starting indices', 'in')
+```
+
+Persian description (original help):
+
+> اندیس آغاز هر رخداد pattern در str را برمی‌گرداند و رخدادهای هم‌پوشان را هم می‌شمارد؛ برای سلول رشته‌ها یا آرایهٔ رشته، سلول‌آرایه‌ای از بردار اندیس‌ها برمی‌گردد و نیافتن یعنی بردار تهی.
+
+### `strrep`
+
+`strrep` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+newStr = strrep(str, old, new)
+```
+
+Example:
+
+```matlab
+s = strrep('This is a string', 'is', 'IS')
+```
+
+Persian description (original help):
+
+> هر رخداد old را با new جایگزین می‌کند؛ نوع ورودی می‌ماند (char یا سلول رشته‌ها یا آرایهٔ رشته) و old/new سلولی عنصر‌به‌عنصر اعمال می‌شوند.
+
+### `strncmp`
+
+`strncmp` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = strncmp(s1, s2, n)
+```
+
+Example:
+
+```matlab
+TF = strncmp('April', 'Apr', 3)
+```
+
+Persian description (original help):
+
+> آیا n نویسهٔ نخست دو رشته برابرند؛ رشتهٔ کوتاه‌تر از n با تمام خودش سنجیده می‌شود و ورودی سلولی/رشته‌ای عنصر‌به‌عنصر با گسترش تکی است.
+
+### `strncmpi`
+
+`strncmpi` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = strncmpi(s1, s2, n)
+```
+
+Example:
+
+```matlab
+TF = strncmpi('April', 'APR', 3)
+```
+
+Persian description (original help):
+
+> چون strncmp ولی بی‌اعتنا به بزرگی و کوچکی حروف.
+
+### `strtok`
+
+`strtok` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[token, remain] = strtok(str, delimiters)
+```
+
+Example:
+
+```matlab
+[t, r] = strtok('This is a sample string')
+```
+
+Persian description (original help):
+
+> نخستین نشانهٔ رشته را جدا می‌کند: جداکننده‌های آغازین رد می‌شوند و remain از جداکنندهٔ پس از نشانه آغاز می‌شود؛ جداکنندهٔ پیش‌فرض فضای خالی است و با جداکنندهٔ نام‌برده فاصله نویسهٔ عادی است. تکرارش خط را نشانه‌به‌نشانه می‌پیماید.
+
+### `deblank`
+
+`deblank` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+s = deblank(str)
+```
+
+Example:
+
+```matlab
+s = deblank('hello   ')
+```
+
+Persian description (original help):
+
+> فضای خالی پایانی رشته را می‌برد و آغازین را نگه می‌دارد؛ نوع ورودی می‌ماند.
+
+### `blanks`
+
+`blanks` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+s = blanks(n)
+```
+
+Example:
+
+```matlab
+s = blanks(3)
+```
+
+Persian description (original help):
+
+> رشتهٔ char از n فاصله می‌سازد.
+
+### `int2str`
+
+`int2str` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+s = int2str(X)
+```
+
+Example:
+
+```matlab
+s = int2str([1 20 300])
+```
+
+Persian description (original help):
+
+> عددها را به نزدیک‌ترین عدد صحیح گرد و به رشته بدل می‌کند؛ سطرهای ماتریس با خط تازه و ستون‌ها هم‌تراز جدا می‌شوند.
+
+### `mat2str`
+
+`mat2str` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+s = mat2str(A, n, 'class')
+```
+
+Example:
+
+```matlab
+s = mat2str([1 2; 3 4])
+```
+
+Persian description (original help):
+
+> ماتریس را به رشتهٔ اجراشدنی بدل می‌کند، چون '[1 2;3 4]'، با n رقم معنادار (پیش‌فرض 15)؛ 'class' نام کلاس را هم می‌افزاید و eval(mat2str(A)) خود A است.
+
+### `str2num`
+
+`str2num` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = str2num(str)
+```
+
+Example:
+
+```matlab
+X = str2num('1 2; 3 4')
+```
+
+Persian description (original help):
+
+> رشتهٔ عددی را به ماتریس بدل می‌کند: '1 2; 3 4' ماتریس دوبعدی است؛ فقط عبارت عددی (عدد، ماتریس، عملگر، بازه و ثابت‌ها) در فضای کاری پاک ارزیابی می‌شود و هر شکست یا نام ناشناخته [] می‌دهد، پس متغیر فضای کاری نه وارد می‌شود نه ساخته.
+
+### `hex2num`
+
+`hex2num` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = hex2num(hexStr)
+```
+
+Example:
+
+```matlab
+x = hex2num('400921fb54442d18')
+```
+
+Persian description (original help):
+
+> رشتهٔ هگزادسیمال 16 رقمی IEEE 754 را به double بدل می‌کند؛ hex2num('400921fb54442d18') دقیقاً pi است و ورودی سلولی/رشته‌ای عنصر‌به‌عنصر است.
+
+### `num2hex`
+
+`num2hex` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+hexStr = num2hex(X)
+```
+
+Example:
+
+```matlab
+s = num2hex(pi)
+```
+
+Persian description (original help):
+
+> double را به رشتهٔ هگزادسیمال 16 رقمی IEEE 754 بدل می‌کند؛ آرایه سلول رشته‌ها می‌دهد و وارون hex2num است.
+
+### `sscanf`
+
+`sscanf` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[A, count, errmsg, nextindex] = sscanf(str, format, sizeA)
+```
+
+Example:
+
+```matlab
+A = sscanf('2.7183 3.1416', '%f')
+```
+
+Persian description (original help):
+
+> دادهٔ قالب‌دار را از رشته می‌خواند: قالب روی ورودی تکرار می‌شود، sizeA اسکالر سقف شمار و [m n] پرکردن ستون‌به‌ستون است، %* خواندن بی‌ذخیره و عدد پس از % پهنای میدان است؛ count شمار خوانده‌ها، errmsg پیام ناهمخوانی و nextindex موقعیت نویسهٔ بعدی است. قالب سراسر متنی (%s و %c) رشته می‌دهد.
+
+### `strsplit`
+
+`strsplit` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = strsplit(str, delimiter, 'CollapseDelimiters', tf)
+```
+
+Example:
+
+```matlab
+C = strsplit('one two three')
+```
+
+Persian description (original help):
+
+> رشته را بر جداکننده می‌برد: پیش‌فرض فضای خالی و ادغام جداکننده‌های پیاپی؛ با 'CollapseDelimiters' نادرست تکه‌های تهی می‌مانند؛ ورودی char سلول رشته‌ها و ورودی رشته آرایهٔ رشته می‌دهد و چند جداکننده سلولی هم می‌شود.
+
+### `strjoin`
+
+`strjoin` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+s = strjoin(C, delimiter)
+```
+
+Example:
+
+```matlab
+s = strjoin({'one','two','three'}, '-')
+```
+
+Persian description (original help):
+
+> رشته‌های سلول یا آرایهٔ رشته را با جداکننده (پیش‌فرض فاصله) به هم می‌چسباند؛ جداکنندهٔ سلولی به شمار یکی کمتر از رشته‌ها هر اتصال را جدا می‌کند.
+
+### `iscellstr`
+
+`iscellstr` belongs to the Strings and printing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = iscellstr(C)
+```
+
+Example:
+
+```matlab
+TF = iscellstr({'a','b'})
+```
+
+Persian description (original help):
+
+> آیا ورودی سلول‌آرایه‌ای است که همهٔ خانه‌هایش رشتهٔ char باشند؛ سلول تهی درست است.
 
 ### `stringarray`
 
@@ -4183,6 +6451,42 @@ Persian description (original help):
 
 > تفاضل متقارن: آنچه فقط در یکی از A و B هست، بی‌تکرار و مرتب‌شده؛ 'stable' ترتیب ظهور در A و سپس B را نگه می‌دارد و 'rows' سطرها را مقایسه می‌کند. ia و ib جای نخستین رخداد مقدارهای سهم هر طرف در ترتیب C اند. هر دو سطر باشند خروجی سطر است وگرنه ستون.
 
+### `uniquetol`
+
+`uniquetol` belongs to the Sets group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = uniquetol(A, tol)  یا  [C, IA, IC] = uniquetol(A, tol, 'ByRows', true)
+```
+
+Example:
+
+```matlab
+C = uniquetol([1 1.1 1.11 2], 1e-1)
+```
+
+Persian description (original help):
+
+> مقادیر بی‌تکرار با تلرانس: دو مقدار وقتی یکی‌اند که abs(u-v) <= tol*max(abs(A(:))) باشد (tol پیش‌فرض 1e-12) و 'DataScale' این مقیاس را عوض می‌کند (Inf در آن یعنی نادیده‌گرفتن ستون). 'lowest' پیش‌فرض کوچک‌ترین نماینده و 'highest' بزرگ‌ترین را برمی‌گزیند؛ 'ByRows' سطرها را مقایسه می‌کند، 'OutputAllIndices' همهٔ جای‌های هر گروه را در سلول می‌دهد و 'PreserveRange' کمینه و بیشینهٔ A را نگه می‌دارد. C = A(IA) و هر عنصر A در تلرانس C(IC) است.
+
+### `ismembertol`
+
+`ismembertol` belongs to the Sets group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+LIA = ismembertol(A, B, tol)  یا  [LIA, LocB] = ismembertol(A, B, tol, 'ByRows', true)
+```
+
+Example:
+
+```matlab
+[LIA, LocB] = ismembertol([1 2 3], [1.001 3], 0.01, 'DataScale', 1)
+```
+
+Persian description (original help):
+
+> عضویت با تلرانس: عنصر A وقتی عضو B است که در تلرانس tol*max(abs([A(:); B(:)])) از عنصری از B باشد (tol پیش‌فرض 1e-12) و 'DataScale' مقیاس را عوض می‌کند. LocB جای نزدیک‌ترین تطابق در B است و برای ناموجود 0؛ 'ByRows' سطرها را مقایسه می‌کند و 'OutputAllIndices' همهٔ جای‌های تطابق را در سلول می‌دهد. NaN عضو هیچ‌چیز نیست و Inf با Inf تطابق دارد.
+
 ## Sorting and searching
 
 ### `sort`
@@ -4256,6 +6560,96 @@ Example:
 Persian description (original help):
 
 > Lia هم‌اندازهٔ A و منطقی است: هر عنصر A در B هست یا نه. Locb جای نخستین رخداد همان مقدار در B است (اندیس خطی ستون‌به‌ستون) و برای ناموجود 0. با 'rows' هر سطر A با سطرهای B سنجیده می‌شود و خروجی‌ها ستونی‌اند (شمار ستون‌ها باید یکی باشد). NaN عضو هیچ‌چیز نیست. سلول رشته‌ها، رشته و منطقی هم کار می‌کند.
+
+### `issorted`
+
+`issorted` belongs to the Sorting and searching group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = issorted(A, dim, direction)
+```
+
+Example:
+
+```matlab
+TF = issorted([1 2 2 3])
+```
+
+Persian description (original help):
+
+> آیا آرایه مرتب است: خروجی اسکالر منطقی و برای ماتریس هر ستون (یا با dim هر برش) باید مرتب باشد؛ direction از ascend/descend/strictascend/strictdescend/monotonic و گزینه‌های 'MissingPlacement' و 'ComparisonMethod' هم هست و NaN پیش‌فرض در انتهاست.
+
+### `issortedrows`
+
+`issortedrows` belongs to the Sorting and searching group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = issortedrows(A, column)
+```
+
+Example:
+
+```matlab
+TF = issortedrows([1 2; 1 3; 2 1])
+```
+
+Persian description (original help):
+
+> آیا سطرهای ماتریس به ترتیب لغت‌نامه‌ای مرتب‌اند؛ column ستون‌های کلید است و ستون منفی یعنی آن ستون نزولی.
+
+### `mink`
+
+`mink` belongs to the Sorting and searching group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = mink(A, k)  یا  [B, I] = mink(A, k, dim)
+```
+
+Example:
+
+```matlab
+[B, I] = mink([30 10 20], 2)
+```
+
+Persian description (original help):
+
+> k عنصر کوچک‌تر A را مرتب‌شده برمی‌گرداند؛ روی نخستین بعد ناتکی کار می‌کند مگر dim داده شود و I جای هر مقدار در همان بعد است. NaN کنار گذاشته می‌شود مگر k از شمار ناتهی‌ها بگذرد؛ k بزرگ‌تر از اندازه یعنی همهٔ عنصرها مرتب‌شده. مختلط با 'ComparisonMethod' سنجیده می‌شود: 'auto' و 'abs' با اندازه و سپس فاز، 'real' با بخش حقیقی و سپس موهومی.
+
+### `maxk`
+
+`maxk` belongs to the Sorting and searching group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = maxk(A, k)  یا  [B, I] = maxk(A, k, dim)
+```
+
+Example:
+
+```matlab
+[B, I] = maxk([30 10 20], 2)
+```
+
+Persian description (original help):
+
+> k عنصر بزرگ‌تر A را نزولی برمی‌گرداند؛ روی نخستین بعد ناتکی کار می‌کند مگر dim داده شود و I جای هر مقدار در همان بعد است. NaN کنار گذاشته می‌شود مگر k از شمار ناتهی‌ها بگذرد؛ k بزرگ‌تر از اندازه یعنی همهٔ عنصرها مرتب‌شده. مختلط با 'ComparisonMethod' سنجیده می‌شود: 'auto' و 'abs' با اندازه و سپس فاز، 'real' با بخش حقیقی و سپس موهومی.
+
+### `topkrows`
+
+`topkrows` belongs to the Sorting and searching group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = topkrows(X, k)  یا  [B, I] = topkrows(X, k, col, direction)
+```
+
+Example:
+
+```matlab
+[B, I] = topkrows([10 1; 10 5; 3 9], 2)
+```
+
+Persian description (original help):
+
+> k سطر نخست X را پس از مرتب‌سازی نزولی برمی‌گرداند: نخست ستون اول و در تساوی ستون‌های بعد؛ با col صریح تساوی ترتیب نخستین را نگه می‌دارد و direction ('ascend'/'descend' یا سلول جهت‌ها) جهت هر ستون را می‌گوید. k بزرگ‌تر از شمار سطرها همهٔ سطرها را می‌دهد و مقدار گمشده همیشه در پایان است. جدول با نام متغیر هم کار می‌کند و B = X(I,:) است.
 
 ## Linear algebra
 
@@ -4853,6 +7247,240 @@ Persian description (original help):
 
 > همان عملگر B/A: از راه (A'\B')' حل می‌شود تا حالت مستطیلی و تکین هم درمان کمترین مربعات بگیرد؛ هر دو طرف می‌توانند صفحه‌ای باشند.
 
+### `hilb`
+
+`hilb` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+H = hilb(n)
+```
+
+Example:
+
+```matlab
+H = hilb(3)
+```
+
+Persian description (original help):
+
+> ماتریس هیلبرت n در n با H(i,j) = 1/(i+j-1)؛ نمونهٔ کلاسیک ماتریس بدحالت است.
+
+### `invhilb`
+
+`invhilb` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+H = invhilb(n)
+```
+
+Example:
+
+```matlab
+H = invhilb(3)
+```
+
+Persian description (original help):
+
+> وارون دقیق ماتریس هیلبرت با درایه‌های صحیح، از فرمول بستهٔ دوجمله‌ای با حساب صحیح دقیق ساخته می‌شود.
+
+### `rosser`
+
+`rosser` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+A = rosser
+```
+
+Example:
+
+```matlab
+d = eig(rosser)
+```
+
+Persian description (original help):
+
+> ماتریس آزمون کلاسیک راسر، متقارن ۸ در ۸، با خوشهٔ مقدار ویژه نزدیک 1000 و 1020 برای آزمودن حل‌گرهای ویژه.
+
+### `wilkinson`
+
+`wilkinson` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+W = wilkinson(n)
+```
+
+Example:
+
+```matlab
+W = wilkinson(21)
+```
+
+Persian description (original help):
+
+> ماتریس آزمون ویلکینسون: سه‌قطری متقارن با قطر کاهنده تا صفر و یک‌های روی قطرهای کناری؛ wilkinson(21) قطر 10 تا 0 تا 10 دارد.
+
+### `peaks`
+
+`peaks` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = peaks(n)  یا  [X, Y, Z] = peaks(n)  یا  Z = peaks(x, y)
+```
+
+Example:
+
+```matlab
+[X, Y, Z] = peaks(25)
+```
+
+Persian description (original help):
+
+> سطح نمونهٔ متلب از فرمول منتشرشدهٔ MathWorks روی [-3, 3] با n نقطه در هر سو (پیش‌فرض 49)؛ بردارهای x و y از meshgrid می‌گذرند.
+
+### `hist`
+
+`hist` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[n, centers] = hist(y, nbins)  یا  hist(y, centers)
+```
+
+Example:
+
+```matlab
+[n, c] = hist([1 2 2 3 3 3 4], 4)
+```
+
+Persian description (original help):
+
+> شمارش هیستوگرام کلاسیک: nbins سطل هم‌پهنا میان کمینه و بیشینه (پیش‌فرض 10) یا مرکزهای صریح با سطل‌های بیرونی باز؛ ماتریس ستون‌به‌ستون شمرده می‌شود.
+
+### `histc`
+
+`histc` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[n, bin] = histc(x, edges)  یا  histc(x, edges, dim)
+```
+
+Example:
+
+```matlab
+[n, b] = histc([1 2 2 3 4 5], [2 3 4])
+```
+
+Persian description (original help):
+
+> شمارش در بازه‌های لبه‌ها: سطل k بازهٔ [edges(k), edges(k+1)) است و سطل آخر فقط برابری با لبهٔ پایانی را می‌شمارد؛ bin بیرون بازه صفر است.
+
+### `rat`
+
+`rat` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+R = rat(X)  یا  R = rat(X, tol)  یا  [N, D] = rat(X)
+```
+
+Example:
+
+```matlab
+[n, d] = rat(pi)
+```
+
+Persian description (original help):
+
+> تقریب کسری با کسر مسلسل نزدیک‌ترین عدد صحیح تا تلرانس پیش‌فرض 1e-6*norm(X(:),1)؛ rat(pi) برابر '3 + 1/(7 + 1/(16))' یعنی 355/113 است.
+
+### `rats`
+
+`rats` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+s = rats(X)  یا  s = rats(X, strlen)
+```
+
+Example:
+
+```matlab
+s = rats(pi)
+```
+
+Persian description (original help):
+
+> نمایش کسری سادهٔ هر عنصر در میدان strlen نویسه‌ای (پیش‌فرض 13)؛ rats(pi) برابر 355/113 است.
+
+### `wrapToPi`
+
+`wrapToPi` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = wrapToPi(x)
+```
+
+Example:
+
+```matlab
+y = wrapToPi(3*pi)
+```
+
+Persian description (original help):
+
+> زاویهٔ رادیانی را به بازهٔ بستهٔ [-pi, pi] می‌پیچد؛ مضرب فرد مثبت pi به pi و منفی به -pi می‌رود.
+
+### `wrapTo2Pi`
+
+`wrapTo2Pi` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = wrapTo2Pi(x)
+```
+
+Example:
+
+```matlab
+y = wrapTo2Pi(-pi)
+```
+
+Persian description (original help):
+
+> زاویهٔ رادیانی را به بازهٔ بستهٔ [0, 2*pi] می‌پیچد؛ 0 به 0 و 2*pi به 2*pi می‌رود.
+
+### `wrapTo180`
+
+`wrapTo180` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = wrapTo180(x)
+```
+
+Example:
+
+```matlab
+y = wrapTo180(270)
+```
+
+Persian description (original help):
+
+> زاویهٔ درجه‌ای را به بازهٔ بستهٔ [-180, 180] می‌پیچد؛ wrapTo180(-220) برابر 140 است.
+
+### `wrapTo360`
+
+`wrapTo360` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = wrapTo360(x)
+```
+
+Example:
+
+```matlab
+y = wrapTo360(-90)
+```
+
+Persian description (original help):
+
+> زاویهٔ درجه‌ای را به بازهٔ بستهٔ [0, 360] می‌پیچد؛ 360 به 360 و ‎-360‎ به 0 می‌رود.
+
 ### `pagemldivide`
 
 `pagemldivide` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
@@ -5002,36 +7630,36 @@ Persian description (original help):
 `schur` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
 
 ```matlab
-[T, Z] = schur(A, 'complex')
+[U, T] = schur(A, 'complex')
 ```
 
 Example:
 
 ```matlab
-[T, Z] = schur([0 -1; 1 0], 'complex');
+[U, T] = schur([0 -1; 1 0], 'complex');
 ```
 
 Persian description (original help):
 
-> تجزیهٔ شور A = Z*T*Z' با Z یکانی/متعامد؛ پیش‌فرض برای ماتریس حقیقی شور حقیقی (T شبه‌بالامثلثی با بلوک‌های 2×2 برای مقادیر ویژهٔ مزدوج) و با 'complex' شور مختلطِ کاملاً بالامثلثی است. قطر T مقادیر ویژه‌اند.
+> تجزیهٔ شور A = U*T*U' با U یکانی/متعامد؛ پیش‌فرض برای ماتریس حقیقی شور حقیقی (T شبه‌بالامثلثی با بلوک‌های 2×2 برای مقادیر ویژهٔ مزدوج) و با 'complex' شور مختلطِ کاملاً بالامثلثی است. قطر T مقادیر ویژه‌اند و خروجی تک‌تایی خود T است.
 
 ### `hess`
 
 `hess` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
 
 ```matlab
-[H, P] = hess(A)
+[P, H] = hess(A)
 ```
 
 Example:
 
 ```matlab
-[H, P] = hess([1 2 3; 4 5 6; 7 8 10]);
+[P, H] = hess([1 2 3; 4 5 6; 7 8 10]);
 ```
 
 Persian description (original help):
 
-> فرم هسنبرگ بالایی A = P*H*P' با P متعامد/یکانی؛ زیر قطر فرعی H همه صفر است و مقادیر ویژه حفظ می‌شوند.
+> فرم هسنبرگ بالایی A = P*H*P' با P متعامد/یکانی؛ زیر قطر فرعی H همه صفر است و مقادیر ویژه حفظ می‌شوند. خروجی تک‌تایی خود H است.
 
 ### `balance`
 
@@ -5062,12 +7690,84 @@ Persian description (original help):
 Example:
 
 ```matlab
-[T, Z] = schur([0 -1; 1 0]); [Uc, Tc] = rsf2csf(Z, T);
+[U, T] = schur([0 -1; 1 0]); [Uc, Tc] = rsf2csf(U, T);
 ```
 
 Persian description (original help):
 
 > تبدیل تجزیهٔ شور حقیقی (U و T شبه‌بالامثلثی) به شور مختلط کاملاً بالامثلثی؛ حاصل‌ضرب Uc*Tc*Uc' همان ماتریس نخست است.
+
+### `orth`
+
+`orth` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Q = orth(A, tol)
+```
+
+Example:
+
+```matlab
+Q = orth([1 2; 2 4; 3 6]);
+```
+
+Persian description (original help):
+
+> پایهٔ متعامد یکه برای فضای ستونی A از SVD؛ شمار ستون‌ها رتبهٔ A است و مقدارهای تکین کوچک‌تر یا برابر tol صفر شمرده می‌شوند (پیش‌فرض max(size(A))*eps(norm(A))).
+
+### `null`
+
+`null` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = null(A, tol)  یا  Z = null(A, 'r')
+```
+
+Example:
+
+```matlab
+Z = null([1 1], 'r');
+```
+
+Persian description (original help):
+
+> پایهٔ فضای پوچ A با A*Z = 0؛ پیش‌فرض پایهٔ متعامد یکه از SVD و با 'r' پایهٔ گویای فرم پلکانی کاهش‌یافته است. tol آستانهٔ مقدار تکین است.
+
+### `rcond`
+
+`rcond` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+c = rcond(A)
+```
+
+Example:
+
+```matlab
+c = rcond(diag([1 100]));
+```
+
+Persian description (original help):
+
+> وارون عدد وضعیت 1-نرم ماتریس مربعی؛ نزدیک صفر یعنی تکین و برای ماتریس تکین دقیق صفر است.
+
+### `qz`
+
+`qz` belongs to the Linear algebra group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[AA, BB, Q, Z, V, W] = qz(A, B, 'complex')
+```
+
+Example:
+
+```matlab
+[AA, BB, Q, Z] = qz(diag([2 3]), eye(2));
+```
+
+Persian description (original help):
+
+> تجزیهٔ شور تعمیم‌یافته با Q*A*Z = AA و Q*B*Z = BB؛ AA و BB شبه‌بالامثلثی‌اند (با 'complex' کاملاً بالامثلثی) و مقادیر ویژهٔ تعمیم‌یافته diag(AA)./diag(BB) هستند. V و W بردارهای ویژهٔ راست و چپ‌اند.
 
 ### `polyeig`
 
@@ -5098,7 +7798,7 @@ Persian description (original help):
 Example:
 
 ```matlab
-[T, U] = schur(diag([3 1 2])); [Us, Ts] = ordschur(U, T, 'udi');
+[U, T] = schur(diag([3 1 2])); [Us, Ts] = ordschur(U, T, 'udi');
 ```
 
 Persian description (original help):
@@ -7415,6 +10115,600 @@ Persian description (original help):
 
 > پاسخ فرکانسی H(e^{jw}) = B(e^{jw})/A(e^{jw}) به‌صورت ستونی: ورودی سوم اسکالر شمار نقطه‌هاست (پیش‌فرض 512 روی [0, pi) و با 'whole' روی [0, 2*pi)) و برداری خود w بر حسب rad/sample است؛ با fs خروجی دوم f بر حسب Hz می‌شود. بی‌خروجی اندازه را بر حسب dB متنی رسم می‌کند.
 
+### `freqspace`
+
+`freqspace` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+f = freqspace(N)  یا  f = freqspace(N, 'whole')  یا  [f1, f2] = freqspace([m n])  یا  [x, y] = freqspace(n, 'meshgrid')
+```
+
+Example:
+
+```matlab
+[f1, f2] = freqspace(21, 'meshgrid')
+```
+
+Persian description (original help):
+
+> بردار فرکانس نرمال‌شده برای پاسخ فرکانسی: یک‌بعدی 0:2/N:1 و 'whole' کل دایره، دوبعدی برای n فرد [-n+1:2:n-1]/n و برای n زوج [-n:2:n-2]/n.
+
+### `dftmtx`
+
+`dftmtx` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+A = dftmtx(n)
+```
+
+Example:
+
+```matlab
+A = dftmtx(4)
+```
+
+Persian description (original help):
+
+> ماتریس تبدیل فوریهٔ گسستهٔ n در n؛ dftmtx(n)*x' همان fft(x') و وارونش conj(dftmtx(n))/n است.
+
+### `detrend`
+
+`detrend` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+D = detrend(A)  یا  detrend(A, n, bp)
+```
+
+Example:
+
+```matlab
+D = detrend([3 5 7 9])
+```
+
+Persian description (original help):
+
+> روند چندجمله‌ای درجهٔ n (پیش‌فرض 1 و درجهٔ 0 میانگین) را با کمترین مربعات از هر ستون کم می‌کند؛ bp نقطه‌های شکست روند تکه‌ای پیوسته است مگر 'Continuous',false و 'SamplePoints' مختصات نمونه و 'omitnan' حذف NaN از برازش است.
+
+### `ischange`
+
+`ischange` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[TF, S1, S2] = ischange(A, method, dim)
+```
+
+Example:
+
+```matlab
+TF = ischange([zeros(1,10) 5*ones(1,10)])
+```
+
+Persian description (original help):
+
+> تغییر ناگهانی میانگین (پیش‌فرض) یا واریانس یا شیب و عرض از مبدأ ('linear') را با کمینه‌سازی هزینهٔ قطعه و جریمهٔ هر تغییر می‌یابد؛ S1 و S2 میانگین و واریانس قطعه یا شیب و عرض از مبدأ آن‌اند و گزینه‌ها 'Threshold' و 'MaxNumChanges' و 'SamplePoints' هستند.
+
+### `hampel`
+
+`hampel` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[y, j, xmedian, xsigma] = hampel(x, k, nsigma)
+```
+
+Example:
+
+```matlab
+y = hampel([1 1 1 100 1 1 1])
+```
+
+Persian description (original help):
+
+> شناسهٔ همپل: نمونه‌ای که بیش از nsigma انحراف معیار برآوردی 1.4826*MAD از میانهٔ پنجرهٔ k همسایه در هر سو دور باشد با میانه جایگزین و در j نشان‌دار می‌شود؛ پیش‌فرض k=3 و nsigma=3.
+
+### `medfilt1`
+
+`medfilt1` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = medfilt1(x, n, [], dim)
+```
+
+Example:
+
+```matlab
+y = medfilt1([4 3 5 2 8 9 1])
+```
+
+Persian description (original help):
+
+> فیلتر میانهٔ یک‌بعدی مرتبهٔ n (پیش‌فرض 3) با صفر بیرون سرها؛ مرتبهٔ زوج پنجرهٔ x(k-n/2:k+n/2-1) است و 'truncate' پنجرهٔ سرها را کوچک و 'omitnan' NaN را حذف می‌کند.
+
+### `sgolay`
+
+`sgolay` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[b, g] = sgolay(order, framelen, weights)
+```
+
+Example:
+
+```matlab
+[b, g] = sgolay(2, 5)
+```
+
+Persian description (original help):
+
+> طراحی فیلتر هموارساز ساویتزکی-گولی: b ماتریس ضرایب متغیر با زمان و ستون‌های g فیلترهای مشتق تقسیم بر فاکتوریل‌اند؛ weights وزن‌های مثبت کمترین مربعات است.
+
+### `sgolayfilt`
+
+`sgolayfilt` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = sgolayfilt(x, order, framelen, weights, dim)
+```
+
+Example:
+
+```matlab
+y = sgolayfilt([1 4 9 16 25 36 49], 2, 5)
+```
+
+Persian description (original help):
+
+> هموارسازی ساویتزکی-گولی با برازش چندجمله‌ای درجهٔ order در قاب فرد framelen؛ چندجمله‌ای همان درجه بی‌تغییر می‌گذرد و سرها با قاب کامل نخست و واپسین برآورد می‌شوند.
+
+### `chirp`
+
+`chirp` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = chirp(t, f0, t1, f1, method, phi)
+```
+
+Example:
+
+```matlab
+y = chirp(0:0.01:1, 0, 1, 10)
+```
+
+Persian description (original help):
+
+> جاروب فرکانسی کسینوسی از f0 در t=0 تا f1 در t=t1 (پیش‌فرض 0 و 1 و 100)؛ method خطی 'linear' پیش‌فرض یا 'quadratic' یا 'logarithmic' و phi جابه‌جایی فاز بر حسب درجه است.
+
+### `square`
+
+`square` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = square(t, duty)
+```
+
+Example:
+
+```matlab
+y = square([0 pi/2 pi], 25)
+```
+
+Persian description (original help):
+
+> موج مربعی با دورهٔ 2*pi و مقادیر 1 و ‎-1؛ duty درصد دوره‌ای است که موج مثبت است (پیش‌فرض 50).
+
+### `sawtooth`
+
+`sawtooth` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = sawtooth(t, width)
+```
+
+Example:
+
+```matlab
+y = sawtooth([0 pi/2 pi], 0.5)
+```
+
+Persian description (original help):
+
+> موج دندانه‌اره‌ای با دورهٔ 2*pi میان ‎-1 و 1؛ width کسر دورهٔ صعود است (پیش‌فرض 1، صعود سراسری) و باقی دوره نزول است.
+
+### `gauspuls`
+
+`gauspuls` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[yi, yq, ye] = gauspuls(t, fc, bw)  یا  tc = gauspuls('cutoff', fc, bw, bwr)
+```
+
+Example:
+
+```matlab
+[yi, yq, ye] = gauspuls(0, 1000, 0.5)
+```
+
+Persian description (original help):
+
+> پالس گاوسی مدوله‌شده exp(-a t^2) cos(2 pi fc t) با a=(pi fc bw)^2/(4 ln 2)؛ yi هم‌فاز و yq عمودفاز و ye پوش است و 'cutoff' زمان افت پوش تا bwr دسی‌بل زیر قله را می‌دهد.
+
+### `rectpuls`
+
+`rectpuls` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = rectpuls(t, w)
+```
+
+Example:
+
+```matlab
+y = rectpuls([-1 -0.25 0 0.25 1])
+```
+
+Persian description (original help):
+
+> پالس مستطیلی واحد به پهنای w (پیش‌فرض 1) مرکز صفر؛ درون ‎|t|<=w/2‎ یک و بیرون صفر است.
+
+### `tripuls`
+
+`tripuls` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = tripuls(t, w, s)
+```
+
+Example:
+
+```matlab
+y = tripuls([-1 0 0.5 1], 2, 0.5)
+```
+
+Persian description (original help):
+
+> پالس مثلثی واحد به پهنای w (پیش‌فرض 1) با قلهٔ جابه‌جاشده به s*w/2؛ s چولگی میان ‎-1 و 1 است و پیش‌فرض صفر متقارن است.
+
+### `pulstran`
+
+`pulstran` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = pulstran(t, d, func)  یا  y = pulstran(t, d, p, fs)
+```
+
+Example:
+
+```matlab
+y = pulstran([0 0.5 1], [0 1; 1 2], 'rectpuls', 0.4)
+```
+
+Persian description (original help):
+
+> قطار پالس: جمع نسخه‌های تأخیری و مقیاس‌شدهٔ پالس؛ d بردار تأخیر یا ماتریس دو ستونی تأخیر و دامنه است و func نام 'gauspuls'/'rectpuls'/'tripuls' یا دستگیرهٔ تابع یا بردار نمونهٔ p با نرخ fs است.
+
+### `upsample`
+
+`upsample` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = upsample(x, n, phase)
+```
+
+Example:
+
+```matlab
+y = upsample([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> نرخ نمونه‌برداری را n برابر می‌کند با درج n-1 صفر میان نمونه‌ها؛ phase جابه‌جایی نمونه‌ای میان 0 و n-1 است و ستون‌های ماتریس جدا پردازش می‌شوند.
+
+### `downsample`
+
+`downsample` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = downsample(x, n, phase)
+```
+
+Example:
+
+```matlab
+y = downsample(1:10, 3)
+```
+
+Persian description (original help):
+
+> هر نمونهٔ nام را نگه می‌دارد و نرخ را n برابر کم می‌کند؛ phase نمونهٔ آغازین را میان 0 و n-1 جابه‌جا می‌کند و ستون‌های ماتریس جدا پردازش می‌شوند.
+
+### `resample`
+
+`resample` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = resample(x, p, q, n, beta)
+```
+
+Example:
+
+```matlab
+y = resample(ones(1, 100), 2, 1)
+```
+
+Persian description (original help):
+
+> نرخ نمونه‌برداری را به نسبت p/q بدل می‌کند پشت فیلتر FIR ضد هم‌پوشانی با پنجرهٔ کایزر؛ n نیم‌طول فیلتر بر حسب نمونهٔ اصلی (پیش‌فرض 10) و beta پارامتر کایزر (پیش‌فرض 5) است و طول خروجی ceil(L*p/q) می‌شود.
+
+### `filtfilt`
+
+`filtfilt` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = filtfilt(b, a, x)
+```
+
+Example:
+
+```matlab
+y = filtfilt([0.25 0.5 0.25], 1, ones(1, 20))
+```
+
+Persian description (original help):
+
+> فیلتر دیجیتال را پیشرو و پسرو اعمال می‌کند تا فاز صفر شود و دامنه مربع پاسخ فیلتر شود؛ شرایط آغازین به روش گوستافسون و لبه‌ها با گسترش فرد گرفته می‌شوند و ستون‌های ماتریس جدا فیلتر می‌شوند.
+
+### `filter2`
+
+`filter2` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Y = filter2(h, X, shape)
+```
+
+Example:
+
+```matlab
+Y = filter2([1 0; 0 -1], [1 2 3; 4 5 6; 7 8 9], 'valid')
+```
+
+Persian description (original help):
+
+> همبستگی دوبعدی دادهٔ X با هستهٔ FIR ‏h؛ معادل conv2(X, rot90(h,2), shape) است و shape پیش‌فرض 'same' یا 'full' یا 'valid' است.
+
+### `dct`
+
+`dct` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = dct(x, n, dim, 'Type', t)
+```
+
+Example:
+
+```matlab
+y = dct(ones(1, 4))
+```
+
+Persian description (original help):
+
+> تبدیل کسینوسی گسستهٔ یکانی (پیش‌فرض نوع 2) در امتداد نخستین بعد ناتکی یا dim؛ n طول تبدیل است و داده را با صفر می‌گسترد یا می‌بُرد و t نوع 1 تا 4 است.
+
+### `idct`
+
+`idct` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = idct(y, n, dim, 'Type', t)
+```
+
+Example:
+
+```matlab
+x = idct(dct([1 2 3 4]))
+```
+
+Persian description (original help):
+
+> وارون تبدیل کسینوسی گسستهٔ هم‌نوع با dct؛ idct(dct(x)) خود x است و n و dim و 'Type' همان معنای dct را دارند.
+
+### `goertzel`
+
+`goertzel` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = goertzel(x, i, dim)
+```
+
+Example:
+
+```matlab
+y = goertzel([1 2 3 4], [1 2])
+```
+
+Persian description (original help):
+
+> تبدیل فوریهٔ گسستهٔ x در اندیس‌های یک‌مبنای i (الگوریتم گورتسل مرتبهٔ دو) در امتداد نخستین بعد ناتکی یا dim؛ ستون‌های ماتریس جدا پردازش می‌شوند.
+
+### `czt`
+
+`czt` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = czt(x, m, w, a, dim)
+```
+
+Example:
+
+```matlab
+y = czt([1 1], 8)
+```
+
+Persian description (original help):
+
+> تبدیل چیرپ Z: مقدار تبدیل Z در نقطه‌های z = a*w.^(-k) برای k از 0 تا m-1؛ پیش‌فرض m طول داده و w برابر exp(-2i*pi/m) و a برابر 1 است چنان‌که پیش‌فرض همان DFT می‌شود.
+
+### `autocorr`
+
+`autocorr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[acf, lags, bounds] = autocorr(y, 'NumLags', L, 'NumMA', q, 'NumSTD', s)
+```
+
+Example:
+
+```matlab
+[acf, lags, bounds] = autocorr([1 2 3 4])
+```
+
+Persian description (original help):
+
+> خودهمبستگی نمونه‌ای باکس–جنکینز با مقیاس var(y,1) چنان‌که تأخیر صفر یک است؛ NumLags پیش‌فرض min(20, N-1) و bounds کران اطمینان تقریبی با NumMA و NumSTD (پیش‌فرض 2) است. صورت موقعیتی قدیمی autocorr(y, L, q, s) هم پذیرفته است.
+
+### `parcorr`
+
+`parcorr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[pacf, lags, bounds] = parcorr(y, 'NumLags', L, 'NumSTD', s, 'Method', m)
+```
+
+Example:
+
+```matlab
+[pacf, lags] = parcorr([0 1 0 -1 0 1 0 -1])
+```
+
+Persian description (original help):
+
+> خودهمبستگی جزئی نمونه‌ای: برازش مدل‌های AR با مرتبهٔ فزاینده به روش OLS و گزارش ضریب واپسین؛ 'Method' برابر 'yw' روش دوربین–لوینسون است و تأخیر صفر یک و bounds برابر ‎+/-NumSTD/sqrt(N)‎ است.
+
+### `crosscorr`
+
+`crosscorr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[xcf, lags, bounds] = crosscorr(y1, y2, 'NumLags', L, 'NumSTD', s)
+```
+
+Example:
+
+```matlab
+[xcf, lags] = crosscorr([0 0 1 -1 0 0], [1 -1 0 0 0 0])
+```
+
+Persian description (original help):
+
+> همبستگی متقاطع نمونه‌ای؛ مقدار تأخیر k برابر Corr(y1_t, y2_{t-k}) است چنان‌که سری نخستِ دیررسیده در تأخیر مثبت قله می‌دهد و bounds برابر ‎+/-NumSTD/sqrt(N)‎ است.
+
+### `convn`
+
+`convn` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = convn(A, B, shape)
+```
+
+Example:
+
+```matlab
+C = convn([1 2; 3 4], [1 0; 0 -1])
+```
+
+Persian description (original help):
+
+> کانولوشن چندبعدی A و B با اندازهٔ size(A)+size(B)-1؛ shape پیش‌فرض 'full' یا 'same' (بخش مرکزی هم‌اندازهٔ A) یا 'valid' (فقط هم‌پوشانی کامل) است.
+
+### `cconv`
+
+`cconv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+c = cconv(a, b, n)
+```
+
+Example:
+
+```matlab
+c = cconv([1 2 3], [1 1], 3)
+```
+
+Persian description (original help):
+
+> کانولوشن دایره‌ای پیمانهٔ n دو بردار؛ n پیش‌فرض length(a)+length(b)-1 است که در آن با conv خطی یکی می‌شود.
+
+### `findpeaks`
+
+`findpeaks` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[pks, locs, w, p] = findpeaks(y)  یا  findpeaks(y, x)  یا  findpeaks(y, Fs)
+```
+
+Example:
+
+```matlab
+[pks, locs] = findpeaks([1 3 1 2 1])
+```
+
+Persian description (original help):
+
+> قله‌های محلی سیگنال: بزرگ‌تر از هر دو همسایه یا برابر Inf، نقطه‌های پایانی غیر Inf حذف و قلهٔ تخت با کمترین اندیس؛ گزینه‌های MinPeakHeight و MinPeakDistance و MinPeakProminence و MinPeakWidth و MaxPeakWidth و Threshold و NPeaks و SortStr و WidthReference. پهنا در نیم‌برجستگی سنجیده می‌شود.
+
+### `islocalmax`
+
+`islocalmax` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[TF, P] = islocalmax(A)  یا  islocalmax(A, dim)
+```
+
+Example:
+
+```matlab
+TF = islocalmax([1 3 1 2 1])
+```
+
+Persian description (original help):
+
+> بیشینه‌های محلی در امتداد نخستین بعد ناتکی یا dim؛ نقطهٔ پایانی بیشینه نیست و ناحیهٔ تخت در مرکز نشان می‌خورد مگر FlatSelection آن را عوض کند. گزینه‌های MinProminence و MinSeparation و MaxNumExtrema و SamplePoints و ProminenceWindow؛ خروجی دوم برجستگی هر عنصر است.
+
+### `islocalmin`
+
+`islocalmin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[TF, P] = islocalmin(A)  یا  islocalmin(A, dim)
+```
+
+Example:
+
+```matlab
+TF = islocalmin([3 1 3 2 3])
+```
+
+Persian description (original help):
+
+> کمینه‌های محلی در امتداد نخستین بعد ناتکی یا dim؛ نقطهٔ پایانی کمینه نیست و ناحیهٔ تخت در مرکز نشان می‌خورد مگر FlatSelection آن را عوض کند. گزینه‌های MinProminence و MinSeparation و MaxNumExtrema و SamplePoints و ProminenceWindow؛ خروجی دوم برجستگی هر عنصر است.
+
+### `islocalextrema`
+
+`islocalextrema` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[TF, P] = islocalextrema(A)  یا  islocalextrema(A, dim)
+```
+
+Example:
+
+```matlab
+TF = islocalextrema([1 3 1 2 1])
+```
+
+Persian description (original help):
+
+> کمینه و بیشینهٔ محلی با هم، با همان گزینه‌های islocalmax؛ خروجی دوم برجستگی هر عنصر است.
+
 ### `hamming`
 
 `hamming` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
@@ -7468,6 +10762,1932 @@ w = blackman(5)
 Persian description (original help):
 
 > پنجرهٔ بلکمن ستونی طول n: w(k) = 0.42 - 0.5*cos(2*pi*k/(n-1)) + 0.08*cos(4*pi*k/(n-1))؛ لوب جانبی پایین‌تر از همینگ به بهای لوب اصلی پهن‌تر.
+
+### `bartlett`
+
+`bartlett` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = bartlett(n)
+```
+
+Example:
+
+```matlab
+w = bartlett(5)
+```
+
+Persian description (original help):
+
+> پنجرهٔ مثلثی بارتلت ستونی طول n با دو سر صفر: bartlett(5) برابر [0 0.5 1 0.5 0] است؛ با triang که دو سرش ناصفر است اشتباه نشود.
+
+### `triang`
+
+`triang` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = triang(n)
+```
+
+Example:
+
+```matlab
+w = triang(5)
+```
+
+Persian description (original help):
+
+> پنجرهٔ مثلثی ستونی طول n با دو سر ناصفر: triang(5) برابر [1/3 2/3 1 2/3 1/3] و triang(4) برابر [0.4 0.8 0.8 0.4] است.
+
+### `rectwin`
+
+`rectwin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = rectwin(n)
+```
+
+Example:
+
+```matlab
+w = rectwin(5)
+```
+
+Persian description (original help):
+
+> پنجرهٔ مستطیلی ستونی طول n، همه یک؛ یعنی بی‌پنجره‌کردن سیگنال.
+
+### `gausswin`
+
+`gausswin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = gausswin(n)  یا  w = gausswin(n, alpha)
+```
+
+Example:
+
+```matlab
+w = gausswin(9, 2.5)
+```
+
+Persian description (original help):
+
+> پنجرهٔ گاوسی ستونی: w(k) = exp(-0.5*(alpha*(2*k/(n-1)-1))^2) با alpha پیش‌فرض 2.5؛ alpha بزرگ‌تر پنجره را باریک‌تر می‌کند و alpha=0 مستطیلی است.
+
+### `tukeywin`
+
+`tukeywin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = tukeywin(n)  یا  w = tukeywin(n, r)
+```
+
+Example:
+
+```matlab
+w = tukeywin(9, 0.5)
+```
+
+Persian description (original help):
+
+> پنجرهٔ توکی (کسینوس باریک‌شونده) با کسر باریک‌شدن r میان 0 و 1 و پیش‌فرض 0.5؛ r=0 مستطیلی و r=1 همان hann است و میانه تخت می‌ماند.
+
+### `kaiser`
+
+`kaiser` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = kaiser(n)  یا  w = kaiser(n, beta)
+```
+
+Example:
+
+```matlab
+w = kaiser(9, 4)
+```
+
+Persian description (original help):
+
+> پنجرهٔ کایزر ستونی با پارامتر شکل beta پیش‌فرض 0.5: w(k) = I0(beta*sqrt(1-(2*k/(n-1)-1)^2))/I0(beta)؛ beta بزرگ‌تر لوب جانبی را پایین‌تر و لوب اصلی را پهن‌تر می‌کند و beta=0 مستطیلی است.
+
+### `bohmanwin`
+
+`bohmanwin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = bohmanwin(n)
+```
+
+Example:
+
+```matlab
+w = bohmanwin(9)
+```
+
+Persian description (original help):
+
+> پنجرهٔ بومن ستونی با دو سر صفر و شانهٔ 1/pi در bohmanwin(5)؛ کانولوشن دو پنجرهٔ هن است و لوب جانبی بسیار پایین دارد.
+
+### `flattopwin`
+
+`flattopwin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = flattopwin(n)
+```
+
+Example:
+
+```matlab
+w = flattopwin(9)
+```
+
+Persian description (original help):
+
+> پنجرهٔ تخت‌قلهٔ پنج‌جمله‌ای کسینوسی برای سنجش دامنهٔ دقیق تون؛ قله‌اش تخت و در مرکز 1 است و دو سرش اندکی منفی (‎-0.00042‎ در n=5).
+
+### `nuttallwin`
+
+`nuttallwin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = nuttallwin(n)
+```
+
+Example:
+
+```matlab
+w = nuttallwin(9)
+```
+
+Persian description (original help):
+
+> پنجرهٔ ناتال چهارجمله‌ای کسینوسی با ضرایب 0.3635819 و 0.4891775 و 0.1365995 و 0.0106411؛ لوب جانبی بسیار پایین و مرکز 1.
+
+### `blackmanharris`
+
+`blackmanharris` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = blackmanharris(n)
+```
+
+Example:
+
+```matlab
+w = blackmanharris(9)
+```
+
+Persian description (original help):
+
+> پنجرهٔ بلکمن-هریس چهارجمله‌ای کسینوسی با ضرایب 0.35875 و 0.48829 و 0.14128 و 0.01168؛ کمینهٔ لوب جانبی چهارجمله‌ای‌ها و مرکز 1.
+
+### `barthannwin`
+
+`barthannwin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = barthannwin(n)
+```
+
+Example:
+
+```matlab
+w = barthannwin(9)
+```
+
+Persian description (original help):
+
+> پنجرهٔ بارتلت-هن اصلاح‌شدهٔ ستونی: w = 0.62 - 0.48*abs(x-0.5) + 0.38*cos(2*pi*(x-0.5)) با x از 0 تا 1؛ دو سر صفر و مرکز 1.
+
+### `window`
+
+`window` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = window(@hann, n)  یا  w = window(@tukeywin, n, r)
+```
+
+Example:
+
+```matlab
+w = window(@hann, 5)
+```
+
+Persian description (original help):
+
+> پخش‌کنندهٔ پنجرهٔ متلب: دستگیرهٔ تابع پنجره و طول و آرگومان همان پنجره (r برای tukeywin، beta برای kaiser، alpha برای gausswin و 'periodic' برای hamming و hann و blackman).
+
+### `grpdelay`
+
+`grpdelay` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[gd, w] = grpdelay(b, a, n)  یا  grpdelay(b, a, n, fs)
+```
+
+Example:
+
+```matlab
+[gd, w] = grpdelay([0.5 0.5], 1, 8)
+```
+
+Persian description (original help):
+
+> تأخیر گروهی فیلتر دیجیتال بر حسب نمونه: gd = -d(arg H)/dw؛ میانگین متحرک دوتایی [0.5 0.5] در همهٔ فرکانس‌ها دقیقاً نیم نمونه و تأخیر خالص دو نمونه‌ای دقیقاً 2 است. n شمار نقطه روی [0, pi) (پیش‌فرض 512، با 'whole' روی [0, 2pi))، بردار w خود فرکانس‌های rad/sample و با fs خروجی دوم هرتز است؛ بی‌خروجی نمودار متنی رسم می‌شود.
+
+### `phasez`
+
+`phasez` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[phi, w] = phasez(b, a, n)  یا  phasez(b, a, n, fs)
+```
+
+Example:
+
+```matlab
+[phi, w] = phasez([0 1], 1, 8)
+```
+
+Persian description (original help):
+
+> پاسخ فاز بازشده (unwrapped) فیلتر دیجیتال بر حسب رادیان؛ تأخیر یک نمونه‌ای [0 1] فاز phi = -w می‌دهد. n و w و fs و 'whole' چون grpdelay اند و بی‌خروجی نمودار متنی رسم می‌شود.
+
+### `impz`
+
+`impz` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, t] = impz(b, a, n)  یا  impz(b, a, n, fs)
+```
+
+Example:
+
+```matlab
+[h, t] = impz(1, [1 -0.5], 5)
+```
+
+Persian description (original help):
+
+> پاسخ ضربهٔ فیلتر دیجیتال ستونی؛ تک‌قطبی 1/(1-0.5*z^-1) پاسخ 0.5^k می‌دهد. بی n، فیلتر FIR دقیقاً length(b) نمونه و IIR تا فروکش پوش کندترین قطب زیر 1e-6 ادامه می‌یابد؛ t شمارهٔ نمونه یا با fs ثانیه است و بی‌خروجی نمودار متنی رسم می‌شود.
+
+### `stepz`
+
+`stepz` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[s, t] = stepz(b, a, n)  یا  stepz(b, a, n, fs)
+```
+
+Example:
+
+```matlab
+[s, t] = stepz(1, [1 -0.5], 5)
+```
+
+Persian description (original help):
+
+> پاسخ پلهٔ فیلتر دیجیتال ستونی؛ تک‌قطبی 1/(1-0.5*z^-1) از 1 و 1.5 و 1.75 به 2 می‌رسد. n و fs و طول پیش‌فرض چون impz اند و بی‌خروجی نمودار متنی رسم می‌شود.
+
+### `freqs`
+
+`freqs` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, w] = freqs(b, a, w)  یا  freqs(b, a, n)
+```
+
+Example:
+
+```matlab
+[h, w] = freqs(1, [1 1], [0 1])
+```
+
+Persian description (original help):
+
+> پاسخ فرکانسی آنالوگ H(jw) با b و a در توان‌های نزولی s؛ 1/(s+1) در w=1 برابر (1-j)/2 است. n اسکالر (پیش‌فرض 200) نقطه‌های لگاریتمی 0.1 تا 10 rad/s و بردار w خود فرکانس‌هاست؛ بی‌خروجی اندازه بر حسب dB متنی رسم می‌شود.
+
+### `tf2zp`
+
+`tf2zp` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[z, p, k] = tf2zp(b, a)
+```
+
+Example:
+
+```matlab
+[z, p, k] = tf2zp([2 0], [1 0.5])
+```
+
+Persian description (original help):
+
+> صفرها و قطب‌های ستونی و بهرهٔ k تابع انتقال ضریبی؛ tf2zp([2 0], [1 0.5]) صفر 0 و قطب ‎-0.5‎ و بهرهٔ 2 می‌دهد. وارونه‌اش zp2tf است.
+
+### `zp2tf`
+
+`zp2tf` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[b, a] = zp2tf(z, p, k)
+```
+
+Example:
+
+```matlab
+[b, a] = zp2tf([], -1, 1)
+```
+
+Persian description (original help):
+
+> ردیف‌های ضریب از صفرها و قطب‌ها و بهره؛ ردیف کوتاه‌تر با صفر پیشرو هم‌طول می‌شود، چنان‌که zp2tf([], -1, 1) برابر b=[0 1] و a=[1 1] است. وارونه‌اش tf2zp است.
+
+### `tf2ss`
+
+`tf2ss` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[A, B, C, D] = tf2ss(b, a)
+```
+
+Example:
+
+```matlab
+[A, B, C, D] = tf2ss([1 0], [1 -0.5])
+```
+
+Persian description (original help):
+
+> فضای حالت کنترل‌پذیر متعارف تابع انتقال؛ tf2ss([1 0], [1 -0.5]) برابر A=0.5 و B=1 و C=0.5 و D=1 است چون z/(z-0.5) = 1 + 0.5/(z-0.5). وارونه‌اش ss2tf است.
+
+### `ss2tf`
+
+`ss2tf` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[b, a] = ss2tf(A, B, C, D)  یا  ss2tf(A, B, C, D, iu)
+```
+
+Example:
+
+```matlab
+[b, a] = ss2tf(0.5, 1, 1, 0)
+```
+
+Persian description (original help):
+
+> ردیف‌های تابع انتقال (سطر به‌ازای هر خروجی) ورودی iuام فضای حالت، پیش‌فرض ورودی نخست؛ ss2tf(0.5, 1, 1, 0) برابر b=[0 1] و a=[1 -0.5] است. وارونه‌اش tf2ss است.
+
+### `bilinear`
+
+`bilinear` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bd, ad] = bilinear(b, a, fs)  یا  [zd, pd, kd] = bilinear(z, p, k, fs)
+```
+
+Example:
+
+```matlab
+[bd, ad] = bilinear(1, [1 1], 0.5)
+```
+
+Persian description (original help):
+
+> تبدیل دوخطی (تاستین) آنالوگ به دیجیتال با نرخ نمونه‌برداری fs؛ صورت ضریبی و صفر-قطب با شمار خروجی از هم شناخته می‌شوند و آرگومان پایانی fp پیش‌تاب است تا پاسخ در fp هرتز دقیق بنشیند. با 2*fs=1، ‏1/(s+1) به 0.5*(1+z^-1) بدل می‌شود.
+
+### `residuez`
+
+`residuez` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[r, p, k] = residuez(b, a)  یا  [b, a] = residuez(r, p, k)
+```
+
+Example:
+
+```matlab
+[r, p, k] = residuez([3 -0.5], [1 -0.5])
+```
+
+Persian description (original help):
+
+> بسط کسر جزئی در z^-1: ‏B/A = sum r(i)/(1-p(i)*z^-1) + sum k(j)*z^-(j-1) با r و p ستونی و جملهٔ مستقیم k ردیفی؛ [3 -0.5]/[1 -0.5] برابر 1 + 2/(1-0.5*z^-1) است. صورت سه‌ورودی وارونه است و نسبت را بازمی‌سازد.
+
+### `cheby2`
+
+`cheby2` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[b, a] = cheby2(n, Rs, Wn)  یا  [z, p, k] = cheby2(n, Rs, Wn, 'high')
+```
+
+Example:
+
+```matlab
+[b, a] = cheby2(2, 20, 0.5)
+```
+
+Persian description (original help):
+
+> طراحی فیلتر چبیشف نوع دو (معکوس) مرتبهٔ n با Rs دسی‌بل تضعیف باند توقف؛ Wn لبهٔ باند توقف است و بهره در آن دقیقاً ‎-Rs‎ دسی‌بل و باند گذر تخت است. دیجیتال با Wn نرمال‌شده به نایکوئیست یا آنالوگ با 's' و Wn بر حسب rad/s؛ ftype و خروجی‌ها چون butter اند.
+
+### `zp2sos`
+
+`zp2sos` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sos, g] = zp2sos(z, p, k)  یا  zp2sos(z, p, k, 'down')
+```
+
+Example:
+
+```matlab
+[sos, g] = zp2sos([], -0.5, 2)
+```
+
+Persian description (original help):
+
+> صورت صفر-قطب-بهرهٔ دیجیتال به مقاطع درجهٔ دوم: هر سطر sos برابر [b0 b1 b2 a0 a1 a2] و بهرهٔ g جداست؛ zp2sos([], -0.5, 2) برابر sos=[1 0 0 1 0.5 0] و g=2 است. direction 'up' (پیش‌فرض) مقاطع را به ترتیب صعودی اندازهٔ قطب و 'down' نزولی می‌چیند؛ scale فقط 'none' است. خروجی یگانه بهره را در مقطع نخست تا می‌کند و مقاطع خوراک sosfilt اند.
+
+### `tf2sos`
+
+`tf2sos` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sos, g] = tf2sos(b, a)
+```
+
+Example:
+
+```matlab
+[b, a] = butter(4, 0.4); [sos, g] = tf2sos(b, a)
+```
+
+Persian description (original help):
+
+> صورت ضریبی به مقاطع درجهٔ دوم با بهرهٔ جدا؛ تأخیر صفرهای پیشرو b در صورت مقاطع می‌ماند، چنان‌که tf2sos([0 1], [1 1]) برابر sos=[0 1 0 1 1 0] و g=1 است. وارونه‌اش sos2tf و مصرف‌کننده‌اش sosfilt است.
+
+### `sos2tf`
+
+`sos2tf` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[b, a] = sos2tf(sos)  یا  sos2tf(sos, g)
+```
+
+Example:
+
+```matlab
+[b, a] = sos2tf([1 0 0 1 -0.5 0])
+```
+
+Persian description (original help):
+
+> ردیف‌های ضریب آبشار مقاطع، به طول 2L+1 برای L مقطع؛ وارونهٔ tf2sos است و بهرهٔ g پیش‌فرض 1 است.
+
+### `sos2zp`
+
+`sos2zp` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[z, p, k] = sos2zp(sos)  یا  sos2zp(sos, g)
+```
+
+Example:
+
+```matlab
+[z, p, k] = sos2zp([1 0 0 1 -0.5 0])
+```
+
+Persian description (original help):
+
+> صفرها و قطب‌های ستونی آبشار مقاطع، دو تا به‌ازای هر مقطع (مقطع مرتبهٔ یک با ریشهٔ صفر پر می‌شود) و بهرهٔ k؛ وارونهٔ zp2sos است.
+
+### `zp2ss`
+
+`zp2ss` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[A, B, C, D] = zp2ss(z, p, k)
+```
+
+Example:
+
+```matlab
+[A, B, C, D] = zp2ss([], -0.5, 2)
+```
+
+Persian description (original help):
+
+> فضای حالت صورت صفر-قطب-بهره؛ zp2ss([], -0.5, 2) برابر A=-0.5 و B=1 و C=2 و D=0 است.
+
+### `sos2ss`
+
+`sos2ss` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[A, B, C, D] = sos2ss(sos)  یا  sos2ss(sos, g)
+```
+
+Example:
+
+```matlab
+[A, B, C, D] = sos2ss([1 0 0 1 -0.5 0])
+```
+
+Persian description (original help):
+
+> فضای حالت آبشار مقاطع (کنترل‌پذیر متعارف، از راه sos2tf)؛ sos2ss([1 0 0 1 -0.5 0]) برابر A=0.5 و B=1 و C=0.5 و D=1 است چون 1/(1-0.5*z^-1) = 1 + 0.5/(z-0.5). وارونه‌اش ss2sos است.
+
+### `ss2sos`
+
+`ss2sos` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sos, g] = ss2sos(A, B, C, D)
+```
+
+Example:
+
+```matlab
+[sos, g] = ss2sos(0.5, 1, 1, 0)
+```
+
+Persian description (original help):
+
+> مقاطع درجهٔ دوم سامانهٔ فضای حالت تک‌ورودی تک‌خروجی، از راه تابع انتقالش؛ وارونهٔ sos2ss است.
+
+### `cheb2ord`
+
+`cheb2ord` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[n, Wn] = cheb2ord(Wp, Ws, Rp, Rs)  یا  cheb2ord(Wp, Ws, Rp, Rs, 's')
+```
+
+Example:
+
+```matlab
+[n, Wn] = cheb2ord(0.4, 0.6, 3, 40)
+```
+
+Persian description (original help):
+
+> کمترین مرتبهٔ چبیشف نوع دو که ریپل باند گذر Rp دسی‌بل در Wp و تضعیف باند توقف Rs دسی‌بل در Ws را برآورد، با لبهٔ باند توقف Wn برای cheby2؛ cheb2ord(0.4, 0.6, 3, 40) مرتبهٔ 5 می‌دهد. لبه‌ها دیجیتال نرمال‌شده به نایکوئیست (اسکالر یا جفت میان‌گذر) و با 's' آنالوگ بر حسب rad/s اند.
+
+### `besself`
+
+`besself` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[b, a] = besself(n, Wn)  یا  [z, p, k] = besself(n, Wn, 'high')
+```
+
+Example:
+
+```matlab
+[b, a] = besself(2, 1)
+```
+
+Persian description (original help):
+
+> طراحی فیلتر بسل آنالوگ مرتبهٔ n با Wn بر حسب rad/s و نرمال‌سازی نمونهٔ besselap متلب (تأخیر گروهی 1/Wn در DC برای پایین‌گذر)؛ besself(2, 1) برابر 3/(s^2+3s+3) است. ftype و خروجی‌ها چون butter اند، جز آنکه همیشه آنالوگ است.
+
+### `firls`
+
+`firls` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+b = firls(n, f, a)  یا  firls(n, f, a, w)  یا  firls(n, f, a, 'hilbert')
+```
+
+Example:
+
+```matlab
+b = firls(10, [0 0.5 0.6 1], [1 1 0 0])
+```
+
+Persian description (original help):
+
+> FIR فازخطی مرتبهٔ n با کمترین مربعات وزن‌دار در برابر دامنهٔ مطلوب تکه‌ای‌خطی a در فرکانس‌های نرمال‌شدهٔ f (‏1 یعنی نایکوئیست) روی باندهای [f(1) f(2)] و [f(3) f(4)] و مانند آن، با یک وزن w به‌ازای هر باند؛ firls(2, [0 1], [1 1]) دقیقاً [0 1 0] است. 'hilbert' و 'differentiator' صورت‌های پادمتقارن‌اند و مشتق‌گیر با 1/w^2 وزن می‌دهد.
+
+### `firpm`
+
+`firpm` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+b = firpm(n, f, a)  یا  firpm(n, f, a, w)  یا  firpm(n, f, a, 'hilbert')
+```
+
+Example:
+
+```matlab
+b = firpm(30, [0 0.4 0.6 1], [1 1 0 0])
+```
+
+Persian description (original help):
+
+> FIR فازخطی اکی‌ریپل پارکس-مک‌کللان مرتبهٔ n: دامنهٔ مطلوب a در لبه‌های باند f (نرمال‌شده به نایکوئیست، تکه‌ای‌خطی میان جفت‌ها) با یک وزن w به‌ازای هر باند و خطای مینیماکس وزن‌دار؛ ریپل باندها برابر و خطای بیشینه از firls هم‌مرتبه کمتر است. 'hilbert' و 'differentiator' صورت‌های پادمتقارن‌اند و مشتق‌گیر با 1/w وزن می‌دهد.
+
+### `firpmord`
+
+`firpmord` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[n, fo, ao, w] = firpmord(f, a, dev)  یا  firpmord(f, a, dev, fs, 'cell')
+```
+
+Example:
+
+```matlab
+[n, fo, ao, w] = firpmord([0.4 0.5], [1 0], [0.01 0.1])
+```
+
+Persian description (original help):
+
+> مرتبه و ورودی‌های firpm برای مشخصات با لبه‌های گذار f و دامنهٔ باند a و انحراف بیشینهٔ dev هر باند؛ b = firpm(n, fo, ao, w) انحراف‌ها را برمی‌آورد، چون مرتبه با جست‌وجو و وارسی مشخصات برگزیده می‌شود نه فقط برآورد. با fs لبه‌ها بر حسب Hz و با 'cell' خروجی سلولی برای b = firpm(c{:}) است.
+
+### `fir2`
+
+`fir2` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+b = fir2(n, f, m)  یا  fir2(n, f, m, npt, lap, window)
+```
+
+Example:
+
+```matlab
+b = fir2(30, [0 0.5 0.5 1], [1 1 0 0])
+```
+
+Persian description (original help):
+
+> FIR نمونه‌برداری فرکانسی مرتبهٔ n با اندازهٔ m در فرکانس‌های نرمال‌شدهٔ f از 0 تا 1؛ m روی شبکهٔ npt نقطه‌ای (پیش‌فرض 512) درون‌یابی و پرش‌های اندازه با شیب lap نقطه‌ای (پیش‌فرض 25) هموار و سپس FFT وارون و پنجره (پیش‌فرض همینگ) اعمال می‌شود. fir2(10, [0 1], [1 1]) دلتای مرکز است.
+
+### `kaiserord`
+
+`kaiserord` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[n, Wn, beta, ftype] = kaiserord(f, a, dev)  یا  kaiserord(f, a, dev, fs, 'cell')
+```
+
+Example:
+
+```matlab
+[n, Wn, beta, ftype] = kaiserord([0.4 0.5], [1 0], [0.01 0.1])
+```
+
+Persian description (original help):
+
+> اندازه‌کردن FIR پنجرهٔ کایزر: beta از فرمول تکه‌ای کایزر در A = -20*log10(min(dev)) دسی‌بل، Wn نقطه‌های میانی گذارها و n از برآورد کایزر بالا می‌رود تا fir1(n, Wn, ftype, kaiser(n+1, beta)) انحراف‌های dev را برآورد. a یکی از [1 0] و [0 1] و [0 1 0] و [1 0 1] است و با 'cell' خروجی برای b = fir1(c{:}) است.
+
+### `chebwin`
+
+`chebwin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+w = chebwin(n)  یا  chebwin(n, r)
+```
+
+Example:
+
+```matlab
+w = chebwin(64, 60)
+```
+
+Persian description (original help):
+
+> پنجرهٔ دولف-چبیشف طول n با لوب‌های کناری اکی‌ریپل در ‎-r‎ دسی‌بل (پیش‌فرض r = 100)؛ متقارن و مرکز آن 1 است و window(@chebwin, n, r) هم آن را می‌دهد.
+
+### `mag2db`
+
+`mag2db` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = mag2db(x)
+```
+
+Example:
+
+```matlab
+y = mag2db(10)
+```
+
+Persian description (original help):
+
+> اندازه به دسی‌بل: y = 20*log10(x) عنصربه‌عنصر؛ mag2db(10) برابر 20 و mag2db(0) برابر ‎-Inf‎ است. وارونه‌اش db2mag است.
+
+### `db2mag`
+
+`db2mag` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = db2mag(x)
+```
+
+Example:
+
+```matlab
+y = db2mag(20)
+```
+
+Persian description (original help):
+
+> دسی‌بل به اندازه: y = 10.^(x/20) عنصربه‌عنصر؛ db2mag(20) برابر 10 است. وارونه‌اش mag2db است.
+
+### `pow2db`
+
+`pow2db` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = pow2db(x)
+```
+
+Example:
+
+```matlab
+y = pow2db(100)
+```
+
+Persian description (original help):
+
+> توان به دسی‌بل: y = 10*log10(x) عنصربه‌عنصر؛ pow2db(100) برابر 20 است. وارونه‌اش db2pow است.
+
+### `db2pow`
+
+`db2pow` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = db2pow(x)
+```
+
+Example:
+
+```matlab
+y = db2pow(20)
+```
+
+Persian description (original help):
+
+> دسی‌بل به توان: y = 10.^(x/10) عنصربه‌عنصر؛ db2pow(20) برابر 100 است. وارونه‌اش pow2db است.
+
+### `aryule`
+
+`aryule` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[a, e, k] = aryule(x, p)
+```
+
+Example:
+
+```matlab
+[a, e] = aryule([1 0.5 0.25 0.125 0.0625], 1)
+```
+
+Persian description (original help):
+
+> برآورد مدل خودرگرسیو مرتبهٔ p به روش یول-واکر از خودهمبستگی اریب سیگنال حقیقی x: a ضرایب با a(1) = 1، e واریانس خطای پیش‌بینی و k ضرایب بازتاب. برای x(n) = 0.5^n مرتبهٔ 1 دقیقاً a = [1 -0.5] می‌دهد. چگالی طیفی‌اش pyulear است.
+
+### `arburg`
+
+`arburg` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[a, e, k] = arburg(x, p)
+```
+
+Example:
+
+```matlab
+[a, e, k] = arburg([1 0.5 0.25 0.125 0.0625], 1)
+```
+
+Persian description (original help):
+
+> برآورد مدل خودرگرسیو مرتبهٔ p به روش بورگ: کمینه‌سازی هم‌زمان خطای پیش‌بینی پیشرو و پسرو با قید ضرایب بازتاب k درون دایرهٔ واحد، پس مدل پایدار است؛ e واریانس خطای پیش‌بینی است. برای x(n) = 0.5^n مرتبهٔ 1 ضریب بازتاب دقیقاً ‎-0.8‎ است. چگالی طیفی‌اش pburg است.
+
+### `arcov`
+
+`arcov` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[a, e] = arcov(x, p)
+```
+
+Example:
+
+```matlab
+[a, e] = arcov([1 0.5 0.25 0.125 0.0625], 1)
+```
+
+Persian description (original help):
+
+> برآورد مدل خودرگرسیو مرتبهٔ p به روش کوواریانس: کمترین مربعات پیش‌بینی پیشرو روی نمونه‌های p+1 تا پایان، بی‌فرض صفر بیرون بازه؛ e میانگین مربع باقیماندهٔ معادله‌های پیش‌بینی است. برای سینوس خالص مرتبهٔ 2 ضرایب دقیق [1 -2*cos(w) 1] و e نزدیک صفر است. چگالی طیفی‌اش pcov است.
+
+### `armcov`
+
+`armcov` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[a, e] = armcov(x, p)
+```
+
+Example:
+
+```matlab
+[a, e] = armcov([1 0.5 0.25 0.125 0.0625], 1)
+```
+
+Persian description (original help):
+
+> برآورد مدل خودرگرسیو مرتبهٔ p به روش کوواریانس اصلاح‌شده: کمترین مربعات هم‌زمان پیش‌بینی پیشرو و پسرو؛ e میانگین مربع باقیماندهٔ هر دو دسته معادله است. برای سینوس خالص مرتبهٔ 2 ضرایب دقیق [1 -2*cos(w) 1] است. چگالی طیفی‌اش pmcov است.
+
+### `pburg`
+
+`pburg` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[pxx, f] = pburg(x, p, nfft, fs)
+```
+
+Example:
+
+```matlab
+t = 0:127; x = cos(2*pi*0.15*t); [pxx, f] = pburg(x, 4, 512, 1)
+```
+
+Persian description (original help):
+
+> چگالی طیفی توان خودرگرسیو مرتبهٔ p به روش بورگ (مدل arburg): pxx یک‌طرفه بر حسب توان بر هرتز و f از 0 تا fs/2؛ nfft پیش‌فرض بزرگ‌ترِ 256 و توان بعدی 2 بالای طول x و fs پیش‌فرض 1 است.
+
+### `pcov`
+
+`pcov` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[pxx, f] = pcov(x, p, nfft, fs)
+```
+
+Example:
+
+```matlab
+t = 0:127; x = cos(2*pi*0.15*t); [pxx, f] = pcov(x, 4, 512, 1)
+```
+
+Persian description (original help):
+
+> چگالی طیفی توان خودرگرسیو مرتبهٔ p به روش کوواریانس (مدل arcov): pxx یک‌طرفه بر حسب توان بر هرتز و f از 0 تا fs/2؛ nfft پیش‌فرض بزرگ‌ترِ 256 و توان بعدی 2 بالای طول x و fs پیش‌فرض 1 است.
+
+### `pmcov`
+
+`pmcov` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[pxx, f] = pmcov(x, p, nfft, fs)
+```
+
+Example:
+
+```matlab
+t = 0:127; x = cos(2*pi*0.15*t); [pxx, f] = pmcov(x, 4, 512, 1)
+```
+
+Persian description (original help):
+
+> چگالی طیفی توان خودرگرسیو مرتبهٔ p به روش کوواریانس اصلاح‌شده (مدل armcov): pxx یک‌طرفه بر حسب توان بر هرتز و f از 0 تا fs/2؛ nfft پیش‌فرض بزرگ‌ترِ 256 و توان بعدی 2 بالای طول x و fs پیش‌فرض 1 است.
+
+### `rssq`
+
+`rssq` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = rssq(x, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+y = rssq([3 4])
+```
+
+Persian description (original help):
+
+> ریشهٔ مجموع مربع‌ها در راستای نخستین بعد ناتکی یا dim یا 'all': rssq([3 4]) برابر 5 است؛ برای مختلط قدرمطلق مربع می‌شود.
+
+### `rms`
+
+`rms` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = rms(x, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+y = rms([3 4])
+```
+
+Persian description (original help):
+
+> مقدار مؤثر (ریشهٔ میانگین مربع) در راستای نخستین بعد ناتکی یا dim یا 'all'؛ rms یک سینوس دامنهٔ 1 برابر 1/sqrt(2) است.
+
+### `peak2peak`
+
+`peak2peak` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = peak2peak(x, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+y = peak2peak([1 5 -2])
+```
+
+Persian description (original help):
+
+> دامنهٔ قله‌به‌قله max-min در راستای نخستین بعد ناتکی یا dim یا 'all'.
+
+### `peak2rms`
+
+`peak2rms` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = peak2rms(x, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+y = peak2rms([1 -1 1 -1])
+```
+
+Persian description (original help):
+
+> نسبت قله به مقدار مؤثر max(abs(x))/rms(x) در راستای نخستین بعد ناتکی یا dim یا 'all'؛ برای سینوس sqrt(2) است.
+
+### `bandpower`
+
+`bandpower` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+p = bandpower(x, Fs, freqRange) یا p = bandpower(pxx, f, freqRange, 'psd')
+```
+
+Example:
+
+```matlab
+p = bandpower([1 -1 1 -1])
+```
+
+Persian description (original help):
+
+> توان میانگین: bandpower(x) میانگین مربع هر ستون است و با Fs و freqRange (ماتریس M×2 هم می‌شود) انتگرال پریودوگرام همینگ طول x در آن بازه است؛ صورت 'psd' انتگرال مستطیلی چگالی طیفی داده‌شده است.
+
+### `obw`
+
+`obw` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bw, flo, fhi, power] = obw(x, Fs, freqLims, p) یا obw(pxx, f)
+```
+
+Example:
+
+```matlab
+t = 0:255; bw = obw(cos(2*pi*0.1*t), 1)
+```
+
+Persian description (original help):
+
+> پهنای باند اشغالی p درصدی (پیش‌فرض 99): بازه‌ای که p درصد توان کل را دارد و در هر دم (100-p)/2 درصد می‌ماند؛ از پریودوگرام مستطیلی طول x و بی Fs بر حسب rad/sample است.
+
+### `powerbw`
+
+`powerbw` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bw, flo, fhi, power] = powerbw(x, Fs, freqRange, r) یا powerbw(pxx, f)
+```
+
+Example:
+
+```matlab
+t = 0:255; bw = powerbw(cos(2*pi*0.1*t), 1)
+```
+
+Persian description (original help):
+
+> پهنای باند توان r دسی‌بلی (پیش‌فرض 3 dB نیم‌توان): فاصلهٔ دو نقطه‌ای که طیف از قله r dB افت می‌کند؛ از پریودوگرام مستطیلی طول x و بی Fs بر حسب rad/sample است.
+
+### `meanfreq`
+
+`meanfreq` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[freq, power] = meanfreq(x, Fs, freqRange) یا meanfreq(pxx, f)
+```
+
+Example:
+
+```matlab
+t = 0:255; f = meanfreq(cos(2*pi*0.1*t), 1)
+```
+
+Persian description (original help):
+
+> فرکانس میانگین طیف توان، مرکز جرم چگالی طیفی پریودوگرام مستطیلی طول x؛ بی Fs بر حسب rad/sample است و power توان بازه است.
+
+### `medfreq`
+
+`medfreq` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[freq, power] = medfreq(x, Fs, freqRange) یا medfreq(pxx, f)
+```
+
+Example:
+
+```matlab
+t = 0:255; f = medfreq(cos(2*pi*0.1*t), 1)
+```
+
+Persian description (original help):
+
+> فرکانس میانهٔ طیف توان، نقطه‌ای که نیمی از توان پریودوگرام مستطیلی طول x زیر آن است؛ بی Fs بر حسب rad/sample است و power توان بازه است.
+
+### `snr`
+
+`snr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[r, noisepow] = snr(x, Fs, n) یا snr(x, y) یا snr(pxx, f, 'psd')
+```
+
+Example:
+
+```matlab
+t = (0:9999)/10000; r = snr(cos(2*pi*1000*t), 10000)
+```
+
+Persian description (original help):
+
+> نسبت سیگنال به نویز بر حسب dBc: توان بنیادی بر توان نویز، با حذف هارمونیک‌های نخست n (پیش‌فرض 6، با بنیادی) و DC از نویز؛ پریودوگرام کایزر beta=38 و برآورد نویز از میانهٔ ناحیه‌های نویز است. صورت snr(x, y) نسبت مجموع مربع x به y است.
+
+### `thd`
+
+`thd` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[r, harmpow, harmfreq] = thd(x, Fs, n) یا thd(pxx, f, n, 'psd') یا thd(sxx, f, rbw, n, 'power')
+```
+
+Example:
+
+```matlab
+t = (0:999)/1000; r = thd(2*cos(2*pi*100*t) + 0.01*cos(2*pi*200*t), 1000)
+```
+
+Persian description (original help):
+
+> اعوجاج هارمونیکی کل بر حسب dBc: توان هارمونیک‌های 2 تا n (پیش‌فرض n=6 با بنیادی) بر توان بنیادی، از پریودوگرام کایزر beta=38؛ harmpow توان هارمونیک‌ها بر حسب dB و harmfreq فرکانس آن‌هاست و 'aliased' هارمونیک‌های تاخورده از نایکوئیست را هم می‌شمارد.
+
+### `sinad`
+
+`sinad` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[r, totdistpow] = sinad(x, Fs) یا sinad(pxx, f, 'psd')
+```
+
+Example:
+
+```matlab
+t = (0:9999)/10000; r = sinad(cos(2*pi*1000*t) + 0.4*sin(2*pi*2000*t), 10000)
+```
+
+Persian description (original help):
+
+> نسبت سیگنال به نویز و اعوجاج بر حسب dBc: توان بنیادی بر مجموع توان نویز و هارمونیک‌ها (DC حذف است)، از پریودوگرام کایزر beta=38.
+
+### `sfdr`
+
+`sfdr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[r, spurpow, spurfreq] = sfdr(x, Fs, msd) یا sfdr(sxx, f, 'power')
+```
+
+Example:
+
+```matlab
+t = (0:9999)/10000; r = sfdr(cos(2*pi*1000*t) + 0.001*cos(2*pi*3000*t), 10000)
+```
+
+Persian description (original help):
+
+> دامنهٔ دینامیکی بی‌مؤلفهٔ مزاحم بر حسب dB: توان بنیادی بر توان بزرگ‌ترین مؤلفهٔ دیگر، با حداقل فاصلهٔ msd از بنیادی؛ spurpow توان آن مؤلفه بر حسب dB و spurfreq فرکانسش است.
+
+### `toi`
+
+`toi` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[oip3, fundpow, fundfreq, imodpow, imodfreq] = toi(x, Fs) یا toi(pxx, f, 'psd')
+```
+
+Example:
+
+```matlab
+t = (0:9999)/10000; r = toi(cos(2*pi*1000*t) + cos(2*pi*1100*t) + 0.01*cos(2*pi*900*t) + 0.01*cos(2*pi*1200*t), 10000)
+```
+
+Persian description (original help):
+
+> نقطهٔ تقاطع مرتبهٔ سوم خروجی بر حسب dB برای سیگنال دوآهنگی: oip3 = Pfund + (Pfund - Pim3)/2 با میانگین توان دو بنیادی و دو محصول درون‌مدولاسیون 2f1-f2 و 2f2-f1؛ توان‌ها بر حسب dB اند.
+
+### `enbw`
+
+`enbw` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+bw = enbw(window) یا bw = enbw(window, fs)
+```
+
+Example:
+
+```matlab
+bw = enbw(hamming(1000))
+```
+
+Persian description (original help):
+
+> پهنای باند نویز معادل پنجره: بی fs بر حسب خانهٔ فرکانسی N*sum(w.^2)/sum(w)^2 (مستطیلی 1 و hann نزدیک 1.5) و با fs بر حسب هرتز sum(w.^2)/sum(w)^2*fs است.
+
+### `statelevels`
+
+`statelevels` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[levels, histogram, binlevels] = statelevels(x, nbins, method, bounds)
+```
+
+Example:
+
+```matlab
+levels = statelevels([0 0 5 5 0 0 5 5])
+```
+
+Persian description (original help):
+
+> سطح‌های پایین و بالای موج دوسطحی با روش هیستوگرام: پیش‌فرض 100 خانه و method برابر 'mode' (مرکز خانهٔ پرشمار هر نیمه) یا 'mean' (میانگین دادهٔ هر نیمه)؛ bounds بازهٔ هیستوگرام است و histogram شمارش و binlevels مرکز خانه‌هاست.
+
+### `midcross`
+
+`midcross` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[c, midlev] = midcross(x, Fs) یا midcross(x, t, 'StateLevels', [lo hi])
+```
+
+Example:
+
+```matlab
+c = midcross([0 0 5 5 0 0], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> لحظه‌های گذر هر گذار کامل از سطح مرجع میانی (پیش‌فرض 50 درصد دامنه، با MidPercentReferenceLevel قابل تغییر) با درون‌یابی خطی میان نمونه‌ها؛ گذار ناقص که به مرز حالت دور نمی‌رسد شمرده نمی‌شود و Tolerance مرز حالت‌ها بر حسب درصد است (پیش‌فرض 2).
+
+### `risetime`
+
+`risetime` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[r, lt, ut, ll, ul] = risetime(x, Fs, 'PercentReferenceLevels', [10 90])
+```
+
+Example:
+
+```matlab
+r = risetime([0 0 1 2 3 4 5 5], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> زمان صعود هر لبهٔ مثبت از سطح مرجع پایین تا بالا (پیش‌فرض 10 تا 90 درصد دامنه) با درون‌یابی خطی؛ lt و ut لحظه‌های گذر و ll و ul خود سطح‌های مرجع‌اند و StateLevels و Tolerance مرزها را تعیین می‌کنند.
+
+### `falltime`
+
+`falltime` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[f, lt, ut, ll, ul] = falltime(x, Fs, 'PercentReferenceLevels', [10 90])
+```
+
+Example:
+
+```matlab
+f = falltime([5 5 4 3 2 1 0 0], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> زمان نزول هر لبهٔ منفی از سطح مرجع بالا تا پایین (پیش‌فرض 90 تا 10 درصد دامنه) با درون‌یابی خطی؛ lt لحظهٔ گذر سطح پایین و ut لحظهٔ گذر سطح بالاست.
+
+### `slewrate`
+
+`slewrate` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[s, lt, ut, ll, ul] = slewrate(x, Fs, 'PercentReferenceLevels', [10 90])
+```
+
+Example:
+
+```matlab
+s = slewrate([0 0 1 2 3 4 5 5], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> نرخ چرخش هر گذار: شیب خط میان سطح‌های مرجع پایین و بالا (پیش‌فرض 10 و 90 درصد)؛ لبهٔ مثبت مثبت و لبهٔ منفی منفی است و واحدش واحد موج بر ثانیه (یا بر نمونه بی Fs) است.
+
+### `pulsewidth`
+
+`pulsewidth` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[w, initcross, finalcross, midlev] = pulsewidth(x, Fs, 'Polarity', 'positive')
+```
+
+Example:
+
+```matlab
+w = pulsewidth([0 0 5 5 5 0 0], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> پهنای هر پالس کامل: فاصلهٔ لحظهٔ گذر میانی (پیش‌فرض 50 درصد) گذار آغازین و پایانی پالس؛ Polarity برابر 'negative' پالس‌های پایین را می‌سنجد.
+
+### `pulseperiod`
+
+`pulseperiod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[p, initcross, finalcross, nextcross, midlev] = pulseperiod(x, Fs)
+```
+
+Example:
+
+```matlab
+p = pulseperiod([0 5 5 0 0 5 5 0], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> دورهٔ هر چرخه: فاصلهٔ لحظهٔ گذر میانی آغاز پالس تا آغاز پالس بعدی هم‌قطب؛ پالس بی‌جانشین در خروجی نمی‌آید.
+
+### `pulsesep`
+
+`pulsesep` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[s, initcross, finalcross, nextcross, midlev] = pulsesep(x, Fs)
+```
+
+Example:
+
+```matlab
+s = pulsesep([0 5 5 0 0 5 5 0], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> جدایی پالس‌ها: فاصلهٔ لحظهٔ گذر میانی پایان هر پالس تا آغاز پالس بعدی هم‌قطب.
+
+### `dutycycle`
+
+`dutycycle` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[d, initcross, finalcross, nextcross, midlev] = dutycycle(x, Fs, 'Polarity', 'positive')
+```
+
+Example:
+
+```matlab
+d = dutycycle([0 5 5 0 0 5 5 0], 'StateLevels', [0 5])
+```
+
+Persian description (original help):
+
+> چرخهٔ کاری هر پالس: نسبت پهنای پالس به دوره‌اش، هر دو از لحظه‌های گذر میانی؛ Polarity برابر 'negative' سهم بخش پایین را می‌دهد.
+
+### `filtord`
+
+`filtord` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+n = filtord(b, a) یا n = filtord(sos)
+```
+
+Example:
+
+```matlab
+n = filtord([1 2 3 0], [1 0.5])
+```
+
+Persian description (original help):
+
+> مرتبهٔ فیلتر دیجیتال: بزرگ‌ترِ بالاترین توان ناصفر صورت و مخرج؛ در صورت sos مجموع مرتبهٔ بخش‌هاست.
+
+### `filternorm`
+
+`filternorm` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+L = filternorm(b, a) یا L = filternorm(b, a, pnorm) یا L = filternorm(b, a, 2, tol)
+```
+
+Example:
+
+```matlab
+L = filternorm([3 4], 1)
+```
+
+Persian description (original help):
+
+> نرم فیلتر دیجیتال: pnorm برابر 2 (پیش‌فرض) نرم ۲ یعنی ریشهٔ انرژی پاسخ ضربه و inf نرم بی‌نهایت یعنی بیشینهٔ بهرهٔ پاسخ فرکانسی است؛ قطب روی دایرهٔ واحد نرم ۲ را inf می‌کند.
+
+### `isfir`
+
+`isfir` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+flag = isfir(b, a) یا flag = isfir(sos)
+```
+
+Example:
+
+```matlab
+flag = isfir([1 2 1], 1)
+```
+
+Persian description (original help):
+
+> درست اگر فیلتر پاسخ ضربهٔ متناهی دارد، یعنی مخرجش اسکالر است (در صورت sos مخرج همهٔ بخش‌ها [1 0 0] است).
+
+### `isminphase`
+
+`isminphase` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+flag = isminphase(b, a) یا flag = isminphase(sos, tol)
+```
+
+Example:
+
+```matlab
+flag = isminphase([3 1], [1 0.5])
+```
+
+Persian description (original help):
+
+> درست اگر فیلتر کمینه‌فاز است: همهٔ قطب‌ها و صفرها اکیداً درون دایرهٔ واحد؛ صفر روی دایره کمینه‌فاز نیست و tol پیش‌فرض eps^(2/3) نزدیکی به دایره را تعیین می‌کند.
+
+### `ismaxphase`
+
+`ismaxphase` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+flag = ismaxphase(b, a) یا flag = ismaxphase(sos, tol)
+```
+
+Example:
+
+```matlab
+flag = ismaxphase([1 -2])
+```
+
+Persian description (original help):
+
+> درست اگر فیلتر بیشینه‌فاز است: همهٔ قطب‌ها درون و همهٔ صفرها اکیداً بیرون دایرهٔ واحد (تأخیر خالص هم بیشینه‌فاز است)؛ صفر روی دایره بیشینه‌فاز نیست.
+
+### `isallpass`
+
+`isallpass` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+flag = isallpass(b, a) یا flag = isallpass(sos, tol)
+```
+
+Example:
+
+```matlab
+flag = isallpass([-0.5 1], [1 -0.5])
+```
+
+Persian description (original help):
+
+> درست اگر فیلتر تمام‌گذر است: اندازهٔ پاسخ فرکانسی در همهٔ فرکانس‌ها ۱ است، چنان‌که خودهمبستگی صورت و مخرج برابرند؛ تأخیر خالص تمام‌گذر است.
+
+### `islinphase`
+
+`islinphase` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+flag = islinphase(b, a) یا flag = islinphase(sos, tol)
+```
+
+Example:
+
+```matlab
+flag = islinphase([1 2 1])
+```
+
+Persian description (original help):
+
+> درست اگر فیلتر خطی‌فاز است: FIR با ضریب‌های متقارن یا پادمتقارن؛ مخرج غیراسکالر خطی‌فاز نیست.
+
+### `firtype`
+
+`firtype` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+t = firtype(b)
+```
+
+Example:
+
+```matlab
+t = firtype([1 2 1])
+```
+
+Persian description (original help):
+
+> نوع فیلتر FIR حقیقی خطی‌فاز: ۱ مرتبهٔ زوج متقارن، ۲ مرتبهٔ فرد متقارن، ۳ مرتبهٔ زوج پادمتقارن و ۴ مرتبهٔ فرد پادمتقارن؛ b غیرخطی‌فاز خطاست.
+
+### `finddelay`
+
+`finddelay` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+d = finddelay(x, y) یا d = finddelay(x, y, maxlag)
+```
+
+Example:
+
+```matlab
+d = finddelay([1 2 3], [0 0 1 2 3])
+```
+
+Persian description (original help):
+
+> برآورد تأخیر y نسبت به x با همبستگی متقابل روی بازهٔ ‎-maxlag‎ تا maxlag (پیش‌فرض بزرگ‌ترِ طول‌ها منهای ۱)؛ تأخیر مثبت یعنی y دیرتر رسیده است و در تساوی کوچک‌ترین قدرمطلق برگزیده می‌شود. ماتریس‌ها ستون‌به‌ستون سنجیده می‌شوند و maxlag می‌تواند بردار هم‌طول کانال‌ها باشد.
+
+### `alignsignals`
+
+`alignsignals` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[xa, ya, d] = alignsignals(x, y, maxlag, 'truncate')
+```
+
+Example:
+
+```matlab
+[xa, ya, d] = alignsignals([1 2 3], [0 0 1 2 3])
+```
+
+Persian description (original help):
+
+> هم‌ترازکردن دو بردار با تأخیر دادن سیگنال زودتر: صفر به آغازش افزوده می‌شود؛ با 'truncate' طول‌ها همان طول ورودی می‌ماند و دم بریده می‌شود و maxlag خالی ‎[]‎ پیش‌فرض است. d تأخیر برآوردی y نسبت به x است.
+
+### `dtw`
+
+`dtw` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[dist, ix, iy] = dtw(x, y, maxsamp, metric)
+```
+
+Example:
+
+```matlab
+[dist, ix, iy] = dtw([1 2 3], [1 2 2 3])
+```
+
+Persian description (original help):
+
+> فاصلهٔ پیچش زمانی پویا: نمونه‌های هر دو سیگنال تکرار می‌شوند تا مجموع فاصلهٔ نقطه‌ای کمینه شود؛ metric برابر 'euclidean' (پیش‌فرض) یا 'absolute' یا 'squared' یا 'symmkl' (فقط مقدار نامنفی) و maxsamp پهنای نوار پیرامون برازش خطی راست است. ماتریس‌ها ستون‌به‌ستون نقطه‌اند و ix و iy مسیر پیچش‌اند.
+
+### `edr`
+
+`edr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[dist, ix, iy] = edr(x, y, tol, maxsamp)
+```
+
+Example:
+
+```matlab
+d = edr([1 2 3], [1 3], 0.5)
+```
+
+Persian description (original help):
+
+> فاصلهٔ ویرایشی روی سیگنال حقیقی: کمینهٔ شمار درج و حذف و جایگزینی برای رساندن x به y، که دو نمونه وقتی هم‌خوان‌اند که فاصله‌شان از tol بیشتر نباشد؛ maxsamp نوار پیرامون برازش خطی راست است و ix و iy مسیر هم‌ترازی‌اند.
+
+### `findsignal`
+
+`findsignal` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[istart, istop, dist] = findsignal(data, signal, 'Metric', 'squared', 'MaxNumSegments', 1)
+```
+
+Example:
+
+```matlab
+[istart, istop, dist] = findsignal([0 1 2 3 2 1], [2 3])
+```
+
+Persian description (original help):
+
+> یافتن قطعه‌ای از data که به signal نزدیک‌ترین است؛ فاصله پیش‌فرض مربع اقلیدسی و Metric برابر 'absolute' یا 'euclidean' یا 'symmkl' هم هست. گزینه‌ها: MaxNumSegments و MaxDistance برای چند قطعه، TimeAlignment برابر 'fixed' (پیش‌فرض) یا 'dtw' یا 'edr' با EDRTolerance برای کش‌آمدن محور زمان، و Normalization برابر 'center' یا 'power' یا 'zscore' با NormalizationLength برای نرمال‌سازی محلی پنجره‌ای. ماتریس‌ها ستون‌به‌ستون جست‌وجو می‌شوند.
+
+### `ac2poly`
+
+`ac2poly` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[a, efinal] = ac2poly(r)
+```
+
+Example:
+
+```matlab
+[a, ef] = ac2poly([1 0.5])
+```
+
+Persian description (original help):
+
+> تبدیل دنبالهٔ خودهمبستگی r=[r0 r1 ... rp] به چندجمله‌ای پیش‌بینی a=[1 a1 ... ap] با بازگشت لوینسون؛ efinal توان خطای پیش‌بینی نهایی است. ماتریس r ستون‌به‌ستون کانال است و هر سطر a یک کانال.
+
+### `ac2rc`
+
+`ac2rc` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[k, r0] = ac2rc(r)
+```
+
+Example:
+
+```matlab
+[k, r0] = ac2rc([1 0.5])
+```
+
+Persian description (original help):
+
+> تبدیل دنبالهٔ خودهمبستگی به ضرایب بازتاب شبکه‌ای k (همه |k|<1 برای r معتبر)؛ r0 خودهمبستگی تأخیر صفر است. ماتریس r ستون‌به‌ستون کانال است و هر سطر k یک کانال.
+
+### `poly2rc`
+
+`poly2rc` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[k, r0] = poly2rc(a, efinal)
+```
+
+Example:
+
+```matlab
+k = poly2rc([1 -0.5])
+```
+
+Persian description (original help):
+
+> تبدیل چندجمله‌ای پیش‌بینی a به ضرایب بازتاب k با بازگشت وارونهٔ لوینسون؛ با efinal داده‌شده r0=efinal/prod(1-|k|^2) برمی‌گردد (efinal پیش‌فرض 1). a بر a(1) نرمال می‌شود و چندجمله‌ای ناپایدار خطاست.
+
+### `rc2poly`
+
+`rc2poly` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[a, efinal] = rc2poly(k, r0)
+```
+
+Example:
+
+```matlab
+a = rc2poly(-0.5)
+```
+
+Persian description (original help):
+
+> تبدیل ضرایب بازتاب k به چندجمله‌ای پیش‌بینی a=[1 a1 ... ap] با بازگشت لوینسون؛ efinal=r0*prod(1-|k|^2) و r0 پیش‌فرض 1 است.
+
+### `poly2ac`
+
+`poly2ac` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+r = poly2ac(a, efinal)
+```
+
+Example:
+
+```matlab
+r = poly2ac([1 -0.5], 0.75)
+```
+
+Persian description (original help):
+
+> تبدیل چندجمله‌ای پیش‌بینی a و توان خطای نهایی efinal (پیش‌فرض 1) به دنبالهٔ خودهمبستگی ستونی r هم‌طول a.
+
+### `rc2ac`
+
+`rc2ac` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[r, efinal] = rc2ac(k, r0)
+```
+
+Example:
+
+```matlab
+[r, ef] = rc2ac(-0.5, 1)
+```
+
+Persian description (original help):
+
+> تبدیل ضرایب بازتاب k و خودهمبستگی تأخیر صفر r0 (پیش‌فرض 1) به دنبالهٔ خودهمبستگی ستونی r و توان خطای نهایی efinal.
+
+### `rc2lar`
+
+`rc2lar` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+lar = rc2lar(k)
+```
+
+Example:
+
+```matlab
+lar = rc2lar(0.5)
+```
+
+Persian description (original help):
+
+> تبدیل ضرایب بازتاب به نسبت لگاریتمی سطح lar=log((1-k)/(1+k)) عنصر‌به‌عنصر؛ |k|<1 لازم است. وارونه‌اش lar2rc است.
+
+### `lar2rc`
+
+`lar2rc` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+k = lar2rc(lar)
+```
+
+Example:
+
+```matlab
+k = lar2rc(log(1/3))
+```
+
+Persian description (original help):
+
+> تبدیل نسبت لگاریتمی سطح به ضرایب بازتاب k=(1-exp(lar))/(1+exp(lar)) عنصر‌به‌عنصر.
+
+### `rc2is`
+
+`rc2is` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+isv = rc2is(k)
+```
+
+Example:
+
+```matlab
+isv = rc2is(0.5)
+```
+
+Persian description (original help):
+
+> تبدیل ضرایب بازتاب به پارامتر سینوس وارونه is=(2/pi)*asin(k) عنصر‌به‌عنصر؛ |k|<=1 لازم است. وارونه‌اش is2rc است.
+
+### `is2rc`
+
+`is2rc` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+k = is2rc(isv)
+```
+
+Example:
+
+```matlab
+k = is2rc(1/3)
+```
+
+Persian description (original help):
+
+> تبدیل پارامتر سینوس وارونه به ضرایب بازتاب k=sin(pi*is/2) عنصر‌به‌عنصر.
+
+### `poly2lsf`
+
+`poly2lsf` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+lsf = poly2lsf(a)
+```
+
+Example:
+
+```matlab
+lsf = poly2lsf([1 0 0])
+```
+
+Persian description (original help):
+
+> تبدیل چندجمله‌ای پیش‌بینی پایدار a به فرکانس‌های خط طیفی lsf در بازهٔ (0, pi) به ترتیب صعودی (ریشه‌های چندجمله‌ای‌های P و Q روی دایرهٔ واحد)؛ ماتریس a سطر‌به‌سطر کانال است.
+
+### `lsf2poly`
+
+`lsf2poly` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+a = lsf2poly(lsf)
+```
+
+Example:
+
+```matlab
+a = lsf2poly([pi/3 2*pi/3])
+```
+
+Persian description (original help):
+
+> تبدیل فرکانس‌های خط طیفی صعودی lsf در بازهٔ (0, pi) به چندجمله‌ای پیش‌بینی a؛ ماتریس lsf ستون‌به‌ستون کانال است و هر سطر a یک کانال.
+
+### `cceps`
+
+`cceps` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[xhat, nd, xhat1] = cceps(x, n)
+```
+
+Example:
+
+```matlab
+[xh, nd] = cceps(1:10)
+```
+
+Persian description (original help):
+
+> سپستروم مختلط دادهٔ حقیقی x: لگاریتم مختلط تبدیل فوریه با فاز بازشده و حذف روند خطی فاز (تأخیر دایره‌ای nd نمونه به x افزوده می‌شود تا ناپیوستگی فاز در pi نباشد)، سپس تبدیل فوریهٔ وارونه. n طول صفرپد است و xhat1 سپستروم تجزیه‌ای از ریشه‌های چندجمله‌ای داده است. وارونه‌اش icceps با همان nd است.
+
+### `icceps`
+
+`icceps` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = icceps(xhat, nd)
+```
+
+Example:
+
+```matlab
+[xh, nd] = cceps(1:10); x = icceps(xh, nd)
+```
+
+Persian description (original help):
+
+> وارونهٔ سپستروم مختلط: exp(fft(xhat)) و تبدیل وارونه، سپس برداشتن تأخیر دایره‌ای nd که cceps گزارش کرده است (nd پیش‌فرض 0).
+
+### `rceps`
+
+`rceps` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[y, ym] = rceps(x)
+```
+
+Example:
+
+```matlab
+[y, ym] = rceps([4 1 5])
+```
+
+Persian description (original help):
+
+> سپستروم حقیقی: تبدیل فوریهٔ وارونهٔ لگاریتم قدرمطلق طیف، ستون‌به‌ستون برای ماتریس. ym بازسازی کمینه‌فاز همان سپستروم با پنجرهٔ سپسترالی [1 2 ... 2 1 0 ... 0] است.
+
+### `dct2`
+
+`dct2` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = dct2(A, m, n)
+```
+
+Example:
+
+```matlab
+B = dct2(ones(2))
+```
+
+Persian description (original help):
+
+> تبدیل کسینوسی گسستهٔ دوبعدی: B=dctmtx(m)*A*dctmtx(n)' با صفرپد یا برش A به m در n (پیش‌فرض اندازهٔ خود A). وارونه‌اش idct2 است.
+
+### `idct2`
+
+`idct2` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+A = idct2(B, m, n)
+```
+
+Example:
+
+```matlab
+A = idct2(dct2([1 2; 3 4]))
+```
+
+Persian description (original help):
+
+> وارونهٔ تبدیل کسینوسی گسستهٔ دوبعدی dct2 با صفرپد یا برش B به m در n.
+
+### `dctmtx`
+
+`dctmtx` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+D = dctmtx(n)
+```
+
+Example:
+
+```matlab
+D = dctmtx(2)
+```
+
+Persian description (original help):
+
+> ماتریس تبدیل کسینوسی گسستهٔ متعامد n در n: سطر k برابر sqrt(2/n)*cos(pi*(2j+1)*k/(2n)) و سطر نخست با ضریب 1/sqrt(2)؛ dct(x) برای ستون x برابر dctmtx(n)*x است.
+
+### `fwht`
+
+`fwht` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = fwht(x, n, ordering)
+```
+
+Example:
+
+```matlab
+y = fwht([19 -1 11 -9 -7 13 -15 5])
+```
+
+Persian description (original help):
+
+> تبدیل سریع والش-هادامارد: y=(1/N)*W*x با ردیف‌های والش به ترتیب صعودی شمار گذر از صفر (sequency، پیش‌فرض)؛ ordering برابر 'dyadic' (ترتیب کد گری) یا 'hadamard' هم هست و n خالی [] پیش‌فرض است. طول غیر توان ۲ با صفر تا توان ۲ بعدی پد می‌شود و ماتریس ستون‌به‌ستون تبدیل می‌شود.
+
+### `ifwht`
+
+`ifwht` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = ifwht(y, n, ordering)
+```
+
+Example:
+
+```matlab
+x = ifwht(fwht([4 2 2 0 0 2 -2 0]))
+```
+
+Persian description (original help):
+
+> وارونهٔ تبدیل والش-هادامارد fwht با همان ordering؛ بی‌ضریب 1/N، چون W متقارن است و ifwht(fwht(x)) برابر x می‌شود.
 
 ### `pwelch`
 
@@ -7576,6 +12796,2220 @@ Example:
 Persian description (original help):
 
 > فیلترهای موجک به‌صورت بردار سطری: LoD و HiD تجزیه و LoR و HiR بازسازی (وارون ترتیبی فیلترهای تجزیه)؛ ورودی دوم 'd' فقط جفت تجزیه و 'r' فقط جفت بازسازی را می‌دهد.
+
+### `ss`
+
+`ss` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sys = ss(A, B, C, D)  یا  ss(A, B, C, D, Ts)  یا  ss(sys)
+```
+
+Example:
+
+```matlab
+sys = ss(-1, 1, 1, 0); p = pole(sys)
+```
+
+Persian description (original help):
+
+> مدل فضای حالت می‌سازد: A مربعی n در n و B ‏n در m و C ‏p در n و D ‏p در m و Ts دورهٔ نمونه‌برداری با پیش‌فرض 0 (پیوسته) است. خروجی در تراز ساختاری با فیلدهای A و B و C و D و Ts است و صورت SISO فیلدهای Numerator و Denominator را نیز دارد تا step و bode و feedback آن را بپذیرند؛ ss(sys) سامانهٔ tf یا zpk یا pid را به فضای حالت متعارف کنترل‌پذیر بدل می‌کند. ss با A برابر [0 1; -2 -3] و B برابر [0;1] و C برابر [1 0] و D برابر 0 همان 1/(s^2+3s+2) است.
+
+### `zpk`
+
+`zpk` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sys = zpk(z, p, k)  یا  zpk(z, p, k, Ts)  یا  zpk(sys)
+```
+
+Example:
+
+```matlab
+sys = zpk([], [-1 -2], 1); den = sys.Denominator
+```
+
+Persian description (original help):
+
+> مدل صفر-قطب-بهره k*prod(s-z)/prod(s-p) می‌سازد: z و p بردار ریشه‌ها (تهی یعنی هیچ) و k بهرهٔ اسکالر حقیقی و Ts پیش‌فرض 0 است. ریشه‌های مختلط باید جفت مزدوج باشند تا ضرایب حقیقی شوند، وگرنه با نام رد می‌شوند. خروجی ساختاری با Z و P و K و Ts و Numerator و Denominator است و zpk(sys) وارونهٔ آن را از روی صورت و مخرج می‌سازد. zpk(-3, [-1 -2], 2) همان (2s+6)/(s^2+3s+2) است.
+
+### `pid`
+
+`pid` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = pid(Kp, Ki, Kd, Tf, Ts)
+```
+
+Example:
+
+```matlab
+C = pid(1, 1); H = feedback(C, tf(1, [1 1]))
+```
+
+Persian description (original help):
+
+> کنترل‌کنندهٔ PID موازی Kp + Ki/s + Kd*s/(Tf*s+1) می‌سازد: Ki و Kd و Tf پیش‌فرض 0 اند و Tf ثابت زمانی پالایهٔ مشتق است. خروجی ساختاری با Kp و Ki و Kd و Tf و Ts و Numerator و Denominator است. pid گسسته با Ts بزرگ‌تر از 0 در تراز نیست و با نام رد می‌شود. pid(1, 1, 1, 0.1) همان (1.1s^2+1.1s+1)/(0.1s^2+s) است.
+
+### `feedback`
+
+`feedback` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sys = feedback(sys1, sys2)  یا  feedback(sys1, sys2, sign)
+```
+
+Example:
+
+```matlab
+H = feedback(tf(1, [1 1]), 1); p = pole(H)
+```
+
+Persian description (original help):
+
+> حلقهٔ پس‌خور می‌بندد: sys1/(1+sys1*sys2) با پس‌خور منفی پیش‌فرض و sign برابر +1 برای پس‌خور مثبت. sys2 می‌تواند بهرهٔ اسکالر باشد، چنان‌که feedback(tf(1,[1 1]), 1) همان 1/(s+2) با قطب -2 است. Ts دو سامانه باید برابر باشد. جبر چندجمله‌ای دقیق است و حذف قطب-صفر انجام نمی‌شود.
+
+### `series`
+
+`series` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sys = series(sys1, sys2)
+```
+
+Example:
+
+```matlab
+H = series(tf(1, [1 1]), tf(1, [1 2])); p = pole(H)
+```
+
+Persian description (original help):
+
+> اتصال سری دو سامانهٔ SISO: sys2*sys1 با ضرب صورت‌ها و مخرج‌ها؛ بهرهٔ اسکالر نیز پذیرفته است و Ts دو سامانه باید برابر باشد. صورت MIMO با outputs و inputs در تراز نیست. series(tf(1,[1 1]), tf(1,[1 2])) همان 1/(s^2+3s+2) است.
+
+### `parallel`
+
+`parallel` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sys = parallel(sys1, sys2)
+```
+
+Example:
+
+```matlab
+H = parallel(tf(1, [1 1]), tf(1, [1 2])); z = zero(H)
+```
+
+Persian description (original help):
+
+> اتصال موازی دو سامانهٔ SISO: sys1+sys2 با مخرج مشترک؛ بهرهٔ اسکالر نیز پذیرفته است و Ts دو سامانه باید برابر باشد و حذف قطب-صفر انجام نمی‌شود. parallel(tf(1,[1 1]), tf(1,[1 2])) همان (2s+3)/(s^2+3s+2) با صفر -1.5 است.
+
+### `pole`
+
+`pole` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+p = pole(sys)
+```
+
+Example:
+
+```matlab
+p = pole(tf(1, [1 3 2]))
+```
+
+Persian description (original help):
+
+> قطب‌های سامانه ستونی مرتب‌شده بر بخش حقیقی و سپس موهومی است: ریشه‌های مخرج برای tf و ss و pid، فیلد P برای zpk و مقدارهای ویژهٔ A برای ss چندورودی-چندخروجی. بهرهٔ ثابت قطب ندارد و ستون تهی 0 در 1 برمی‌گردد.
+
+### `zero`
+
+`zero` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = zero(sys)
+```
+
+Example:
+
+```matlab
+z = zero(tf([2 6], [1 3 2]))
+```
+
+Persian description (original help):
+
+> صفرهای سامانه ستونی مرتب‌شده بر بخش حقیقی و سپس موهومی است: ریشه‌های صورت برای tf و ss و pid و فیلد Z برای zpk. صورت ثابت صفر ندارد و ستون تهی 0 در 1 برمی‌گردد؛ صفرهای انتقالی MIMO در تراز نیست.
+
+### `freqresp`
+
+`freqresp` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, w] = freqresp(sys, w)  یا  freqresp(sys)
+```
+
+Example:
+
+```matlab
+h = freqresp(tf(1, [1 1]), [0 1 10])
+```
+
+Persian description (original help):
+
+> پاسخ فرکانسی سامانهٔ SISO در فرکانس‌های w رادیان بر ثانیه، ستونی: H(jw) در پیوسته و H(exp(j*w*Ts)) در گسسته؛ بی‌ w شبکهٔ لگاریتمی 1e-3 تا 1e3 است. freqresp(tf(1,[1 1]), 1) برابر 0.5-0.5i است. روی مدل frd فقط فرکانس‌های ذخیره‌شده پاسخ می‌گیرند و فرکانس بیرون شبکه با نام رد می‌شود.
+
+### `evalfr`
+
+`evalfr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = evalfr(sys, x)
+```
+
+Example:
+
+```matlab
+y = evalfr(tf(1, [1 1]), 1i)
+```
+
+Persian description (original help):
+
+> ارزیابی تابع انتقال در نقطهٔ x صفحهٔ s (در سامانهٔ گسسته صفحهٔ z)؛ x می‌تواند مختلط و بردار باشد. evalfr(tf(1,[1 1]), 1) برابر 0.5 و در 1i برابر 0.5-0.5i است.
+
+### `frd`
+
+`frd` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sys = frd(sys, w)  یا  frd(response, frequency, Ts)
+```
+
+Example:
+
+```matlab
+F = frd(tf(1, [1 1]), [0 1 10]); r = F.ResponseData
+```
+
+Persian description (original help):
+
+> مدل دادهٔ پاسخ فرکانسی می‌سازد: از سامانه و فرکانس‌ها، یا از پاسخ اندازه‌گیری‌شده و فرکانس‌هایش. خروجی در تراز ساختاری با ResponseData و Frequency ستونی و Ts است و freqresp روی آن فقط نقطه‌های ذخیره‌شده را می‌دهد.
+
+### `getPeakGain`
+
+`getPeakGain` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[gpeak, fpeak] = getPeakGain(sys)
+```
+
+Example:
+
+```matlab
+[g, f] = getPeakGain(tf(1, [1 0.2 1]))
+```
+
+Persian description (original help):
+
+> بیشینهٔ بهرهٔ |H(jw)| و فرکانسش را با پویش لگاریتمی و پالایش مقطع طلایی روی پاسخ دقیق می‌یابد و w برابر 0 را هم می‌سنجد. برای 1/(s^2+0.2s+1) بهرهٔ قله 5.0252 در w برابر 0.98995 است.
+
+### `allmargin`
+
+`allmargin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+S = allmargin(sys)
+```
+
+Example:
+
+```matlab
+S = allmargin(tf(1, [1 1 0])); pm = S.PhaseMargin
+```
+
+Persian description (original help):
+
+> همهٔ حاشیه‌ها را ساختاری می‌دهد: GainMargin و GMFrequency در هر گذر فاز -180 درجه، PhaseMargin و PMFrequency در هر گذر بهرهٔ واحد، DelayMargin کمینهٔ PM(rad)/Wcp و DMFrequency آن، و Stable پایداری حلقهٔ بستهٔ پس‌خور منفی واحد. گذر نایافته Inf است. برای 1/(s(s+1)) حاشیهٔ فاز 51.83 درجه در w برابر 0.78615 و حاشیهٔ تأخیر 1.1507 ثانیه است.
+
+### `sigma`
+
+`sigma` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sv, w] = sigma(sys, w)  یا  sigma(sys)
+```
+
+Example:
+
+```matlab
+sv = sigma(tf(1, [1 1]), [0 1 10])
+```
+
+Persian description (original help):
+
+> بزرگی پاسخ فرکانسی |H(jw)| ستونی در فرکانس‌های w (مقدار تکین سامانهٔ SISO)؛ بی‌ w شبکهٔ لگاریتمی 1e-3 تا 1e3 است. sigma(tf(1,[1 1]), 1) برابر 1/sqrt(2) است.
+
+### `minreal`
+
+`minreal` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sysr = minreal(sys)  یا  minreal(sys, tol)
+```
+
+Example:
+
+```matlab
+H = minreal(tf([1 1], [1 3 2])); den = H.Denominator
+```
+
+Persian description (original help):
+
+> تحقق کمینه با حذف جفت‌های قطب-صفر نزدیک‌تر از tol (پیش‌فرض sqrt(eps)) و بازسازی تابع انتقال از ریشه‌های مانده؛ Ts می‌ماند. minreal(tf([1 1],[1 3 2])) همان 1/(s+2) است.
+
+### `gensig`
+
+`gensig` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[u, t] = gensig(type, tau, Tf, Ts)
+```
+
+Example:
+
+```matlab
+[u, t] = gensig('square', 4, 8, 0.1)
+```
+
+Persian description (original help):
+
+> سیگنال آزمون دوره‌ای برای lsim می‌سازد: type یکی از 'sin' و 'square' و 'pulse'، tau دوره، Tf زمان پایان با پیش‌فرض 5*tau و Ts گام نمونه با پیش‌فرض Tf/100 است. square در نیمهٔ نخست هر دوره +1 و در نیمهٔ دوم -1 است و pulse در مضرب‌های دوره 1 و جای دیگر 0 است.
+
+### `ssdata`
+
+`ssdata` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[a, b, c, d, Ts] = ssdata(sys)
+```
+
+Example:
+
+```matlab
+[a, b, c, d] = ssdata(tf(1, [1 1]))
+```
+
+Persian description (original help):
+
+> ماتریس‌های فضای حالت را بیرون می‌کشد: روی مدل ss همان A و B و C و D ذخیره‌شده بی‌تغییر، و روی tf و zpk تحقق فضای حالت از تابع انتقال؛ سامانهٔ ناسره با نام رد می‌شود. ssdata(tf(1,[1 1])) همان A=-1 و B=1 و C=1 و D=0 است.
+
+### `tfdata`
+
+`tfdata` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[num, den, Ts] = tfdata(sys, 'v')
+```
+
+Example:
+
+```matlab
+[num, den] = tfdata(tf([2 6], [1 3 2]), 'v')
+```
+
+Persian description (original help):
+
+> ضرایب صورت و مخرج تابع انتقال سطری است؛ بی‌پرچم 'v' خروجی سلولی متلبی است و num{1} بردار ضرایب. tfdata(tf([2 6],[1 3 2]),'v') صورت [2 6] و مخرج [1 3 2] می‌دهد.
+
+### `zpkdata`
+
+`zpkdata` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[z, p, k, Ts] = zpkdata(sys, 'v')
+```
+
+Example:
+
+```matlab
+[z, p, k] = zpkdata(tf([2 6], [1 3 2]), 'v')
+```
+
+Persian description (original help):
+
+> صفرها و قطب‌ها ستونی مرتب بر بخش حقیقی و موهومی و بهرهٔ k است؛ بی‌پرچم 'v' خروجی سلولی متلبی است. برای 2(s+3)/((s+1)(s+2)) صفر -3 و قطب‌ها [-2;-1] و k برابر 2 است.
+
+### `frdata`
+
+`frdata` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[resp, freq, Ts] = frdata(sys)
+```
+
+Example:
+
+```matlab
+[resp, freq] = frdata(frd(tf(1, [1 1]), [0 1 10]))
+```
+
+Persian description (original help):
+
+> دادهٔ مدل frd را بیرون می‌کشد: پاسخ مختلط و فرکانس‌ها ستونی و Ts؛ روی مدل غیر frd با نام رد می‌شود. frdata(frd(tf(1,[1 1]),[0 1])) پاسخ [1; 0.5-0.5i] در فرکانس [0;1] می‌دهد.
+
+### `isct`
+
+`isct` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tf_ = isct(sys)
+```
+
+Example:
+
+```matlab
+a = isct(tf(1, [1 1]))
+```
+
+Persian description (original help):
+
+> درست اگر سامانه پیوسته باشد (Ts برابر 0)؛ روی tf و ss و zpk و frd و بهرهٔ اسکالر کار می‌کند.
+
+### `isdt`
+
+`isdt` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tf_ = isdt(sys)
+```
+
+Example:
+
+```matlab
+a = isdt(tf(1, [1 -0.5], 0.1))
+```
+
+Persian description (original help):
+
+> درست اگر سامانه گسسته باشد (Ts بزرگ‌تر از 0)؛ روی tf و ss و zpk و frd کار می‌کند.
+
+### `isproper`
+
+`isproper` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tf_ = isproper(sys)
+```
+
+Example:
+
+```matlab
+a = isproper(tf([1 1], [1 1]))
+```
+
+Persian description (original help):
+
+> درست اگر درجهٔ صورت از درجهٔ مخرج بیشتر نباشد؛ pid(0,0,1) همان s و ناسره است و (s+1)/(s+1) سره.
+
+### `tzero`
+
+`tzero` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = tzero(sys)
+```
+
+Example:
+
+```matlab
+z = tzero(tf([2 6], [1 3 2]))
+```
+
+Persian description (original help):
+
+> صفرهای انتقالی سامانه ستونی مرتب بر بخش حقیقی و موهومی است؛ صورت ثابت ستون تهی 0 در 1 می‌دهد. tzero(tf([2 6],[1 3 2])) برابر -3 است.
+
+### `balreal`
+
+`balreal` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sysb, g] = balreal(sys)
+```
+
+Example:
+
+```matlab
+[sysb, g] = balreal(tf(1, [1 1]))
+```
+
+Persian description (original help):
+
+> تحقق متوازن فضای حالت: گرامیان کنترل‌پذیری و مشاهده‌پذیری هر دو diag(g) می‌شوند و g مقدارهای تکین هانکل نزولی است؛ بخش ناپایدار جدا و دست‌نخورده بازمی‌گردد و g آن Inf است. برای ss(-1,1,1,0) مقدار g برابر 0.5 است.
+
+### `hsvd`
+
+`hsvd` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+g = hsvd(sys)
+```
+
+Example:
+
+```matlab
+g = hsvd(ss(-1, 1, 1, 0))
+```
+
+Persian description (original help):
+
+> مقدارهای تکین هانکل ستونی نزولی است؛ حالت ناپایدار Inf می‌گیرد و نخست می‌نشیند. برای A=diag(-1,-2) و B=[1;1] و C=[1 1] مقدارها نزدیک 0.7310 و 0.0190 است.
+
+### `modred`
+
+`modred` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sysr = modred(sys, elim, method)
+```
+
+Example:
+
+```matlab
+sysr = modred(ss(diag([-1 -2]), [1;1], [1 1], 0), 2)
+```
+
+Persian description (original help):
+
+> حالت‌های elim (اندیس یا ماسک منطقی) حذف می‌شوند: روش پیش‌فرض 'MatchDC' با مانده‌سازی بهرهٔ DC را نگه می‌دارد و 'Truncate' (نام قدیمی 'del') ساده می‌بُرد؛ حذف انتگرال‌گیر با MatchDC با نام رد می‌شود.
+
+### `xelim`
+
+`xelim` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sysr = xelim(sys, elim)
+```
+
+Example:
+
+```matlab
+sysr = xelim(ss(diag([-1 -2]), [1;1], [1 1], 0), 2)
+```
+
+Persian description (original help):
+
+> حالت‌های elim با برش ساده حذف می‌شوند (همان modred با 'Truncate')؛ بهرهٔ DC لزوماً نمی‌ماند.
+
+### `balred`
+
+`balred` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sysr = balred(sys, orders, 'Elimination', method)
+```
+
+Example:
+
+```matlab
+sysr = balred(tf(1, [1 3 2]), 1)
+```
+
+Persian description (original help):
+
+> کاهش مرتبه با تحقق متوازن: نخست balreal و سپس حذف حالت‌های کم‌انرژی تا مرتبهٔ orders؛ روش حذف پیش‌فرض 'MatchDC' است و بخش ناپایدار حذف نمی‌شود.
+
+### `stabsep`
+
+`stabsep` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[G1, G2] = stabsep(sys)
+```
+
+Example:
+
+```matlab
+[g1, g2] = stabsep(tf(1, [1 -1 -2]))
+```
+
+Persian description (original help):
+
+> تجزیهٔ پایدار-ناپایدار: G1 فقط قطب پایدار و G2 فقط قطب ناپایدار دارد و parallel(G1,G2) همان sys است؛ D را بخش پایدار می‌برد. برای 1/((s+1)(s-2)) قطب‌ها -1 و 2 جدا می‌شوند.
+
+### `augstate`
+
+`augstate` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sysa = augstate(sys)
+```
+
+Example:
+
+```matlab
+sysa = augstate(ss(-1, 1, 2, 0))
+```
+
+Persian description (original help):
+
+> بردار حالت به خروجی افزوده می‌شود: C بلوک همانی و D بلوک صفر می‌گیرد تا حالت‌ها در شبیه‌سازی دیده شوند.
+
+### `append`
+
+`append` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sys = append(sys1, sys2, ...)
+```
+
+Example:
+
+```matlab
+sys = append(tf(1, [1 1]), tf(1, [1 2]))
+```
+
+Persian description (original help):
+
+> اتصال بلوک‌قطری سامانه‌ها: ورودی و خروجی هر یک جدا می‌ماند و Ts همه باید برابر باشد.
+
+### `canon`
+
+`canon` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[sysc, T] = canon(sys, 'modal')
+```
+
+Example:
+
+```matlab
+[sysc, T] = canon(tf(1, [1 3 2]), 'companion')
+```
+
+Persian description (original help):
+
+> فرم متعارف فضای حالت: 'modal' (پیش‌فرض) A را با بردارهای ویژه قطری می‌کند و جفت مختلط بلوک حقیقی [sigma omega; -omega sigma] می‌شود؛ 'companion' فرم همراه کنترل‌پذیر تک‌ورودی تک‌خروجی است (برای 1/(s^2+3s+2) ماتریس [0 1; -2 -3]). خروجی دوم T چنان است که A_canon = T^-1 A T.
+
+### `ss2zp`
+
+`ss2zp` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[z, p, k] = ss2zp(A, B, C, D, iu)
+```
+
+Example:
+
+```matlab
+[z, p, k] = ss2zp(diag([-1 -2]), [1; 1], [1 1], 0)
+```
+
+Persian description (original help):
+
+> صفرها و قطب‌ها و بهره از فضای حالت برای ورودی iu (پیش‌فرض 1) ستونی بیرون می‌آید؛ برای A=diag(-1,-2) و B=[1;1] و C=[1 1] صفر -1.5 و قطب‌ها -1 و -2 و بهره 2 است.
+
+### `d2d`
+
+`d2d` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sysd = d2d(sys, Ts, method)
+```
+
+Example:
+
+```matlab
+sysd = d2d(ss(0.5, 0.5, 1, 0, 1), 2)
+```
+
+Persian description (original help):
+
+> بازنمونه‌برداری سامانهٔ گسسته با دورهٔ تازهٔ Ts: روش 'zoh' (پیش‌فرض) از معادل پیوسته دقیق است و 'tustin' تبدیل دوضلعی است؛ سامانهٔ پیوسته با نام رد می‌شود و برای آن c2d است. ss(0.5,0.5,1,0) با Ts=1 در Ts=2 قطب 0.25 و B برابر 0.75 می‌گیرد و بهرهٔ DC یک می‌ماند.
+
+### `modsep`
+
+`modsep` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[G1, G2] = modsep(sys, region)
+```
+
+Example:
+
+```matlab
+[g1, g2] = modsep(ss(diag([-1 -10]), [1;1], [1 1], 0), @(p) real(p) + 5)
+```
+
+Persian description (original help):
+
+> تجزیهٔ مودی بر پایهٔ دستگیرهٔ ناحیه: قطب با region(p) < 0 به G1 و بقیه به G2 می‌رود و parallel(G1,G2) همان sys است؛ D را G1 می‌برد.
+
+### `freqsep`
+
+`freqsep` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Gslow, Gfast] = freqsep(sys, cutoff)
+```
+
+Example:
+
+```matlab
+[gs, gf] = freqsep(ss(diag([-1 -10]), [1;1], [1 1], 0), 5)
+```
+
+Persian description (original help):
+
+> جداسازی کند و تند بر پایهٔ اندازهٔ قطب: قطب با |p| <= cutoff در Gslow و بقیه در Gfast است و parallel آن دو همان sys است؛ cutoff می‌تواند [w1 w2] باشد و قطب در شکاف با نام رد می‌شود.
+
+### `sminreal`
+
+`sminreal` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+sysr = sminreal(sys)
+```
+
+Example:
+
+```matlab
+sysr = sminreal(ss(diag([-1 -2 -3]), [1;0;1], [1 1 0], 0))
+```
+
+Persian description (original help):
+
+> کاهش ساختاری: حالتی که روی هیچ مسیر ورودی تا خروجی گراف تنکی نیست حذف می‌شود؛ diag(-1,-2,-3) با B=[1;0;1] و C=[1 1 0] فقط حالت 1 را نگه می‌دارد.
+
+### `issiso`
+
+`issiso` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tf_ = issiso(sys)
+```
+
+Example:
+
+```matlab
+a = issiso(tf(1, [1 1]))
+```
+
+Persian description (original help):
+
+> درست اگر سامانه تک‌ورودی تک‌خروجی باشد.
+
+### `order`
+
+`order` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+n = order(sys)
+```
+
+Example:
+
+```matlab
+n = order(tf(1, [1 3 2]))
+```
+
+Persian description (original help):
+
+> مرتبهٔ سامانه: شمار حالت‌ها؛ order(tf(1,[1 3 2])) برابر 2 و بهرهٔ ثابت 0 است.
+
+### `lqry`
+
+`lqry` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[K, S, e] = lqry(sys, Q, R, N)
+```
+
+Example:
+
+```matlab
+[K, S, e] = lqry(ss(-1, 1, 1, 0), 1, 1)
+```
+
+Persian description (original help):
+
+> تنظیم‌کنندهٔ LQ با وزن خروجی: هزینهٔ ∫(y'Qy + u'Ru + 2y'Nu)dt کمینه می‌شود و u = -Kx است؛ برای ss(-1,1,1,0) با Q=R=1 بهره K = sqrt(2)-1 و قطب حلقهٔ بسته -sqrt(2) است. سامانهٔ گسسته با ریکاتی گسسته حل می‌شود.
+
+### `lqrd`
+
+`lqrd` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[K, S, e] = lqrd(sys, Q, R, Ts, N)
+```
+
+Example:
+
+```matlab
+[K, S, e] = lqrd(ss(-1, 1, 1, 0), 1, 1, 0.1)
+```
+
+Persian description (original help):
+
+> بهرهٔ LQ گسسته برای گیاه پیوسته با دورهٔ نمونه‌برداری Ts و هزینهٔ نمونه‌برداری‌شدهٔ دقیق (وان‌لون)؛ با Ts کوچک به بهرهٔ پیوستهٔ lqr میل می‌کند و سامانهٔ گسسته با نام رد می‌شود.
+
+### `lqi`
+
+`lqi` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[K, S, e] = lqi(sys, Q, R, N)
+```
+
+Example:
+
+```matlab
+[K, S, e] = lqi(ss(-1, 1, 1, 0), eye(2), 1)
+```
+
+Persian description (original help):
+
+> تنظیم‌کنندهٔ LQ با عمل انتگرالی روی خطای خروجی: حالت افزوده انتگرال r-y است، Q روی [x; xi] و u = -K[x; xi]؛ بهرهٔ انتگرالی خطای ماندگار پله را صفر می‌کند. سامانهٔ گسسته پشتیبانی نمی‌شود.
+
+### `reg`
+
+`reg` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+rsys = reg(sys, K, L)
+```
+
+Example:
+
+```matlab
+rsys = reg(ss(-1, 1, 1, 0), 2, 3)
+```
+
+Persian description (original help):
+
+> رگولاتور از بهرهٔ بازخورد حالت K و بهرهٔ تخمین‌گر L: ورودی y و خروجی u = -K*xhat با xhat' = (A-BK-LC+LDK)xhat + Ly؛ برای ss(-1,1,1,0) و K=2 و L=3 قطب -6 و بهرهٔ DC برابر -1 است.
+
+### `lqe`
+
+`lqe` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[L, P, E] = lqe(A, G, C, Qn, Rn, Nn)
+```
+
+Example:
+
+```matlab
+[L, P, E] = lqe(-1, 1, 1, 1, 1)
+```
+
+Persian description (original help):
+
+> بهرهٔ تخمین‌گر کالمن پیوسته برای x' = Ax + Gw و y = Cx + v با کوواریانس‌های Qn و Rn و Nn: P از ریکاتی دوگان و L = (P*C' + G*Nn)/Rn و E قطب‌های A-LC است؛ برای A=-1 و G=C=Qn=Rn=1 بهره sqrt(2)-1 است.
+
+### `ctrbf`
+
+`ctrbf` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Abar, Bbar, Cbar, T, k] = ctrbf(A, B, C, tol)
+```
+
+Example:
+
+```matlab
+[Abar, Bbar, Cbar, T, k] = ctrbf(diag([-1 -2]), [1; 0], [1 1])
+```
+
+Persian description (original help):
+
+> تجزیهٔ کنترل‌پذیری کالمن: بخش کنترل‌ناپذیر نخست و کنترل‌پذیر آخر است، Bbar در سطرهای کنترل‌ناپذیر صفر و Abar بلوک‌بالامثلثی است؛ k شمار حالت‌های کنترل‌پذیر و xbar = T*x است.
+
+### `obsvf`
+
+`obsvf` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Abar, Bbar, Cbar, T, k] = obsvf(A, B, C, tol)
+```
+
+Example:
+
+```matlab
+[Abar, Bbar, Cbar, T, k] = obsvf(diag([-1 -2]), [1; 1], [1 0])
+```
+
+Persian description (original help):
+
+> تجزیهٔ مشاهده‌پذیری کالمن: بخش مشاهده‌پذیر نخست و مشاهده‌ناپذیر آخر است، Cbar در ستون‌های مشاهده‌ناپذیر صفر و Abar بلوک‌پایین‌مثلثی است؛ k شمار حالت‌های مشاهده‌پذیر و xbar = T*x است.
+
+### `lyapchol`
+
+`lyapchol` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+R = lyapchol(A, Q)
+```
+
+Example:
+
+```matlab
+R = lyapchol(diag([-1 -2]), eye(2))
+```
+
+Persian description (original help):
+
+> عامل چولسکی بالای R از جواب لیاپانوف A*X + X*A' + Q = 0 چنان‌که R'*R = X؛ ورودی دوم نامربع عامل B با Q = B*B' است و A ناپایدار با نام رد می‌شود. برای A=diag(-1,-2) و Q=I عامل diag(1/sqrt(2), 1/2) است.
+
+### `esort`
+
+`esort` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[s, ndx] = esort(p)
+```
+
+Example:
+
+```matlab
+[s, ndx] = esort([-3, -1+2i, -1-2i, 0.5])
+```
+
+Persian description (original help):
+
+> مرتب‌سازی قطب‌های پیوسته بر بخش حقیقی نزولی (ناپایدارترین نخست) با اندیس جایگشت ndx چنان‌که s = p(ndx)؛ شکل بردار حفظ می‌شود.
+
+### `dsort`
+
+`dsort` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[s, ndx] = dsort(p)
+```
+
+Example:
+
+```matlab
+[s, ndx] = dsort([0.5, -0.9, 0.3+0.4i])
+```
+
+Persian description (original help):
+
+> مرتب‌سازی قطب‌های گسسته بر اندازهٔ نزولی (نزدیک‌ترین به دایرهٔ واحد نخست) با اندیس جایگشت ndx چنان‌که s = p(ndx).
+
+### `lsiminfo`
+
+`lsiminfo` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+s = lsiminfo(y, t, yfinal)
+```
+
+Example:
+
+```matlab
+s = lsiminfo([0; 1.2; 0.99; 1], [0; 1; 2; 3], 1)
+```
+
+Persian description (original help):
+
+> مشخصه‌های پاسخ y در زمان t نسبت به مقدار نهایی yfinal (پیش‌فرض y(end)): SettlingTime ورود و ماندن در نوار ۲٪ پیرامون yfinal (NaN اگر تا پایان ننشسته باشد) و Min/MinTime و Max/MaxTime.
+
+### `covar`
+
+`covar` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+c = covar(sys, W)
+```
+
+Example:
+
+```matlab
+c = covar(ss(-1, 1, 1, 0), 1)
+```
+
+Persian description (original help):
+
+> کوواریانس ماندگار خروجی زیر نویز سفید ورودی با شدت W: از لیاپانوف A*P + P*A' + B*W*B' = 0 (گسسته: P = A*P*A' + B*W*B') و c = C*P*C' + D*W*D'؛ برای ss(-1,1,1,0) و W=1 برابر 0.5 است و سامانهٔ ناپایدار با نام رد می‌شود.
+
+### `hinfnorm`
+
+`hinfnorm` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[g, fpeak] = hinfnorm(sys)
+```
+
+Example:
+
+```matlab
+[g, f] = hinfnorm(tf(1, [1 0.2 1]))
+```
+
+Persian description (original help):
+
+> نرم H-بی‌نهایت: بیشینهٔ بهرهٔ فرکانسی سامانه و فرکانس آن؛ برای 1/(s^2+0.2s+1) بهره 5.0252 در w=0.98995 و برای سامانهٔ ناپایدار Inf است.
+
+### `l2gain`
+
+`l2gain` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+g = l2gain(sys)
+```
+
+Example:
+
+```matlab
+g = l2gain(tf(1, [1 0.2 1]))
+```
+
+Persian description (original help):
+
+> بهرهٔ L2 سامانهٔ خطی، برابر نرم H-بی‌نهایت آن؛ برای 1/(s^2+0.2s+1) برابر 5.0252 و برای سامانهٔ ناپایدار Inf است.
+
+### `pade`
+
+`pade` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[num, den] = pade(T, N)  یا  sys = pade(T, N)
+```
+
+Example:
+
+```matlab
+[num, den] = pade(1, 2)
+```
+
+Persian description (original help):
+
+> تقریب پادهٔ مرتبهٔ N از تأخیر خالص exp(-T*s): pade(1,1) برابر (2-s)/(2+s) و pade(1,2) برابر (s^2-6s+12)/(s^2+6s+12) است؛ با یک خروجی ساختار tf برمی‌گردد و N پیش‌فرض 1 است.
+
+### `getDelayMargin`
+
+`getDelayMargin` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Dm, Wcg] = getDelayMargin(L)
+```
+
+Example:
+
+```matlab
+[dm, w] = getDelayMargin(tf(1, [1 1 0]))
+```
+
+Persian description (original help):
+
+> حاشیهٔ تأخیر حلقهٔ L: کمینهٔ حاشیهٔ فاز (رادیان) تقسیم بر فرکانس گذر بهره روی همهٔ گذرهای بهره، و فرکانس همان گذر؛ برای 1/(s(s+1)) حاشیه 1.1507 ثانیه در w=0.78615 و بی‌گذربهره Inf است.
+
+### `sinc`
+
+`sinc` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = sinc(x)
+```
+
+Example:
+
+```matlab
+y = sinc([0 0.5 1])
+```
+
+Persian description (original help):
+
+> سینک نرمال‌شده sin(pi*x)/(pi*x) عنصر‌به‌عنصر با sinc(0)=1 و sinc(1)=0؛ شکل ورودی حفظ می‌شود.
+
+### `diric`
+
+`diric` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = diric(x, n)
+```
+
+Example:
+
+```matlab
+y = diric(pi/3, 3)
+```
+
+Persian description (original help):
+
+> تابع دیریکله یا سینک دوره‌ای sin(n*x/2)/(n*sin(x/2)) با حد (-1)^(k*(n-1)) در x=2*pi*k؛ diric(0,n)=1 و diric(pi,2)=0 و diric(2*pi,2)=-1 است.
+
+### `gmonopuls`
+
+`gmonopuls` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gmonopuls(t, fc)  یا  tc = gmonopuls('cutoff', fc)
+```
+
+Example:
+
+```matlab
+y = gmonopuls(1/(2*pi*1000), 1000)
+```
+
+Persian description (original help):
+
+> تک‌پالس گاوسی با دامنهٔ واحد exp(1/2)*(t/sigma)*exp(-(t/sigma)^2/2) و sigma=1/(2*pi*fc) که در t=sigma به 1 می‌رسد؛ fc پیش‌فرض 1000 هرتز و 'cutoff' مدت میان بیشینه و کمینه یعنی 2*sigma است.
+
+### `buffer`
+
+`buffer` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = buffer(x, n, p, opt)  یا  [y, z, opt] = buffer(x, n, p, opt)
+```
+
+Example:
+
+```matlab
+y = buffer(1:10, 4, 1)
+```
+
+Persian description (original help):
+
+> قاب‌بندی بردار سیگنال در ستون‌های طول n؛ p>0 هم‌پوشانی با شرط آغازین صفر یا بردار opt یا 'nodelay' و p<0 زیرپوشانی با پرش نمونه و opt شمار نمونهٔ آغازینِ پرش‌شده است. با دو خروجی فقط قاب‌های کامل و ماندهٔ z و با سه خروجی opt حمل‌شونده برای فراخوانی بعد برمی‌گردد. buffer(1:10,4,1) با ستون [0;1;2;3] آغاز می‌شود.
+
+### `uencode`
+
+`uencode` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = uencode(u, n, v, 'signed')
+```
+
+Example:
+
+```matlab
+y = uencode([-1 -0.5 0 0.5], 2)
+```
+
+Persian description (original help):
+
+> کدگذاری یکنواخت 2^n سطحی بازهٔ [-v,v] (v پیش‌فرض 1) به کد صحیح بی‌علامت 0 تا 2^n-1 یا با 'signed' از -2^(n-1) تا 2^(n-1)-1؛ بیرون بازه اشباع می‌شود و uencode([-1 -0.5 0 0.5 1],2) برابر [0 1 2 3 3] است.
+
+### `udecode`
+
+`udecode` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = udecode(y, n, v, 'wrap')
+```
+
+Example:
+
+```matlab
+x = udecode([0 1 2 3], 2)
+```
+
+Persian description (original help):
+
+> وارون uencode: کد 2^n سطحی را به سطح‌های یکنواخت بازهٔ [-v,v] برمی‌گرداند؛ کد منفی‌دار علامت‌دار خوانده می‌شود، سرریز پیش‌فرض اشباع و با 'wrap' پیمانه‌ای است و udecode([-1 1 2 -5],3) برابر [-0.25 0.25 0.5 -1] است.
+
+### `compand`
+
+`compand` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = compand(x, mu, V, 'mu/compressor')
+```
+
+Example:
+
+```matlab
+y = compand(0.5, 255, 1, 'mu/compressor')
+```
+
+Persian description (original help):
+
+> فشرده‌ساز و گسترش‌دهندهٔ قانون mu و قانون A: 'mu/compressor' و 'mu/expander' و 'A/compressor' و 'A/expander' با قلهٔ V؛ compand(V,mu,V,'mu/compressor')=V و رفت‌وبرگشت فشرده‌ساز و گسترش‌دهنده همانی است.
+
+### `quantiz`
+
+`quantiz` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[index, quants, distor] = quantiz(sig, partition, codebook)
+```
+
+Example:
+
+```matlab
+[index, quants] = quantiz([2 9 8], [3 4 5 6 7 8 9], [3 3 4 5 6 7 8 9])
+```
+
+Persian description (original help):
+
+> کوانتیزه‌سازی اسکالر با افراز صعودی partition و کتاب کد codebook با یک عنصر بیش‌تر: index شمارهٔ بازه از 0 (نمونه روی نقطهٔ افراز در بازهٔ بالای آن است)، quants=codebook(index+1) و distor میانگین مربع خطاست.
+
+### `ammod`
+
+`ammod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = ammod(x, Fc, Fs, ini_phase, carramp)
+```
+
+Example:
+
+```matlab
+y = ammod(sin(2*pi*5*(0:999)'/1000), 100, 1000)
+```
+
+Persian description (original help):
+
+> مدولاسیون دامنهٔ دوسایدباند: y=(x+carramp).*cos(2*pi*Fc*t+ini_phase) با t=(0:n-1)/Fs؛ carramp پیش‌فرض صفر (حامل سرکوب‌شده) و ناصفر آن حامل ارسالی است. ستون‌های x کانال‌های جدا و Fs باید از 2*Fc بزرگ‌تر باشد؛ ammod(ones(5,1),25,100) برابر [1;0;-1;0;1] است.
+
+### `amdemod`
+
+`amdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = amdemod(y, Fc, Fs, ini_phase, carramp, num, den)
+```
+
+Example:
+
+```matlab
+z = amdemod(ammod(sin(2*pi*5*(0:999)'/1000), 100, 1000), 100, 1000)
+```
+
+Persian description (original help):
+
+> دمدولاسیون دامنه: ضرب در حامل cos(2*pi*Fc*t+ini_phase)، پایین‌گذر butter(5,Fc*2/Fs) با filtfilt (یا [num,den] داده‌شده)، دوبرابرکردن برای جبران 1/2 آشکارساز ضربی و کم‌کردن carramp؛ وارون ammod است.
+
+### `ssbmod`
+
+`ssbmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = ssbmod(x, Fc, Fs, ini_phase)
+```
+
+Example:
+
+```matlab
+y = ssbmod(cos(2*pi*5*(0:99)'/100), 25, 100)
+```
+
+Persian description (original help):
+
+> مدولاسیون دامنهٔ تک‌سایدباند با حامل سرکوب‌شده: y=x.*cos(2*pi*Fc*t+ini_phase)+imag(hilbert(x)).*sin(2*pi*Fc*t+ini_phase) که سایدباند بالا را حذف و پایین را نگه می‌دارد؛ کسینوس 5 هرتز روی حامل 25 هرتز کسینوس خالص 20 هرتز می‌شود.
+
+### `ssbdemod`
+
+`ssbdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = ssbdemod(y, Fc, Fs, ini_phase, num, den)
+```
+
+Example:
+
+```matlab
+z = ssbdemod(ssbmod(cos(2*pi*5*(0:999)'/1000), 100, 1000), 100, 1000)
+```
+
+Persian description (original help):
+
+> دمدولاسیون تک‌سایدباند: ضرب در حامل و پایین‌گذر butter(5,Fc*2/Fs) با filtfilt (یا [num,den] داده‌شده) و دوبرابرکردن؛ وارون ssbmod است.
+
+### `fmmod`
+
+`fmmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = fmmod(x, Fc, Fs, freqdev, ini_phase)
+```
+
+Example:
+
+```matlab
+y = fmmod(sin(2*pi*2*(0:1999)'/1000), 100, 1000, 25)
+```
+
+Persian description (original help):
+
+> مدولاسیون فرکانس: y=cos(2*pi*Fc*t+2*pi*freqdev*cumsum(x)/Fs+ini_phase)؛ freqdev انحراف فرکانس بر حسب هرتز برای پیام واحد و کمتر از Fc است و پیام صفر حامل خالص می‌دهد.
+
+### `fmdemod`
+
+`fmdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = fmdemod(y, Fc, Fs, freqdev, ini_phase)
+```
+
+Example:
+
+```matlab
+z = fmdemod(fmmod(0.5*ones(200,1), 10, 100, 5), 10, 100, 5)
+```
+
+Persian description (original help):
+
+> دمدولاسیون فرکانس از مشتق فاز سیگنال تحلیلی hilbert: اختلاف فاز بازشده منهای گام حامل 2*pi*Fc/Fs با مقیاس Fs/(2*pi*freqdev)؛ وارون fmmod است و پیام ثابت 0.5 با freqdev=5 روی Fc=10 دقیقاً 0.5 برمی‌گردد.
+
+### `pmmod`
+
+`pmmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = pmmod(x, Fc, Fs, phasedev, ini_phase)
+```
+
+Example:
+
+```matlab
+y = pmmod(sin(2*pi*(0:201)'/100), 10, 100, pi/2)
+```
+
+Persian description (original help):
+
+> مدولاسیون فاز: y=cos(2*pi*Fc*t+phasedev*x+ini_phase)؛ phasedev انحراف فاز بر حسب رادیان برای پیام واحد است و پیام واحد با phasedev=pi/2 حامل را ربع چرخه می‌چرخاند.
+
+### `pmdemod`
+
+`pmdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = pmdemod(y, Fc, Fs, phasedev, ini_phase)
+```
+
+Example:
+
+```matlab
+z = pmdemod(pmmod(ones(200,1), 10, 100, pi/2), 10, 100, pi/2)
+```
+
+Persian description (original help):
+
+> دمدولاسیون فاز از فاز سیگنال تحلیلی hilbert: فاز بازشده منهای 2*pi*Fc*t و ini_phase تقسیم بر phasedev؛ وارون pmmod است.
+
+### `pammod`
+
+`pammod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = pammod(x, M, ini_phase, symorder)
+```
+
+Example:
+
+```matlab
+y = pammod([0 1 2 3], 4)
+```
+
+Persian description (original help):
+
+> مدولاسیون دامنهٔ پالسی دیجیتال: نمادهای صحیح 0 تا M-1 به سطح‌های 2*m-M+1 با فاصلهٔ کمینهٔ 2 و چرخش ini_phase؛ symorder پیش‌فرض 'gray' (همسایه‌ها یک بیت فرق دارند)، 'bin' ترتیبی و بردار سفارشی برچسب هر جایگاه صعودی است. pammod(0:3,4,0,'bin') برابر [-3 -1 1 3] است و 'InputType','bit' بیت‌ها را گروهی می‌خواند.
+
+### `pamdemod`
+
+`pamdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = pamdemod(y, M, ini_phase, symorder)
+```
+
+Example:
+
+```matlab
+z = pamdemod(pammod([0 1 2 3], 4), 4)
+```
+
+Persian description (original help):
+
+> دمدولاسیون PAM با نزدیک‌ترین سطح صورت فلکی pammod؛ 'OutputType','bit' بیت‌های هر نماد را ستونی و از پرارزش‌ترین بیت برمی‌گرداند.
+
+### `pskmod`
+
+`pskmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = pskmod(x, M, phaseoffset, symorder)
+```
+
+Example:
+
+```matlab
+y = pskmod([0 1 2 3], 4, pi/4)
+```
+
+Persian description (original help):
+
+> مدولاسیون کلیدزنی فاز: نقاط exp(1i*(phaseoffset+2*pi*pos/M)) پادساعتگرد؛ symorder پیش‌فرض 'gray'، 'bin' ترتیبی و بردار سفارشی برچسب هر جایگاه از زاویهٔ phaseoffset است. pskmod(0:3,4,0,'bin') برابر [1 1i -1 -1i] است.
+
+### `pskdemod`
+
+`pskdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = pskdemod(y, M, phaseoffset, symorder)
+```
+
+Example:
+
+```matlab
+z = pskdemod(pskmod([0 1 2 3], 4), 4)
+```
+
+Persian description (original help):
+
+> دمدولاسیون PSK با نزدیک‌ترین نقطهٔ صورت فلکی pskmod؛ 'OutputType','bit' بیت‌ها را ستونی برمی‌گرداند.
+
+### `qammod`
+
+`qammod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = qammod(x, M, symorder, 'UnitAveragePower', tf, 'InputType', 'bit')
+```
+
+Example:
+
+```matlab
+y = qammod([0 7 15], 16)
+```
+
+Persian description (original help):
+
+> مدولاسیون دامنهٔ مربعی مربع‌شکل (M=4,16,64,...): دو محور PAM با فاصلهٔ کمینهٔ 2؛ 'bin' از گوشهٔ بالا-چپ ستونی پایین می‌رود (qammod(0,16,'bin') برابر -3+3i) و 'gray' پیش‌فرض هر محور را جدا گری کد می‌کند تا همسایه‌ها یک بیت فرق داشته باشند. 'UnitAveragePower',true توان میانگین را یک می‌کند. QAM صلیبی هنوز نیست.
+
+### `qamdemod`
+
+`qamdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = qamdemod(y, M, symorder, 'UnitAveragePower', tf, 'OutputType', 'bit')
+```
+
+Example:
+
+```matlab
+z = qamdemod(qammod([0 7 15], 16), 16)
+```
+
+Persian description (original help):
+
+> دمدولاسیون QAM مربعی با نزدیک‌ترین نقطهٔ صورت فلکی qammod؛ وارون آن است و با 'OutputType','bit' بیت‌ها ستونی برمی‌گردند.
+
+### `bi2de`
+
+`bi2de` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+d = bi2de(b, p, flg)
+```
+
+Example:
+
+```matlab
+d = bi2de([1 0 1; 0 1 1], 'left-msb')
+```
+
+Persian description (original help):
+
+> تبدیل سطرهای رقم دودویی (یا مبنای p) به عدد دهدهی ستونی؛ پیش‌فرض 'right-msb' یعنی ستون نخست کم‌ارزش‌ترین رقم است و 'left-msb' آن را برمی‌گرداند. bi2de([1 1 0]) برابر 3 و با 'left-msb' برابر 6 است.
+
+### `de2bi`
+
+`de2bi` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+b = de2bi(d, n, p, flg)
+```
+
+Example:
+
+```matlab
+b = de2bi([3; 6], 3)
+```
+
+Persian description (original help):
+
+> تبدیل عددهای صحیح نامنفی به سطرهای رقم دودویی (یا مبنای p) با n ستون؛ n تهی یا حذف‌شده کمینهٔ لازم است، پیش‌فرض 'right-msb' و 'left-msb' جهت را برمی‌گرداند. de2bi(5,4,'left-msb') برابر [0 1 0 1] است.
+
+### `genqammod`
+
+`genqammod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = genqammod(x, constel, symorder)
+```
+
+Example:
+
+```matlab
+y = genqammod([0 1 2 3], [1+1i -1+1i -1-1i 1-1i], 'bin')
+```
+
+Persian description (original help):
+
+> مدولاسیون QAM عمومی روی بردار صورت فلکی داده‌شده: برچسب نمادها روی جایگاه‌های constel می‌نشیند، 'bin' ترتیبی و 'gray' پیش‌فرض جایگاه p را با gray(p) برچسب می‌زند و بردار سفارشی برچسب هر جایگاه است. 'InputType','bit' بیت‌ها را گروهی می‌خواند.
+
+### `genqamdemod`
+
+`genqamdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = genqamdemod(y, constel, symorder)
+```
+
+Example:
+
+```matlab
+z = genqamdemod(genqammod([0 3], [1+1i -1+1i -1-1i 1-1i]), [1+1i -1+1i -1-1i 1-1i])
+```
+
+Persian description (original help):
+
+> دمدولاسیون QAM عمومی با نزدیک‌ترین نقطهٔ بردار صورت فلکی genqammod؛ وارون آن است و 'OutputType','bit' بیت‌ها را ستونی برمی‌گرداند.
+
+### `dpskmod`
+
+`dpskmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = dpskmod(x, M, phaserot, symorder)
+```
+
+Example:
+
+```matlab
+y = dpskmod([0 1 2 3], 4, pi/4)
+```
+
+Persian description (original help):
+
+> مدولاسیون کلیدزنی فاز تفاضلی: هر نماد phaserot+2*pi*pos/M به فاز پیشین ستون می‌افزاید و فاز آغازین صفر است؛ dpskmod([0 1 1 0],4,0,'bin') فازهای 0 و pi/2 و pi و pi دارد. symorder پیش‌فرض 'gray' است.
+
+### `dpskdemod`
+
+`dpskdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = dpskdemod(y, M, phaserot, symorder)
+```
+
+Example:
+
+```matlab
+z = dpskdemod(dpskmod([0 1 2 3], 4), 4)
+```
+
+Persian description (original help):
+
+> دمدولاسیون DPSK از اختلاف فاز هر نمونه با پیشین خودش (نخست با فاز صفر) منهای phaserot؛ جابه‌جایی فاز ثابت کانال فقط نماد نخست را می‌زند.
+
+### `awgn`
+
+`awgn` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = awgn(x, snr, sigpower)
+```
+
+Example:
+
+```matlab
+y = awgn(qammod([0 7 15], 16), 20, 'measured')
+```
+
+Persian description (original help):
+
+> افزودن نویز گاوسی سفید به سیگنال با SNR بر حسب dB؛ sigpower حذف‌شده توان سیگنال را 0 dBW می‌گیرد، 'measured' آن را از خود x می‌سنجد و عدد، توان را dBW می‌دهد. واریانس نویز توان سیگنال تقسیم بر 10^(snr/10) است و در ورودی مختلط میان I و Q نصف می‌شود؛ نویز از جریان rng می‌آید.
+
+### `biterr`
+
+`biterr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[num, rate] = biterr(x, y, k, flg)
+```
+
+Example:
+
+```matlab
+[num, rate] = biterr([0 1 1], [0 0 1])
+```
+
+Persian description (original help):
+
+> شمارش خطای بیت میان دو بردار بیت، یا میان نمادهای k بیتی وقتی k داده شود؛ flg یکی از 'overall' پیش‌فرض و 'row-wise' و 'column-wise' است. biterr([0 1 1 0],[0 0 1 1]) برابر 2 خطا و نرخ 0.5 است.
+
+### `symerr`
+
+`symerr` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[num, rate] = symerr(x, y, flg)
+```
+
+Example:
+
+```matlab
+[num, rate] = symerr([0 1 2], [0 3 2])
+```
+
+Persian description (original help):
+
+> شمارش خطای نماد میان دو بردار نماد با flg چون biterr؛ symerr([1 2 3 4],[1 9 3 9]) برابر 2 خطا و نرخ 0.5 است.
+
+### `convertSNR`
+
+`convertSNR` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+snr = convertSNR(ebno, 'ebno', 'samplespersymbol', sps, 'bitspersymbol', k)
+```
+
+Example:
+
+```matlab
+snr = convertSNR(10, 'ebno', 'samplespersymbol', 4, 'bitspersymbol', 2)
+```
+
+Persian description (original help):
+
+> تبدیل میان Eb/No و Es/No و SNR بر حسب dB: SNR برابر EbNo+10*log10(k)-10*log10(sps) است، 'esno' جملهٔ بیت را ندارد و 'snr' وارونهٔ آن است.
+
+### `poly2trellis`
+
+`poly2trellis` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+trellis = poly2trellis(constraintLength, codeGenerator, feedbackConnection)
+```
+
+Example:
+
+```matlab
+t = poly2trellis(7, [171 133])
+```
+
+Persian description (original help):
+
+> ساختار trellis کد کانولوشنال از چندجمله‌ای‌های مولد اکتال: صورت دودویی هر مولد با بیت چپ MSB اتصال‌های ورودی جاری و ثبات‌ها را می‌دهد و حالت هر جریان ورودی‌های پیشین آن است، تازه‌ترین نخست. خروجی فیلدهای numInputSymbols و numOutputSymbols و numStates و nextStates و outputs دارد و outputs عدد اکتال است. poly2trellis(3,[6 7]) چهار حالت دارد و poly2trellis(5,[37 33],37) با بازخورد، در خروجی نخست سیستماتیک است.
+
+### `istrellis`
+
+`istrellis` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tf = istrellis(trellis)
+```
+
+Example:
+
+```matlab
+tf = istrellis(poly2trellis(3, [6 7]))
+```
+
+Persian description (original help):
+
+> درستی ساختار trellis: پنج فیلد numInputSymbols و numOutputSymbols و numStates و nextStates و outputs با شمارهای توان 2 و اندازه‌های سازگار و خروجی‌های اکتال در بازه. ساختار نادرست یا غیرساختار false می‌دهد.
+
+### `convenc`
+
+`convenc` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[code, fstate] = convenc(msg, trellis, puncpat, istate)
+```
+
+Example:
+
+```matlab
+code = convenc([1;0;1;1], poly2trellis(3, [6 7]))
+```
+
+Persian description (original help):
+
+> کدگذاری کانولوشنال پیام بیت ستونی با ساختار trellis؛ puncpat الگوی سوراخ‌کردن است و بیت‌های 1 آن نگه داشته می‌شوند تا نرخ بالاتر رود، istate حالت آغازین و fstate حالت پایانی برای کدگذاری تکه‌ای است. convenc(ones(3,1), poly2trellis(7,[171 133])) برابر [1;1;0;1;1;0] است.
+
+### `vitdec`
+
+`vitdec` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[decoded, fstate, fmetric] = vitdec(code, trellis, tblen, opmode, dectype, nsdec, puncpat)
+```
+
+Example:
+
+```matlab
+d = vitdec(convenc([1;0;1;1;0;0], poly2trellis(3, [6 7])), poly2trellis(3, [6 7]), 10, 'trunc', 'hard')
+```
+
+Persian description (original help):
+
+> رمزگشایی ویتربی کد کانولوشنال: opmode یکی از 'trunc' و 'term' و 'cont' است و dectype یکی از 'hard' با فاصلهٔ همینگ و 'soft' با مقدارهای کوانتیزهٔ 0 تا 2^nsdec-1 و 'unquant' با مقدار حقیقی که مثبتش یعنی 1. puncpat الگوی سوراخ‌کردن کد است و جای‌های حذف‌شده هزینه ندارند.
+
+### `hammgen`
+
+`hammgen` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, g, n, k] = hammgen(m, poly)
+```
+
+Example:
+
+```matlab
+[h, g, n, k] = hammgen(3)
+```
+
+Persian description (original help):
+
+> ماتریس وارسی h و ماتریس مولد g کد همینگ با طول کد n=2^m-1 و طول پیام k=n-m؛ ستون‌های h توان‌های عنصر اولیهٔ GF(2^m) هستند و g صورت [P I] دارد، یعنی بیت‌های وارسی نخست و پیام در پایان کلمهٔ کد است. poly چندجمله‌ای اولیه به صورت بردار ضریب صعودی یا متن چون '1+D+D^4' است و بی آن چندجمله‌ای پیش‌فرض متلب به کار می‌رود. hammgen(3) کد [7,4] می‌دهد.
+
+### `cyclpoly`
+
+`cyclpoly` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+pol = cyclpoly(N, K, opt)
+```
+
+Example:
+
+```matlab
+pol = cyclpoly(15, 4, 'all')
+```
+
+Persian description (original help):
+
+> چندجمله‌ای مولد کد چرخه‌ای [N,K]: مقسوم‌علیه درجهٔ N-K از x^N-1 با ضریب‌ها به ترتیب توان صعودی. opt یکی از 'min' پیش‌فرض (کم‌وزن‌ترین)، 'max' (پروزن‌ترین)، 'all' (همه، هر سطر یک چندجمله‌ای) یا وزن صحیح است؛ اگر هیچ‌کدام با قید نخواند، هشدار و [] برمی‌گردد. cyclpoly(7,4) برابر [1 0 1 1] و cyclpoly(15,5) برابر 1+x^5+x^10 است.
+
+### `cyclgen`
+
+`cyclgen` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, g, k] = cyclgen(n, p, opt)
+```
+
+Example:
+
+```matlab
+[h, g, k] = cyclgen(7, cyclpoly(7, 4))
+```
+
+Persian description (original help):
+
+> ماتریس وارسی و مولد کد چرخه‌ای با طول کد n و چندجمله‌ای مولد p (بردار ضریب صعودی یا متن چون '1+x^2+x^3+x^4')؛ p باید مقسوم‌علیه x^n-1 باشد. صورت پیش‌فرض سیستماتیک است: h با همانی در ستون‌های چپ و g به صورت [P I] با بیت وارسی نخست؛ opt برابر 'nonsys' سطرهای مولد را جابه‌جایی‌های خود p و سطرهای وارسی را جابه‌جایی‌های چندجمله‌ای وارسی وارونه می‌کند.
+
+### `gen2par`
+
+`gen2par` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+H = gen2par(G)
+```
+
+Example:
+
+```matlab
+g = gen2par(hammgen(3))
+```
+
+Persian description (original help):
+
+> تبدیل میان ماتریس مولد و وارسی کد بلوکی خطی دودویی در صورت استاندارد: [P I] به [I P'] و [I P] به [P' I] و وارونهٔ هر دو؛ ورودی هر کدام باشد، دیگری برمی‌گردد. gen2par(hammgen(3)) ماتریس مولد کد [7,4] همینگ است و gen2par آن دوباره خود hammgen(3) می‌شود.
+
+### `syndtable`
+
+`syndtable` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+t = syndtable(h)
+```
+
+Example:
+
+```matlab
+trt = syndtable(hammgen(3))
+```
+
+Persian description (original help):
+
+> جدول رمزگشایی سندرمی برای ماتریس وارسی h: ماتریس 2^(n-k) در n که سطر r آن الگوی خطای کم‌وزن (رهبر هم‌مجموعه) برای سندرم با مقدار دهدهی r-1 است؛ در تبدیل دودویی به دهدهی، ستون چپ پرارزش‌ترین رقم است. کلمهٔ اصلاح‌شده جمع پیمانهٔ 2 الگوی اصلاح و کلمهٔ دریافتی است.
+
+### `gfweight`
+
+`gfweight` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+wt = gfweight(genmat, 'gen')
+```
+
+Example:
+
+```matlab
+wt = gfweight(cyclpoly(7, 4), 7)
+```
+
+Persian description (original help):
+
+> فاصلهٔ کمینهٔ کد بلوکی خطی، یعنی کم‌وزن‌ترین کلمهٔ کد ناصفر، با شمارش دقیق همهٔ کلمه‌ها: از ماتریس مولد با 'gen' پیش‌فرض، از ماتریس وارسی با 'par'، یا از چندجمله‌ای مولد کد چرخه‌ای با gfweight(genpoly, n) که genpoly بردار ضریب صعودی یا متن چون '1+x2+x3' است. فاصلهٔ کد چرخه‌ای [7,4] در هر چهار صورت 3 است.
+
+### `encode`
+
+`encode` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[code, added] = encode(msg, n, k, method, opt)
+```
+
+Example:
+
+```matlab
+code = encode([1 0 0 1], 7, 4, 'hamming/binary')
+```
+
+Persian description (original help):
+
+> کدگذاری بلوکی پیام k بیتی به کلمهٔ n بیتی: method یکی از 'hamming' پیش‌فرض و 'linear' و 'cyclic' با پسوند '/binary' پیش‌فرض یا '/decimal' است. opt برای linear ماتریس مولد، برای cyclic چندجمله‌ای مولد (بی آن cyclpoly(n,k)) و برای hamming چندجمله‌ای اولیه است. پیام دودویی ماتریس با k ستون (هر سطر یک پیام) یا بردار است که به بلوک‌های kتایی بریده و در پایان با صفر پر می‌شود و شمار صفرها added است؛ در قالب دهدهی هر عدد یک پیام است و بیت چپ کم‌ارزش‌ترین است. بیت‌های وارسی در آغاز کلمهٔ کد هستند.
+
+### `decode`
+
+`decode` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[msg, err, ccode, cerr] = decode(code, n, k, method, opt, trt)
+```
+
+Example:
+
+```matlab
+msg = decode(encode([1 0 0 1], 7, 4, 'hamming/binary'), 7, 4, 'hamming/binary')
+```
+
+Persian description (original help):
+
+> رمزگشایی بلوکی با سندرم و رهبر هم‌مجموعهٔ کم‌وزن: method و opt و قالب‌های دودویی و دهدهی همان encode است و trt جدول syndtable داده‌شده برای linear و cyclic است. err برای هر کلمه 0 بی‌خطا، 1 اصلاح‌شده و ‎-1‎ اصلاح‌ناپذیر با جدول داده‌شده است؛ ccode کلمهٔ اصلاح‌شده و cerr همان err است. decode(encode([1 0 0 1],7,4),7,4) خود پیام را برمی‌گرداند و خطای تک‌بیتی کد همینگ [15,11] اصلاح می‌شود.
+
+### `intrlv`
+
+`intrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+intrlvd = intrlv(data, elements)
+```
+
+Example:
+
+```matlab
+a = intrlv(10:10:100, [6 3 7 8 5 1 2 4 9 10])
+```
+
+Persian description (original help):
+
+> درهم‌تنیدن با جایگشت داده‌شده: خروجی data(elements) است و در ماتریس هر ستون جدا جایگشت می‌خورد؛ elements جایگشت 1 تا طول داده است. intrlv(10:10:100, [6 3 7 8 5 1 2 4 9 10]) برابر [60 30 70 80 50 10 20 40 90 100] است و deintrlv با همان elements وارونه‌اش می‌کند.
+
+### `deintrlv`
+
+`deintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+deintrlvd = deintrlv(data, elements)
+```
+
+Example:
+
+```matlab
+b = deintrlv(intrlv(10:10:100, [6 3 7 8 5 1 2 4 9 10]), [6 3 7 8 5 1 2 4 9 10])
+```
+
+Persian description (original help):
+
+> وارونهٔ intrlv با همان elements: ترتیب نخست نمادها برمی‌گردد و در ماتریس هر ستون جدا پردازش می‌شود. deintrlv(intrlv(data, elements), elements) خود data است.
+
+### `matintrlv`
+
+`matintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+intrlvd = matintrlv(data, Nrows, Ncols)
+```
+
+Example:
+
+```matlab
+b = matintrlv(1:6, 2, 3)
+```
+
+Persian description (original help):
+
+> درهم‌تنیدن ماتریسی: داده در ماتریس موقت Nrows در Ncols سطربه‌سطر نوشته و ستون‌به‌ستون خوانده می‌شود؛ طول داده Nrows*Ncols است و در ماتریس هر ستون جدا پردازش می‌شود. matintrlv(1:6, 2, 3) برابر [1 4 2 5 3 6] است.
+
+### `matdeintrlv`
+
+`matdeintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+deintrlvd = matdeintrlv(data, Nrows, Ncols)
+```
+
+Example:
+
+```matlab
+b = matdeintrlv(matintrlv(1:6, 2, 3), 2, 3)
+```
+
+Persian description (original help):
+
+> وارونهٔ matintrlv: داده ستون‌به‌ستون در ماتریس موقت Nrows در Ncols نوشته و سطربه‌سطر خوانده می‌شود تا ترتیب نخست برگردد.
+
+### `randintrlv`
+
+`randintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+intrlvd = randintrlv(data, state)
+```
+
+Example:
+
+```matlab
+a = randintrlv(1:10, 4831)
+```
+
+Persian description (original help):
+
+> درهم‌تنیدن با جایگشت تصادفی برخاسته از حالت عددی state (صورت مستند randintrlv(code, 4831)): همان state همان جایگشت را می‌دهد و randdeintrlv با همان state وارونه می‌کند؛ در ماتریس هر ستون با همان جایگشت پردازش می‌شود.
+
+### `randdeintrlv`
+
+`randdeintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+deintrlvd = randdeintrlv(data, state)
+```
+
+Example:
+
+```matlab
+b = randdeintrlv(randintrlv(1:10, 4831), 4831)
+```
+
+Persian description (original help):
+
+> وارونهٔ randintrlv با همان حالت عددی state: ترتیب نخست نمادها برمی‌گردد.
+
+### `convintrlv`
+
+`convintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[intrlvd, state] = convintrlv(data, nrows, slope, init_state)
+```
+
+Example:
+
+```matlab
+y = convintrlv(1:10, 3, 1)
+```
+
+Persian description (original help):
+
+> درهم‌تنیدن کانولوشنال با nrows ثبات جابه‌جایی: ثبات k تأخیر (k-1)*slope دارد و کموتاتور نمادها را چرخه‌ای از ثبات‌ها می‌گذراند؛ جای‌های آغازین صفرند. state.value نمادهای مانده در ثبات‌ها و state.index ثبات بعدی است تا پردازش تکه‌ای ادامه یابد. convintrlv(1:10, 3, 1) برابر [1 0 0 4 2 0 7 5 3 10] است.
+
+### `convdeintrlv`
+
+`convdeintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[deintrlvd, state] = convdeintrlv(data, nrows, slope, init_state)
+```
+
+Example:
+
+```matlab
+z = convdeintrlv(convintrlv(1:10, 3, 1), 3, 1)
+```
+
+Persian description (original help):
+
+> وارونهٔ convintrlv با تأخیرهای وارونه (nrows-k)*slope: تأخیر جفت nrows*(nrows-1)*slope است و با پرکردن صفر به همان اندازه، دادهٔ نخست پس از تأخیر برمی‌گردد. state برای ادامهٔ تکه‌ای است.
+
+### `helintrlv`
+
+`helintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[intrlvd, state] = helintrlv(data, col, ngrp, stp, init_state)
+```
+
+Example:
+
+```matlab
+[i1, state] = helintrlv([1:12]', 3, 4, 1)
+```
+
+Persian description (original help):
+
+> درهم‌تنیدن مارپیچی: گروه k از ngrp نماد در ستون k ماتریس درونی از سطر 1+(k-1)*stp نشسته و ngrp سطر نخست سطربه‌سطر خوانده می‌شود؛ طول داده col*ngrp است. state.value سلول نمادهای مانده در هر ستون است. helintrlv([1:12]', 3, 4, 1) برابر [1 0 0 2 5 0 3 6 9 4 7 10]' است.
+
+### `heldeintrlv`
+
+`heldeintrlv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[deintrlvd, state] = heldeintrlv(data, col, ngrp, stp, init_state)
+```
+
+Example:
+
+```matlab
+[d1, state] = heldeintrlv(helintrlv([1:12]', 3, 4, 1), 3, 4, 1)
+```
+
+Persian description (original help):
+
+> وارونهٔ helintrlv: بلوک سطربه‌سطر زیر T=ngrp*ceil(stp*(col-1)/ngrp) سطر حالت نشسته و گروه k از ستون k از سطر 1+(k-1)*stp خوانده می‌شود؛ تأخیر جفت col*ngrp*ceil(stp*(col-1)/ngrp) است و پس از بریدن تأخیر، دادهٔ نخست برمی‌گردد.
+
+### `qfunc`
+
+`qfunc` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = qfunc(x)
+```
+
+Example:
+
+```matlab
+y = qfunc(1)
+```
+
+Persian description (original help):
+
+> تابع Q نرمال استاندارد: احتمال بزرگ‌تر بودن متغیر نرمال استاندارد از x، عنصر‌به‌عنصر برای x حقیقی؛ qfunc(0) برابر 0.5 و qfunc(1) تقریباً 0.1587 است و qfunc(sqrt(2)) نرخ خطای بیت BPSK در Eb/N0 صفر dB است.
+
+### `qfuncinv`
+
+`qfuncinv` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = qfuncinv(y)
+```
+
+Example:
+
+```matlab
+x = qfuncinv(0.1)
+```
+
+Persian description (original help):
+
+> وارون تابع Q برای y در [0,1]: x چنان‌که qfunc(x) برابر y شود؛ qfuncinv(0.5) برابر 0 و qfuncinv(0) برابر Inf است.
+
+### `berawgn`
+
+`berawgn` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ber, ser] = berawgn(EbNo, modtype, M)
+```
+
+Example:
+
+```matlab
+[ber, ser] = berawgn(0:2:10, 'psk', 4, 'nondiff')
+```
+
+Persian description (original help):
+
+> نرخ خطای بیت و نماد نظری دادهٔ بی‌کد در کانال AWGN با EbNo بر حسب dB و صورت‌بندی Gray؛ modtype یکی از 'pam' و 'qam' و 'psk' با dataenc برابر 'diff' یا 'nondiff' و 'oqpsk' و 'dpsk' و 'fsk' با coherence برابر 'coherent' یا 'noncoherent' و rho برای FSK دودویی و 'msk' با precoding برابر 'on' یا 'off' است و 'cpfsk' پشتیبانی نمی‌شود. berawgn(0,'psk',4,'nondiff') تقریباً 0.0786 و berawgn(0,'dpsk',2) برابر 0.5*exp(-1) است.
+
+### `berfading`
+
+`berfading` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ber, ser] = berfading(EbNo, modtype, M, divorder)
+```
+
+Example:
+
+```matlab
+[ber, ser] = berfading(0:2:20, 'psk', 4, 1)
+```
+
+Persian description (original help):
+
+> نرخ خطای بیت و نماد نظری در محوشدگی رایلی با divorder شاخهٔ تنوع ترکیب بیشینه‌نسبت (EbNo میان شاخه‌ها تقسیم می‌شود و divorder صفر یعنی بی‌تنوع)؛ modtype یکی از 'pam' و 'qam' و 'psk' و 'depsk' و 'oqpsk' و 'dpsk' و 'fsk' است، K افزوده محوشدگی را رایسی می‌کند (K صفر همان رایلی) و صورت berfading(EbNo,'psk',2,1,K,phaserr) خطای فاز BPSK رایسی است. berfading(0,'psk',2,1) تقریباً 0.1464 و berfading(0,'dpsk',1) برابر 0.25 است.
+
+### `berconfint`
+
+`berconfint` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ber, interval] = berconfint(nerrs, ntrials, level)
+```
+
+Example:
+
+```matlab
+[ber, interval] = berconfint(100, 10^6)
+```
+
+Persian description (original help):
+
+> برآورد نرخ خطا nerrs/ntrials با بازهٔ اطمینان دقیق کلاپر–پیرسون در سطح level با پیش‌فرض 0.95؛ berconfint(100,10^6) نرخ 0.0001 با بازهٔ تقریبی [8.14e-05, 1.22e-04] می‌دهد.
+
+### `fskmod`
+
+`fskmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = fskmod(x, M, freqsep, nsamp, Fs, phase_cont, symorder)
+```
+
+Example:
+
+```matlab
+y = fskmod([0;1;2;3], 4, 8, 8, 32)
+```
+
+Persian description (original help):
+
+> مدولاسیون کلیدزنی فرکانسی باند پایه: نمادهای صحیح 0 تا M-1 با تن‌های مرکزی (p-(M-1)/2)*freqsep هرتز، nsamp نمونه در هر نماد و نرخ نمونه‌برداری Fs با پیش‌فرض nsamp؛ phase_cont برابر 'cont' پیش‌فرض فاز را از مرز نماد می‌گذراند و 'discont' هر نماد را از فاز صفر آغاز می‌کند و symorder برابر 'gray' پیش‌فرض یا 'bin' است. ستون‌ها کانال‌های جدا هستند و (M-1)*freqsep نباید از Fs بزرگ‌تر شود.
+
+### `fskdemod`
+
+`fskdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = fskdemod(y, M, freqsep, nsamp, Fs, symorder)
+```
+
+Example:
+
+```matlab
+z = fskdemod(fskmod([0;1;2;3], 4, 8, 8, 32), 4, 8, 8, 32)
+```
+
+Persian description (original help):
+
+> دمدولاسیون FSK: هر بلوک nsamp نمونه‌ای با همهٔ تن‌های مرکزی همبسته و تن با بزرگ‌ترین اندازهٔ همبستگی برگزیده می‌شود، پس چرخش فاز ثابت کانال زیان نمی‌زند؛ symorder برابر 'gray' پیش‌فرض یا 'bin' و Fs پیش‌فرض nsamp است و fskdemod(fskmod(x,...),...) خود x را برمی‌گرداند.
+
+### `mskmod`
+
+`mskmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[y, phaseout] = mskmod(x, nsamp, dataenc, initphase)
+```
+
+Example:
+
+```matlab
+[y, phaseout] = mskmod([1;0;1;1], 8)
+```
+
+Persian description (original help):
+
+> مدولاسیون حداقل کلیدزنی فرکانسی بیت‌های 0/1: فاز در هر بیت دقیقاً pi/2 پیش می‌رود، بیت 1 رو به بالا و بیت 0 رو به پایین، با nsamp نمونه در هر بیت؛ dataenc برابر 'diff' پیش‌فرض کدگذاری تفاضلی می‌کند و 'nondiff' نمی‌کند، initphase مضرب pi/2 برای هر کانال است و phaseout فاز پایانی در مجموعهٔ 0 و pi/2 و pi و 3*pi/2 است. mskmod([1;1],4,'nondiff') فاز پایانی pi دارد.
+
+### `mskdemod`
+
+`mskdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = mskdemod(y, nsamp, dataenc, initphase)
+```
+
+Example:
+
+```matlab
+z = mskdemod(mskmod([1;0;1;1], 8), 8)
+```
+
+Persian description (original help):
+
+> دمدولاسیون MSK: علامت گام فاز میانگین در هر بلوک nsamp نمونه‌ای بیت کدشده را می‌دهد و 'diff' پیش‌فرض کدگذاری تفاضلی را وارونه می‌کند؛ mskdemod(mskmod(x,...),...) خود x را برمی‌گرداند و ستون‌ها کانال‌های جدا هستند.
+
+### `ofdmmod`
+
+`ofdmmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = ofdmmod(x, nfft, cplen, nullidx, pilotidx, pilots, 'OversamplingFactor', osf)
+```
+
+Example:
+
+```matlab
+y = ofdmmod(ones(8,1), 8, 2)
+```
+
+Persian description (original help):
+
+> مدولاسیون OFDM: x ماتریس زیرحامل‌های داده (سطرها nfft منهای شمار nullidx و pilotidx، ستون‌ها نمادها، بعد سوم آنتن‌ها) با ترتیب مرکزی است، اندیس 1 منفی‌ترین فرکانس و nfft/2+1 برای nfft زوج DC است؛ cplen اسکالر یا بردار هر نماد در [0,nfft] و پیشوند چرخه‌ای از آخرین نمونه‌های نماد است و OversamplingFactor شبکه را با صفر پر می‌کند و توان را نگه می‌دارد. شبکهٔ فقط-DC با بلندی 8 در nfft=8 خروجی همه‌یک می‌دهد.
+
+### `ofdmdemod`
+
+`ofdmdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[x, pilots] = ofdmdemod(y, nfft, cplen, symOffset, nullidx, pilotidx, 'OversamplingFactor', osf)
+```
+
+Example:
+
+```matlab
+x = ofdmdemod(ofdmmod(ones(8,1), 8, 2), 8, 2)
+```
+
+Persian description (original help):
+
+> دمدولاسیون OFDM: symOffset جای آغاز پنجرهٔ FFT درون هر بلوک از آغاز پیشوند چرخه‌ای است، پیش‌فرض cplen و در [0,cplen]، اسکالر یا بردار هر نماد؛ nullidx و pilotidx برداشته می‌شوند و خروجی دوم زیرحامل‌های پایلوت است. ofdmdemod(ofdmmod(x,...),...) خود x را برمی‌گرداند و آفست یک نمونه زودتر زیرحامل فرکانس k را به اندازهٔ exp(-2*pi*i*k/nfft) می‌چرخاند.
+
+### `apskmod`
+
+`apskmod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = apskmod(x, M, radii, phaseoffset, 'SymbolMapping', map, 'InputType', 'bit', 'UnitAveragePower', tf)
+```
+
+Example:
+
+```matlab
+y = apskmod(0:15, [4 12], [1 2])
+```
+
+Persian description (original help):
+
+> مدولاسیون کلیدزنی دامنه و فاز چندحلقه‌ای: M شمار نقاط هر حلقه (هر عنصر مضرب چهار و مجموع توان دو) و radii شعاع صعودی حلقه‌ها و phaseoffset پیش‌فرض pi./M برای هر حلقه است؛ نگاشت پیش‌فرض با حلقه‌های برابر 'gray' و وگرنه 'contourwise-gray' است و بردار سفارشی برچسب هر نقطه به ترتیب حلقه‌به‌حلقه پادساعتگرد است. apskmod(0:15,[4 12],[1 2]) نقاط حلقهٔ درونی شعاع 1 در زاویه‌های pi/4+k*pi/2 و بیرونی شعاع 2 در pi/12+k*pi/6 را با نگاشت مستند [0 4 12 8 1 3 2 6 7 5 13 15 14 10 11 9] می‌دهد و 'UnitAveragePower',true توان میانگین را یک می‌کند.
+
+### `apskdemod`
+
+`apskdemod` belongs to the Signals and FFT group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+z = apskdemod(y, M, radii, phaseoffset, 'SymbolMapping', map, 'OutputType', 'bit', 'NoiseVariance', nv)
+```
+
+Example:
+
+```matlab
+z = apskdemod(apskmod(0:15, [4 12], [1 2]), [4 12], [1 2])
+```
+
+Persian description (original help):
+
+> دمدولاسیون APSK با نزدیک‌ترین نقطهٔ صورت فلکی apskmod؛ 'OutputType' برابر 'integer' پیش‌فرض یا 'bit' یا 'llr' یا 'approxllr' است و دو صورت نرم نسبت درست‌نمایی لگاریتمی هر بیت (مثبت یعنی بیت صفر محتمل‌تر) را با NoiseVariance اسکالر یا هر ستون می‌دهند. apskdemod(apskmod(x,[4 12],[1 2]),[4 12],[1 2]) خود x است.
 
 ### `wavedec`
 
@@ -8070,6 +15504,2454 @@ B = imfilter([1 2 3; 4 5 6; 7 8 9], ones(3)/9, 'replicate')
 Persian description (original help):
 
 > پالایش دوبعدی هر صفحهٔ A با هستهٔ h؛ پیش‌فرض همبستگی (corr) چنان‌که متلب و 'conv' هسته را برمی‌گرداند، اندازهٔ خروجی 'same' و پد صفر است مگر 'full' یا پد 'replicate' و 'symmetric' و 'circular' یا مقدار عددی داده شود. خروجی double و بی‌برش است.
+
+### `rgb2gray`
+
+`rgb2gray` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = rgb2gray(RGB)
+```
+
+Example:
+
+```matlab
+I = rgb2gray(cat(3, ones(2), zeros(2), zeros(2)))
+```
+
+Persian description (original help):
+
+> تصویر رنگی m در n در 3 را با وزن‌های 0.2989 و 0.5870 و 0.1140 خاکستری می‌کند؛ نقشهٔ رنگ m در 3 نقشهٔ خاکستری m در 3 می‌دهد.
+
+### `rgb2hsv`
+
+`rgb2hsv` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+HSV = rgb2hsv(RGB)
+```
+
+Example:
+
+```matlab
+h = rgb2hsv([1 0 0])
+```
+
+Persian description (original help):
+
+> تصویر رنگی یا نقشهٔ رنگ m در 3 را به فضای HSV می‌برد: رنگ‌مایه و اشباع و ارزش هر سه در [0, 1] و قرمز رنگ‌مایهٔ 0 و سبز 1/3 دارد. وارونه‌اش hsv2rgb است.
+
+### `hsv2rgb`
+
+`hsv2rgb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+RGB = hsv2rgb(HSV)
+```
+
+Example:
+
+```matlab
+c = hsv2rgb([0.5 1 1])
+```
+
+Persian description (original help):
+
+> تصویر یا نقشهٔ رنگ HSV را به RGB برمی‌گرداند؛ رنگ‌مایه دورانی است و 1 همان 0 می‌شود.
+
+### `rgb2ycbcr`
+
+`rgb2ycbcr` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+YCbCr = rgb2ycbcr(RGB)
+```
+
+Example:
+
+```matlab
+y = rgb2ycbcr([1 0 0])
+```
+
+Persian description (original help):
+
+> تصویر رنگی یا نقشهٔ رنگ را به YCbCr با دامنهٔ محدود استودیویی می‌برد: Y در [16, 235]/255 و Cb و Cr در [16, 240]/255. وارونه‌اش ycbcr2rgb است و رفت‌وبرگشت دقیق است.
+
+### `ycbcr2rgb`
+
+`ycbcr2rgb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+RGB = ycbcr2rgb(YCbCr)
+```
+
+Example:
+
+```matlab
+c = ycbcr2rgb(rgb2ycbcr([1 0 0]))
+```
+
+Persian description (original help):
+
+> تصویر یا نقشهٔ رنگ YCbCr دامنهٔ محدود را به RGB برمی‌گرداند؛ وارونهٔ دقیق rgb2ycbcr است.
+
+### `ind2rgb`
+
+`ind2rgb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+RGB = ind2rgb(X, map)
+```
+
+Example:
+
+```matlab
+RGB = ind2rgb([1 2], [1 0 0; 0 0 1])
+```
+
+Persian description (original help):
+
+> تصویر اندیسی X با اندیس‌های 1-مبنا را با نقشهٔ رنگ map (m در 3) به تصویر رنگی m در n در 3 بدل می‌کند؛ اندیس بیرون بازه به نزدیک‌ترین سر بریده می‌شود.
+
+### `mat2gray`
+
+`mat2gray` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = mat2gray(A, [amin amax])
+```
+
+Example:
+
+```matlab
+I = mat2gray([0 5; 10 20])
+```
+
+Persian description (original help):
+
+> ماتریس A را خطی به بازهٔ [0, 1] می‌نگارد: amin به 0 و amax به 1 و بیرون بازه بریده می‌شود؛ بی‌بازه، کمینه و بیشینهٔ خود A به کار می‌رود.
+
+### `im2double`
+
+`im2double` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = im2double(A)
+```
+
+Example:
+
+```matlab
+I = im2double([true false])
+```
+
+Persian description (original help):
+
+> تصویر را double می‌کند: منطقی 0 و 1 می‌شود و double دست‌نخورده می‌ماند، چون تراز ردهٔ عدد صحیح تصویر ندارد و تصویرها double در [0, 1] اند.
+
+### `im2uint8`
+
+`im2uint8` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = im2uint8(A)
+```
+
+Example:
+
+```matlab
+I = im2uint8([0 0.5 1])
+```
+
+Persian description (original help):
+
+> تصویر double در [0, 1] را به مقیاس 0 تا 255 می‌برد با برش و گردکردن نیم به بالا؛ چون ردهٔ uint8 در تراز نیست، مقدارها double برمی‌گردند.
+
+### `graythresh`
+
+`graythresh` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[level, EM] = graythresh(I)
+```
+
+Example:
+
+```matlab
+level = graythresh([zeros(4) ones(4)])
+```
+
+Persian description (original help):
+
+> آستانهٔ اوتسو تصویر خاکستری: هیستوگرام 256 خانه‌ای روی [0, 1] و بیشینهٔ واریانس بین‌رده‌ای، با میانگین‌گرفتن از بیشینه‌های هم‌ارز. EM سنجهٔ اثربخشی، نسبت واریانس بین‌رده‌ای به کل، در [0, 1] است.
+
+### `imbinarize`
+
+`imbinarize` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW = imbinarize(I, T)
+```
+
+Example:
+
+```matlab
+BW = imbinarize([0 0.2; 0.8 1])
+```
+
+Persian description (original help):
+
+> تصویر را دودویی منطقی می‌کند: پیکسل بزرگ‌تر از آستانه 1 است. بی‌آستانه یا با 'global' آستانهٔ اوتسوی graythresh به کار می‌رود و تصویر رنگی نخست خاکستری می‌شود.
+
+### `immse`
+
+`immse` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+err = immse(A, ref)
+```
+
+Example:
+
+```matlab
+e = immse(zeros(2), 0.1*ones(2))
+```
+
+Persian description (original help):
+
+> میانگین مربعات خطای تصویر A نسبت به مرجع ref، روی همهٔ پیکسل‌ها و کانال‌ها؛ دو تصویر باید هم‌اندازه باشند.
+
+### `psnr`
+
+`psnr` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[peaksnr, snr] = psnr(A, ref, peakval)
+```
+
+Example:
+
+```matlab
+p = psnr(0.1*ones(2), zeros(2))
+```
+
+Persian description (original help):
+
+> نسبت سیگنال به نوفهٔ قله‌ای بر حسب dB: ده برابر لگاریتم peakval^2 بر میانگین مربعات خطا؛ peakval پیش‌فرض برای double برابر 1 است و تصویر یکسان Inf می‌دهد. snr نسبت توان خود A به خطاست.
+
+### `strel`
+
+`strel` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+SE = strel(shape, params)
+```
+
+Example:
+
+```matlab
+SE = strel('diamond', 1)
+```
+
+Persian description (original help):
+
+> عنصر ساختاری ریخت‌شناسی می‌سازد: strel('disk', r) و strel('diamond', r) و strel('octagon', r) با r مضرب 3 و strel('square', w) و strel('rectangle', [m n]) و strel('line', len, deg) و strel('pair', offset) و strel('arbitrary', NHOOD). خروجی ساختاری با فیلد Neighborhood منطقی و Dimensionality است و getnhood(SE) همسایگی را می‌دهد.
+
+### `getnhood`
+
+`getnhood` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+NHOOD = getnhood(SE)
+```
+
+Example:
+
+```matlab
+N = getnhood(strel('square', 3))
+```
+
+Persian description (original help):
+
+> ماتریس همسایگی منطقی عنصر ساختاری ساختهٔ strel را برمی‌گرداند؛ همان SE.Neighborhood است.
+
+### `imerode`
+
+`imerode` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = imerode(I, SE)
+```
+
+Example:
+
+```matlab
+E = imerode(ones(5) > 0, strel('square', 3))
+```
+
+Persian description (original help):
+
+> فرسایش ریخت‌شناسی: هر پیکسل کمینهٔ همسایگی SE می‌شود و بیرون قاب +Inf فرض می‌شود تا جسم چسبیده به لبه خورده نشود. ورودی منطقی منطقی می‌ماند و SE می‌تواند ماتریس همسایگی منطقی هم باشد.
+
+### `imdilate`
+
+`imdilate` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = imdilate(I, SE)
+```
+
+Example:
+
+```matlab
+D = imdilate([0 0 0; 0 1 0; 0 0 0] > 0, strel('diamond', 1))
+```
+
+Persian description (original help):
+
+> گسترش ریخت‌شناسی: هر پیکسل بیشینهٔ همسایگی بازتاب‌یافتهٔ SE می‌شود و بیرون قاب -Inf فرض می‌شود. وارونهٔ imerode است و ورودی منطقی منطقی می‌ماند.
+
+### `imopen`
+
+`imopen` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = imopen(I, SE)
+```
+
+Example:
+
+```matlab
+O = imopen(ones(5) > 0, strel('square', 3))
+```
+
+Persian description (original help):
+
+> گشودن ریخت‌شناسی: فرسایش و سپس گسترش با همان SE؛ برآمدگی و نویز کوچک‌تر از SE حذف و جسم بزرگ‌تر دست‌نخورده می‌ماند.
+
+### `imclose`
+
+`imclose` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = imclose(I, SE)
+```
+
+Example:
+
+```matlab
+C = imclose(ones(5) > 0, strel('square', 3))
+```
+
+Persian description (original help):
+
+> بستن ریخت‌شناسی: گسترش و سپس فرسایش با همان SE؛ سوراخ و شکاف کوچک‌تر از SE پر می‌شود.
+
+### `imtophat`
+
+`imtophat` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = imtophat(I, SE)
+```
+
+Example:
+
+```matlab
+T = imtophat([0 0 0; 0 1 0; 0 0 0], strel('square', 3))
+```
+
+Persian description (original help):
+
+> تبدیل کلاه‌بالا: I منهای گشودن آن با SE؛ جزئیات روشن کوچک‌تر از SE را نگه می‌دارد.
+
+### `imbothat`
+
+`imbothat` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = imbothat(I, SE)
+```
+
+Example:
+
+```matlab
+B = imbothat([1 1 1; 1 0 1; 1 1 1], strel('square', 3))
+```
+
+Persian description (original help):
+
+> تبدیل کلاه‌پایین: بستن I با SE منهای خود I؛ جزئیات تیرهٔ کوچک‌تر از SE را نگه می‌دارد.
+
+### `imfill`
+
+`imfill` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW2 = imfill(BW, 'holes')
+```
+
+Example:
+
+```matlab
+F = imfill([1 1 1; 1 0 1; 1 1 1] > 0, 'holes')
+```
+
+Persian description (original help):
+
+> سوراخ‌های تصویر را پر می‌کند: مؤلفه‌های پس‌زمینه‌ای که به لبه نمی‌رسند، با اتصال conn برابر 4 پیش‌فرض یا 8. صورت imfill(BW, locations) مؤلفهٔ پس‌زمینهٔ مکان‌های [row col] را پر می‌کند و روی تصویر خاکستری هر پیکسل تا کمترین ارتفاع سرریز به لبه بالا می‌آید.
+
+### `imclearborder`
+
+`imclearborder` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imclearborder(I, conn)
+```
+
+Example:
+
+```matlab
+C = imclearborder([1 0 0; 0 1 0; 0 0 0] > 0)
+```
+
+Persian description (original help):
+
+> ساختارهای چسبیده به لبهٔ قاب را حذف می‌کند: در تصویر دودویی مؤلفه‌های لبه‌ای با اتصال conn برابر 8 پیش‌فرض یا 4، و در تصویر خاکستری ساختار روشن لبه‌ای با بازسازی سرکوب می‌شود.
+
+### `bwperim`
+
+`bwperim` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW2 = bwperim(BW, conn)
+```
+
+Example:
+
+```matlab
+P = bwperim(ones(3) > 0)
+```
+
+Persian description (original help):
+
+> پیکسل‌های پیرامونی جسم‌های دودویی: پیکسل پیش‌زمینه‌ای که همسایهٔ پس‌زمینه دارد، با اتصال conn برابر 8 پیش‌فرض یا 4 و بیرون قاب پس‌زمینه است.
+
+### `bwareaopen`
+
+`bwareaopen` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW2 = bwareaopen(BW, P, conn)
+```
+
+Example:
+
+```matlab
+A = bwareaopen([1 0 0; 0 1 1; 0 1 1] > 0, 2)
+```
+
+Persian description (original help):
+
+> جسم‌های دودویی با کمتر از P پیکسل را حذف می‌کند؛ اتصال conn برابر 8 پیش‌فرض یا 4 است.
+
+### `imregionalmax`
+
+`imregionalmax` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW = imregionalmax(I, conn)
+```
+
+Example:
+
+```matlab
+M = imregionalmax([0 1 0; 1 2 1; 0 1 0])
+```
+
+Persian description (original help):
+
+> بیشینه‌های ناحیه‌ای تصویر خاکستری: سکوی هم‌مقداری که هیچ همسایه‌ای بلندتر از آن نیست، با اتصال conn برابر 8 پیش‌فرض یا 4؛ خروجی منطقی است.
+
+### `imregionalmin`
+
+`imregionalmin` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW = imregionalmin(I, conn)
+```
+
+Example:
+
+```matlab
+M = imregionalmin([2 1 2; 1 0 1; 2 1 2])
+```
+
+Persian description (original help):
+
+> کمینه‌های ناحیه‌ای تصویر خاکستری: سکوی هم‌مقداری که هیچ همسایه‌ای پست‌تر از آن نیست، با اتصال conn برابر 8 پیش‌فرض یا 4؛ خروجی منطقی است.
+
+### `bwdist`
+
+`bwdist` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[D, IDX] = bwdist(BW, method)
+```
+
+Example:
+
+```matlab
+D = bwdist([0 0 0; 0 1 0; 0 0 0] > 0)
+```
+
+Persian description (original help):
+
+> تبدیل فاصله: فاصلهٔ هر پیکسل تا نزدیک‌ترین پیکسل ناصفر BW؛ method برابر 'euclidean' پیش‌فرض یا 'cityblock' یا 'chessboard' یا 'quasi-euclidean' است. IDX اندیس خطی ستون‌محور نزدیک‌ترین پیکسل ناصفر است و BW سراسر صفر فاصلهٔ Inf و IDX صفر می‌دهد.
+
+### `bweuler`
+
+`bweuler` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+eul = bweuler(BW, conn)
+```
+
+Example:
+
+```matlab
+e = bweuler([1 1 1; 1 0 1; 1 1 1] > 0)
+```
+
+Persian description (original help):
+
+> عدد اویلر تصویر دودویی: شمار جسم‌ها منهای شمار سوراخ‌ها، با اتصال conn برابر 8 پیش‌فرض یا 4 برای جسم‌ها و اتصال مکمل برای سوراخ‌ها. حلقه صفر و دو جسم جدا دو می‌دهد.
+
+### `bwlabeln`
+
+`bwlabeln` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[L, num] = bwlabeln(BW, conn)
+```
+
+Example:
+
+```matlab
+[L, n] = bwlabeln([1 0 0; 0 1 0] > 0, 4)
+```
+
+Persian description (original help):
+
+> برچسب‌گذاری مؤلفه‌های همبند تصویر دوبعدی یا سه‌بعدی؛ conn در دوبعدی 4 یا 8 پیش‌فرض و در سه‌بعدی 6 یا 18 یا 26 پیش‌فرض است. L ماتریس برچسب و num شمار جسم‌هاست.
+
+### `bwconvhull`
+
+`bwconvhull` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+CH = bwconvhull(BW, method, conn)
+```
+
+Example:
+
+```matlab
+H = bwconvhull([1 0 1; 0 0 0; 1 0 0] > 0, 'union')
+```
+
+Persian description (original help):
+
+> پوش محدب جسم‌های دودویی: method برابر 'objects' پیش‌فرض پوش هر جسم جدا با اتصال conn، یا 'union' یک پوش برای همهٔ پیکسل‌های پیش‌زمینه است. پیکسلی در خروجی است که مرکزش درون پوش محدب مراکز پیکسل‌های جسم باشد.
+
+### `bwpropfilt`
+
+`bwpropfilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW2 = bwpropfilt(BW, prop, range)
+```
+
+Example:
+
+```matlab
+F = bwpropfilt([1 0 0; 0 1 1; 0 1 1] > 0, 'Area', [2 10])
+```
+
+Persian description (original help):
+
+> جسم‌های دودویی را بر پایهٔ ویژگی نگه می‌دارد: prop برابر 'Area' یا 'Extent' یا 'EquivalentDiameter' است؛ ورودی سوم یا بازهٔ [low high] فراگیر است یا شمار جسم‌ها با ورودی چهارم 'largest' پیش‌فرض یا 'smallest'. Extent نسبت مساحت به مساحت جعبهٔ محیطی و EquivalentDiameter برابر sqrt(4*Area/pi) است.
+
+### `bwselect`
+
+`bwselect` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW2 = bwselect(BW, c, r, conn)
+```
+
+Example:
+
+```matlab
+S = bwselect([1 1 0 1; 1 1 0 0] > 0, 1, 1)
+```
+
+Persian description (original help):
+
+> جسم‌هایی را نگه می‌دارد که نقطه‌های (c ستون، r سطر) درون آن‌هاست؛ c و r بردار هم‌اندازه‌اند و conn برابر 8 پیش‌فرض یا 4 است. نقطه روی پس‌زمینه جسمی نمی‌آورد.
+
+### `labelmatrix`
+
+`labelmatrix` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+L = labelmatrix(CC)
+```
+
+Example:
+
+```matlab
+L = labelmatrix(bwconncomp([1 0 1] > 0))
+```
+
+Persian description (original help):
+
+> ماتریس برچسب را از ساختار CC ساختهٔ bwconncomp می‌سازد: هر جسم با شماره‌اش در مکان‌های PixelIdxList و پس‌زمینه صفر است.
+
+### `imreconstruct`
+
+`imreconstruct` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+R = imreconstruct(marker, mask, conn)
+```
+
+Example:
+
+```matlab
+R = imreconstruct([0 0 0; 0 1 0; 0 0 0] > 0, ones(3) > 0)
+```
+
+Persian description (original help):
+
+> بازسازی ریخت‌شناسی با گسترش: marker زیر سقف mask با اتصال conn برابر 8 پیش‌فرض پخش می‌شود تا دیگر رشد نکند؛ نشانگر درون یک جسم همان جسم را از mask بازیابی می‌کند. هر دو ورودی منطقی خروجی منطقی می‌دهد.
+
+### `imhmax`
+
+`imhmax` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imhmax(I, h, conn)
+```
+
+Example:
+
+```matlab
+J = imhmax([0 1 0 3 0], 1.5)
+```
+
+Persian description (original help):
+
+> بیشینه‌های با ارتفاع حداکثر h را سرکوب می‌کند: بازسازی I-h زیر سقف I با اتصال conn برابر 8 پیش‌فرض؛ قلهٔ کم‌عمق تا زین خود پایین می‌نشیند و قلهٔ بلند h واحد کم می‌شود.
+
+### `imhmin`
+
+`imhmin` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imhmin(I, h, conn)
+```
+
+Example:
+
+```matlab
+J = imhmin([3 2 3 0 3], 1.5)
+```
+
+Persian description (original help):
+
+> کمینه‌های با عمق حداکثر h را سرکوب می‌کند: دوگان imhmax، بازسازی فرسایشی I+h روی I با اتصال conn برابر 8 پیش‌فرض؛ درهٔ کم‌عمق تا زین خود بالا می‌آید.
+
+### `imextendedmax`
+
+`imextendedmax` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW = imextendedmax(I, h, conn)
+```
+
+Example:
+
+```matlab
+M = imextendedmax([0 1 0 3 0], 1.5)
+```
+
+Persian description (original help):
+
+> بیشینه‌های گسترده: بیشینه‌های ناحیه‌ای imhmax(I, h) با اتصال conn برابر 8 پیش‌فرض؛ فقط قله‌هایی می‌مانند که ارتفاعشان از h بیشتر است و خروجی منطقی است.
+
+### `imextendedmin`
+
+`imextendedmin` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW = imextendedmin(I, h, conn)
+```
+
+Example:
+
+```matlab
+M = imextendedmin([3 2 3 0 3], 1.5)
+```
+
+Persian description (original help):
+
+> کمینه‌های گسترده: کمینه‌های ناحیه‌ای imhmin(I, h) با اتصال conn برابر 8 پیش‌فرض؛ فقط دره‌هایی می‌مانند که عمقشان از h بیشتر است و خروجی منطقی است.
+
+### `imadd`
+
+`imadd` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = imadd(X, Y)
+```
+
+Example:
+
+```matlab
+Z = imadd([0.2 0.9], 0.3)
+```
+
+Persian description (original help):
+
+> جمع دو تصویر یا تصویر و اسکالر؛ تصویر double بریده نمی‌شود و از 1 می‌گذرد، دو تصویر منطقی خروجی منطقی اشباع‌شده می‌دهد. اندازه‌ها باید یکی باشد یا یکی اسکالر.
+
+### `imsubtract`
+
+`imsubtract` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = imsubtract(X, Y)
+```
+
+Example:
+
+```matlab
+Z = imsubtract([0.5 0.2], 0.3)
+```
+
+Persian description (original help):
+
+> تفریق دو تصویر یا تصویر و اسکالر؛ double بریده نمی‌شود و منفی می‌شود، دو منطقی خروجی منطقی اشباع‌شده در صفر می‌دهد.
+
+### `immultiply`
+
+`immultiply` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = immultiply(X, Y)
+```
+
+Example:
+
+```matlab
+Z = immultiply([0.5 2], 0.5)
+```
+
+Persian description (original help):
+
+> ضرب عنصری دو تصویر یا تصویر و اسکالر؛ دو منطقی خروجی منطقی می‌دهد.
+
+### `imdivide`
+
+`imdivide` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = imdivide(X, Y)
+```
+
+Example:
+
+```matlab
+Z = imdivide([1 2], [2 0])
+```
+
+Persian description (original help):
+
+> تقسیم عنصری دو تصویر یا تصویر و اسکالر؛ تقسیم بر صفر صفر می‌دهد.
+
+### `imabsdiff`
+
+`imabsdiff` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = imabsdiff(X, Y)
+```
+
+Example:
+
+```matlab
+Z = imabsdiff([1 2], [3 0.5])
+```
+
+Persian description (original help):
+
+> تفاضل مطلق دو تصویر یا تصویر و اسکالر: قدر مطلق X-Y عنصر‌به‌عنصر.
+
+### `imlincomb`
+
+`imlincomb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Z = imlincomb(K1, A1, K2, A2, C)
+```
+
+Example:
+
+```matlab
+Z = imlincomb(0.5, [1 2], 2, [10 20], 1)
+```
+
+Persian description (original help):
+
+> ترکیب خطی تصویرها با ضریب اسکالر و ثابت پایانی اختیاری C؛ برای میانگین و تفاضل وزن‌دار قاب‌ها.
+
+### `imcomplement`
+
+`imcomplement` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imcomplement(I)
+```
+
+Example:
+
+```matlab
+J = imcomplement([0 0.25 1])
+```
+
+Persian description (original help):
+
+> مکمل تصویر: منطقی وارونه می‌شود و double برابر 1-I است.
+
+### `im2bw`
+
+`im2bw` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW = im2bw(I, level)
+```
+
+Example:
+
+```matlab
+BW = im2bw([0.4 0.6])
+```
+
+Persian description (original help):
+
+> آستانه‌گذاری دودویی: پیکسل بزرگ‌تر از level (پیش‌فرض 0.5) یک می‌شود؛ تصویر رنگی نخست خاکستری می‌شود. صورت قدیمی imbinarize است.
+
+### `stretchlim`
+
+`stretchlim` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+low_high = stretchlim(I, tol)
+```
+
+Example:
+
+```matlab
+L = stretchlim([0.2 0.9], 0)
+```
+
+Persian description (original help):
+
+> حدهای کشش کنتراست: tol سهم پیکسل‌های اشباع‌شونده در هر دم است (پیش‌فرض 0.01) یا [low high]؛ خروجی ستون [low; high] و برای رنگی هر کانال ستونی جدا دارد و tol صفر کمینه و بیشینه را می‌دهد.
+
+### `bwareafilt`
+
+`bwareafilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW2 = bwareafilt(BW, range, conn)
+```
+
+Example:
+
+```matlab
+F = bwareafilt([1 0 1 1; 0 0 1 1] > 0, [2 10])
+```
+
+Persian description (original help):
+
+> جسم‌هایی را نگه می‌دارد که مساحتشان در بازهٔ فراگیر range است، یا با شمار و 'largest' پیش‌فرض یا 'smallest' بزرگ‌ترین یا کوچک‌ترین جسم‌ها را؛ conn برابر 8 پیش‌فرض یا 4 است.
+
+### `imcrop`
+
+`imcrop` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imcrop(I, rect)  یا  [J, rect] = imcrop(I, rect)
+```
+
+Example:
+
+```matlab
+J = imcrop(reshape(1:20, 4, 5), [2 2 2 1])
+```
+
+Persian description (original help):
+
+> برش مستطیلی تصویر: rect برابر [xmin ymin width height] در مختصات مرکز پیکسل است، پس rect صحیح خروجی height+1 در width+1 می‌دهد و بیرون تصویر بریده می‌شود. برش تعاملی بی‌rect نیست.
+
+### `imtranslate`
+
+`imtranslate` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imtranslate(I, [x y], 'FillValues', v, 'OutputView', 'same')
+```
+
+Example:
+
+```matlab
+J = imtranslate([1 2; 3 4], [1 0])
+```
+
+Persian description (original help):
+
+> جابه‌جایی تصویر به اندازهٔ x ستون و y سطر با درون‌یابی دوخطی ('nearest' هم هست)؛ جای خالی با صفر یا FillValues پر می‌شود و 'full' بوم را بزرگ می‌کند تا همهٔ تصویر جا شود.
+
+### `imnoise`
+
+`imnoise` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imnoise(I, 'gaussian', m, var)  یا  imnoise(I, 'salt & pepper', d)
+```
+
+Example:
+
+```matlab
+rng(7); J = imnoise(0.5*ones(3), 'gaussian', 0, 0.01)
+```
+
+Persian description (original help):
+
+> افزودن نویز از جریان rng، پس با rng(seed) تکرارپذیر است: گاوسی با میانگین m و واریانس var (پیش‌فرض 0 و 0.01)، نمک‌وفلفل با چگالی d (پیش‌فرض 0.05)، 'speckle' ضربی یکنواخت با واریانس پیش‌فرض 0.04 و 'poisson'. خروجی double در [0,1] بریده می‌شود.
+
+### `wiener2`
+
+`wiener2` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[J, noise] = wiener2(I, [m n], noise)
+```
+
+Example:
+
+```matlab
+J = wiener2(0.5*ones(5), [3 3])
+```
+
+Persian description (original help):
+
+> پالایهٔ وینر تطبیقی: در هر همسایگی m در n (پیش‌فرض 3 در 3) خروجی mu + max(0, var-noise)/var*(I-mu) است؛ noise داده‌نشده میانگین واریانس محلی برآورد و در خروجی دوم برگردانده می‌شود.
+
+### `entropy`
+
+`entropy` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+E = entropy(I)
+```
+
+Example:
+
+```matlab
+E = entropy([0 1; 0 1])
+```
+
+Persian description (original help):
+
+> آنتروپی تصویر بر حسب بیت: -sum(p.*log2(p)) روی هیستوگرام 256 خانه‌ای؛ تصویر نیم‌سیاه‌نیم‌سفید دقیقاً 1 و تصویر ثابت 0 است.
+
+### `stdfilt`
+
+`stdfilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = stdfilt(I, nhood)
+```
+
+Example:
+
+```matlab
+J = stdfilt([0 1 2; 0 1 2; 0 1 2])
+```
+
+Persian description (original help):
+
+> انحراف معیار محلی در همسایگی nhood (پیش‌فرض 3 در 3 یک‌ها) با پد متقارن و نرمال‌سازی N-1؛ سنجهٔ بافت و کنتراست محلی است.
+
+### `rangefilt`
+
+`rangefilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = rangefilt(I, nhood)
+```
+
+Example:
+
+```matlab
+J = rangefilt([0 1 2; 0 1 2; 0 1 2])
+```
+
+Persian description (original help):
+
+> دامنهٔ محلی بیشینه منهای کمینه در همسایگی nhood (پیش‌فرض 3 در 3) با پد متقارن.
+
+### `imboxfilt`
+
+`imboxfilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imboxfilt(I, filterSize, 'Padding', 'replicate')
+```
+
+Example:
+
+```matlab
+J = imboxfilt([0 0 0; 0 9 0; 0 0 0], 3)
+```
+
+Persian description (original help):
+
+> پالایهٔ جعبه‌ای میانگین با اندازهٔ اسکالر یا [m n] (پیش‌فرض 3)؛ Padding برابر 'replicate' پیش‌فرض یا 'symmetric' یا 'circular' یا عدد ثابت است و NormalizationFactor ضریب را عوض می‌کند.
+
+### `im2gray`
+
+`im2gray` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = im2gray(RGB)  یا  I = im2gray(X, map)
+```
+
+Example:
+
+```matlab
+G = im2gray(cat(3, 1, 0, 0))
+```
+
+Persian description (original help):
+
+> تبدیل به خاکستری: رنگی با وزن‌های 0.2989 و 0.5870 و 0.1140، خاکستری دست‌نخورده برمی‌گردد و صورت شاخصی با نقشهٔ رنگ همان ind2gray است.
+
+### `gray2ind`
+
+`gray2ind` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[X, map] = gray2ind(I, n)
+```
+
+Example:
+
+```matlab
+[X, map] = gray2ind([0 0.5 1], 3)
+```
+
+Persian description (original help):
+
+> خاکستری به شاخصی با n سطح (پیش‌فرض 64): X اندیس‌های 0 تا n-1 و map نقشهٔ خاکستری n سطری از 0 تا 1 است؛ چون ردهٔ uint8 در تراز نیست مقدارها double اند.
+
+### `ind2gray`
+
+`ind2gray` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = ind2gray(X, map)
+```
+
+Example:
+
+```matlab
+G = ind2gray([0 1], [0 0 0; 1 1 1])
+```
+
+Persian description (original help):
+
+> شاخصی به خاکستری: روشنایی هر سطر map با وزن‌های rgb2gray؛ X دارای صفر صفرمبنا (خروجی gray2ind) و وگرنه یک‌مبنای double متلب خوانده می‌شود.
+
+### `label2rgb`
+
+`label2rgb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+RGB = label2rgb(L, map, zerocolor, order)
+```
+
+Example:
+
+```matlab
+RGB = label2rgb([0 1; 2 1], [1 0 0; 0 1 0])
+```
+
+Persian description (original help):
+
+> رنگ‌کردن ماتریس برچسب: هر برچسب مثبت رنگ سطر خودش از map (ماتریس یا نام چون 'jet' پیش‌فرض و 'hsv' و 'hot' و 'gray') و پس‌زمینهٔ صفر zerocolor (پیش‌فرض سیاه، نام رنگ یا [r g b]) می‌گیرد؛ 'shuffle' رنگ‌ها را از جریان rng درهم می‌کند.
+
+### `rgb2lab`
+
+`rgb2lab` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+Lab = rgb2lab(RGB, 'WhitePoint', wp)
+```
+
+Example:
+
+```matlab
+Lab = rgb2lab([1 0 0])
+```
+
+Persian description (original help):
+
+> تبدیل sRGB به CIELAB با نقطهٔ سفید D65 پیش‌فرض؛ L روشنایی 0 تا 100 و a و b مؤلفه‌های رنگی‌اند و سفید [100 0 0] می‌شود. گزینهٔ 'WhitePoint' نام ('d50' و مانند آن) یا بردار 1 در 3 است و سازگاری رنگی برادفورد اعمال می‌شود. ورودی تصویر m در n در 3 یا نقشهٔ m در 3 است.
+
+### `lab2rgb`
+
+`lab2rgb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+RGB = lab2rgb(Lab, 'WhitePoint', wp)
+```
+
+Example:
+
+```matlab
+RGB = lab2rgb([100 0 0])
+```
+
+Persian description (original help):
+
+> وارونهٔ rgb2lab: CIELAB به sRGB با همان نقطهٔ سفید؛ رفت‌وبرگشت دقیق است و مقدار بیرون [0,1] بریده نمی‌شود.
+
+### `rgb2xyz`
+
+`rgb2xyz` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+XYZ = rgb2xyz(RGB, 'WhitePoint', wp)
+```
+
+Example:
+
+```matlab
+XYZ = rgb2xyz([1 1 1])
+```
+
+Persian description (original help):
+
+> تبدیل sRGB به CIE XYZ با خطی‌سازی گاما و ماتریس sRGB؛ سفید نقطهٔ سفید D65 یعنی [0.9504 1 1.0888] می‌شود و گزینهٔ 'WhitePoint' سازگاری برادفورد می‌آورد.
+
+### `xyz2rgb`
+
+`xyz2rgb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+RGB = xyz2rgb(XYZ, 'WhitePoint', wp)
+```
+
+Example:
+
+```matlab
+RGB = xyz2rgb([0.9504 1 1.0888])
+```
+
+Persian description (original help):
+
+> وارونهٔ rgb2xyz: CIE XYZ به sRGB؛ مقدار بیرون [0,1] بریده نمی‌شود تا رفت‌وبرگشت دقیق بماند.
+
+### `rgb2ntsc`
+
+`rgb2ntsc` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+YIQ = rgb2ntsc(RGB)
+```
+
+Example:
+
+```matlab
+YIQ = rgb2ntsc([1 0 0])
+```
+
+Persian description (original help):
+
+> تبدیل به NTSC YIQ: Y روشنایی با وزن‌های 0.299 و 0.587 و 0.114 و I و Q رنگ‌مایه؛ خاکستری I و Q صفر دارد.
+
+### `ntsc2rgb`
+
+`ntsc2rgb` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+RGB = ntsc2rgb(YIQ)
+```
+
+Example:
+
+```matlab
+RGB = ntsc2rgb([0.299 0.596 0.211])
+```
+
+Persian description (original help):
+
+> وارونهٔ دقیق rgb2ntsc: YIQ به RGB.
+
+### `rgb2ind`
+
+`rgb2ind` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[X, map] = rgb2ind(RGB, n, 'nodither')  یا  rgb2ind(RGB, map)
+```
+
+Example:
+
+```matlab
+[X, map] = rgb2ind(cat(3, [1 0], zeros(1, 2), [0 1]), 2, 'nodither')
+```
+
+Persian description (original help):
+
+> تصویر رنگی به شاخصی: X اندیس صفرمبنای سطر map است. با شمار رنگ n اگر رنگ‌های یکتای تصویر از n بیشتر نباشد پالت دقیق همان رنگ‌هاست وگرنه کوانتیزهٔ یکنواخت به کار می‌رود (متلب کمینه‌واریانس است)؛ با map داده‌شده نزدیک‌ترین رنگ برگزیده می‌شود و 'dither' پیش‌فرض پخش خطای فلوید–استاینبرگ است.
+
+### `whitepoint`
+
+`whitepoint` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+wp = whitepoint('d65')
+```
+
+Example:
+
+```matlab
+wp = whitepoint('d65')
+```
+
+Persian description (original help):
+
+> نقطهٔ سفید CIE به صورت [X Y Z] با Y برابر 1: 'icc' و 'd50' برابر [0.9642 1 0.8249] پیش‌فرض، 'd65' برابر [0.9504 1 1.0888] و 'a' و 'c' و 'd55' و 'd75' هم هست.
+
+### `im2uint16`
+
+`im2uint16` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = im2uint16(A)
+```
+
+Example:
+
+```matlab
+I = im2uint16([0 0.5 1])
+```
+
+Persian description (original help):
+
+> مقیاس تصویر double در [0,1] به بازهٔ uint16 یعنی 0 تا 65535 با گردکردن نیم به بالا و برش بیرون بازه؛ چون ردهٔ صحیح در تراز نیست مقدارها double اند.
+
+### `im2int16`
+
+`im2int16` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = im2int16(A)
+```
+
+Example:
+
+```matlab
+I = im2int16([0 0.5 1])
+```
+
+Persian description (original help):
+
+> مقیاس تصویر double در [0,1] به 0 تا 32767 با گردکردن نیم به بالا و برش بیرون بازه؛ مقدارها double اند.
+
+### `im2single`
+
+`im2single` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+I = im2single(A)
+```
+
+Example:
+
+```matlab
+I = im2single([0 0.25 1])
+```
+
+Persian description (original help):
+
+> تبدیل به single؛ چون ردهٔ single در تراز نیست مقدار double دست‌نخورده و بی‌برش برمی‌گردد.
+
+### `im2logical`
+
+`im2logical` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW = im2logical(A)
+```
+
+Example:
+
+```matlab
+BW = im2logical([0 0.25; 1 0])
+```
+
+Persian description (original help):
+
+> تبدیل به منطقی: هر مقدار ناصفر 1 و صفر 0 می‌شود.
+
+### `multithresh`
+
+`multithresh` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[thresh, metric] = multithresh(I, N)
+```
+
+Example:
+
+```matlab
+t = multithresh([zeros(4) 0.5*ones(4) ones(4)], 2)
+```
+
+Persian description (original help):
+
+> آستانه‌های چندسطحی اوتسو: N آستانه (پیش‌فرض 1، هم‌ارز graythresh) روی هیستوگرام 256 خانه‌ای با برنامه‌ریزی پویای دقیق، صعودی در [0,1]؛ metric سهم واریانس بین‌رده‌ای از واریانس کل است. تصویر رنگی نخست خاکستری می‌شود. با imquantize برای بخش‌بندی به کار می‌رود.
+
+### `imquantize`
+
+`imquantize` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+q = imquantize(A, levels, values)  یا  [q, index] = imquantize(A, levels)
+```
+
+Example:
+
+```matlab
+q = imquantize([0 0.5 1], [0.25 0.75])
+```
+
+Persian description (original help):
+
+> کوانتیزه با آستانه‌های صعودی levels: مقدار کوچک‌تر یا برابر levels(1) برچسب 1، میان levels(i) و levels(i+1) برچسب i+1 و بزرگ‌تر از levels(end) برچسب N+1 می‌گیرد؛ values با یک عضو بیشتر از levels به جای برچسب می‌نشیند و خروجی دوم خود برچسب‌هاست.
+
+### `padarray`
+
+`padarray` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = padarray(A, [m n], method, direction)
+```
+
+Example:
+
+```matlab
+B = padarray([1 2; 3 4], [1 1], 'replicate')
+```
+
+Persian description (original help):
+
+> پدگذاری آرایه: method عدد ثابت (پیش‌فرض 0) یا 'circular' چرخشی یا 'replicate' تکرار لبه یا 'symmetric' آینه‌ای بی‌تکرار لبه است و direction برابر 'pre' یا 'post' یا 'both' پیش‌فرض است؛ اندازهٔ اسکالر هر دو بعد را می‌گیرد.
+
+### `im2col`
+
+`im2col` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = im2col(A, [m n], 'distinct')  یا  B = im2col(A, [m n], 'sliding')
+```
+
+Example:
+
+```matlab
+B = im2col(reshape(1:16, 4, 4), [2 2], 'distinct')
+```
+
+Persian description (original help):
+
+> بازآرایی بلوک‌ها به ستون: 'distinct' بلوک‌های جدا را (با پد صفر تا مضرب بلوک) و 'sliding' پیش‌فرض هر همسایگی لغزان را ستونی می‌خواند و در ستون‌های B می‌نشاند؛ برای بانک پالایه و پردازش بلوکی است و col2im وارونه‌اش است.
+
+### `col2im`
+
+`col2im` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+A = col2im(B, [m n], [mm nn], 'distinct')
+```
+
+Example:
+
+```matlab
+A = col2im(im2col(reshape(1:16, 4, 4), [2 2], 'distinct'), [2 2], [4 4], 'distinct')
+```
+
+Persian description (original help):
+
+> وارونهٔ im2col: ستون‌های B را به بلوک‌های m در n در تصویر mm در nn برمی‌گرداند؛ 'distinct' رفت‌وبرگشت دقیق است و 'sliding' هم‌پوشانی‌ها را میانگین می‌گیرد.
+
+### `blockproc`
+
+`blockproc` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = blockproc(A, [m n], fun, 'BorderSize', [r c])
+```
+
+Example:
+
+```matlab
+B = blockproc(reshape(1:16, 4, 4), [2 2], @(b) mean(b.data(:)))
+```
+
+Persian description (original help):
+
+> اعمال fun به هر بلوک m در n: fun ساختاری با data و blockSize و border و location و imageSize می‌گیرد و خروجی بلوک‌ها کنار هم می‌نشینند. گزینه‌ها BorderSize و PadPartialBlocks و PadMethod و TrimBorder اند؛ بلوک ناقص لبه پیش‌فرض کوچک‌تر می‌ماند.
+
+### `nlfilter`
+
+`nlfilter` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = nlfilter(A, [m n], fun)
+```
+
+Example:
+
+```matlab
+B = nlfilter(ones(3), [3 3], @(x) sum(x(:)))
+```
+
+Persian description (original help):
+
+> پالایهٔ همسایگی کلی: fun روی هر همسایگی m در n با پد صفر لبه اعمال و اسکالر برگشتی در همان پیکسل نوشته می‌شود.
+
+### `colfilt`
+
+`colfilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = colfilt(A, [m n], 'sliding', fun)  یا  B = colfilt(A, [m n], 'distinct', fun)
+```
+
+Example:
+
+```matlab
+B = colfilt(ones(3), [3 3], 'sliding', @(x) mean(x, 1))
+```
+
+Persian description (original help):
+
+> پردازش ستونی بلوک‌ها: بلوک‌ها چون im2col ستون می‌شوند و fun یک‌جا روی ماتریس ستون‌ها اعمال می‌شود؛ در 'sliding' با پد صفر و خروجی بردار هم‌اندازهٔ تصویر، و در 'distinct' خروجی یا ماتریس بلوک‌ها یا بردار یک مقدار برای هر بلوک است.
+
+### `bestblk`
+
+`bestblk` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+siz = bestblk([m n], k)
+```
+
+Example:
+
+```matlab
+siz = bestblk([100 100], 50)
+```
+
+Persian description (original help):
+
+> بهترین اندازهٔ بلوک برای blockproc: هر بعد به کمترین شمار بلوک‌های نزدیک‌به‌هم‌اندازهٔ حداکثر k بخش می‌شود؛ bestblk([100 100], 50) برابر [50 50] است.
+
+### `watershed`
+
+`watershed` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+L = watershed(A, conn)
+```
+
+Example:
+
+```matlab
+L = watershed([0 1 2 1 0])
+```
+
+Persian description (original help):
+
+> تبدیل حوضهٔ آبریز: هر کمینهٔ ناحیه‌ای یک حوضه با برچسب مثبت می‌شود و پیکسل‌های خط‌الرأس میان حوضه‌ها 0 می‌گیرند؛ conn برابر 8 پیش‌فرض یا 4 یا ماتریس اتصال است. برای بخش‌بندی اشیای چسبیده روی گرادیان یا منفی فاصله به کار می‌رود و با imimposemin نشانگر می‌گیرد.
+
+### `imimposemin`
+
+`imimposemin` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imimposemin(I, BW, conn)
+```
+
+Example:
+
+```matlab
+J = imimposemin([0 2 1 2 0], [1 0 0 0 0] > 0)
+```
+
+Persian description (original help):
+
+> تحمیل کمینه: تصویر چنان اصلاح می‌شود که کمینهٔ ناحیه‌ای فقط در پیکسل‌های ناصفر BW بماند؛ نشانگرها -Inf می‌شوند و هر پیکسل دیگر تا کمترین ارتفاع سرریز در مسیر رسیدن به نشانگر بالا می‌رود. conn برابر 8 پیش‌فرض است.
+
+### `bwboundaries`
+
+`bwboundaries` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[B, L, N, A] = bwboundaries(BW, conn, 'holes')
+```
+
+Example:
+
+```matlab
+[B, L, N, A] = bwboundaries([0 0 0; 0 1 0; 0 0 0] > 0)
+```
+
+Persian description (original help):
+
+> ردیابی مرز اشیا و حفره‌ها: B سلول p در 1 از مختصات [row col] مرزها با اشیا نخست و حفره‌ها پس از آن است، L ماتریس برچسب اشیا و حفره‌ها، N شمار اشیا و A ماتریس مجاورت تنک والد-فرزند است که A(child,parent) برابر 1 است. گزینه 'noholes' مرز حفره‌ها را نمی‌آورد و conn برابر 8 پیش‌فرض است.
+
+### `bwarea`
+
+`bwarea` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+total = bwarea(BW)
+```
+
+Example:
+
+```matlab
+total = bwarea(ones(2) > 0)
+```
+
+Persian description (original help):
+
+> مساحت اشیای تصویر دودویی با وزن‌دهی الگوهای 2 در 2: صفر پیکسل روشن وزن 0، یک پیکسل 1/4، دو مجاور 1/2، دو قطری 3/4، سه پیکسل 7/8 و چهار پیکسل 1؛ از این رو خط قطری از خط افقی هم‌طول مساحت بیشتری می‌گیرد.
+
+### `bwskel`
+
+`bwskel` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+S = bwskel(BW, 'MinBranchLength', n)
+```
+
+Example:
+
+```matlab
+S = bwskel(ones(5) > 0)
+```
+
+Persian description (original help):
+
+> اسکلت‌سازی: اشیا تا اسکلت یک‌پیکسل‌پهنا با حفظ توپولوژی و نقطه‌های پایانی نازک می‌شوند؛ شاخه‌های کوتاه‌تر از MinBranchLength (پیش‌فرض 0) هرس می‌شوند.
+
+### `bwdistgeodesic`
+
+`bwdistgeodesic` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+D = bwdistgeodesic(BW, C, R, method)  یا  D = bwdistgeodesic(BW, seed, method)
+```
+
+Example:
+
+```matlab
+D = bwdistgeodesic(ones(3) > 0, 2, 2, 'chessboard')
+```
+
+Persian description (original help):
+
+> فاصلهٔ ژئودزیک درون پیش‌زمینه از بذرها: بذر با ستون C و سطر R یا تصویر بذر seed داده می‌شود؛ method برابر 'quasi-euclidean' پیش‌فرض با گام قطری sqrt(2)، یا 'cityblock'، یا 'chessboard' است. پس‌زمینه و ناحیهٔ نرسیدنی Inf می‌گیرد.
+
+### `bwlookup`
+
+`bwlookup` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+A = bwlookup(BW, lut)
+```
+
+Example:
+
+```matlab
+A = bwlookup(ones(3) > 0, makelut(@(x) sum(x(:)) >= 5, 3))
+```
+
+Persian description (original help):
+
+> عملیات همسایگی دودویی با جدول مراجعهٔ 16 یا 512 عضوی ساختهٔ makelut برای همسایگی 2 در 2 یا 3 در 3؛ بیرون تصویر صفر است و خروجی با جدول 0 و 1 منطقی می‌شود.
+
+### `makelut`
+
+`makelut` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+lut = makelut(fun, n)
+```
+
+Example:
+
+```matlab
+lut = makelut(@(x) sum(x(:)) >= 2, 2)
+```
+
+Persian description (original help):
+
+> ساخت جدول مراجعه برای bwlookup و applylut: fun روی هر همسایگی n در n دودویی (n برابر 2 یا 3 پیش‌فرض) اعمال و اسکالر برگشتی در بردار ستونی 16 یا 512 عضوی با ترتیب ستون‌به‌ستون همسایگی نوشته می‌شود.
+
+### `applylut`
+
+`applylut` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+A = applylut(BW, lut)
+```
+
+Example:
+
+```matlab
+A = applylut(ones(3) > 0, makelut(@(x) sum(x(:)) == 9, 3))
+```
+
+Persian description (original help):
+
+> صورت قدیمی bwlookup: عملیات همسایگی دودویی 2 در 2 یا 3 در 3 با جدول مراجعهٔ makelut.
+
+### `conndef`
+
+`conndef` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+conn = conndef(ndims, 'minimal')  یا  conn = conndef(ndims, 'maximal')
+```
+
+Example:
+
+```matlab
+conn = conndef(2, 'minimal')
+```
+
+Persian description (original help):
+
+> ماتریس اتصال: 'maximal' پیش‌فرض است؛ minimal فقط همسایه‌های وجهی و maximal همهٔ همسایه‌ها را در آرایهٔ 3 در هر بعد مشخص می‌کند و در conn توابع مورفولوژی به کار می‌رود.
+
+### `offsetstrel`
+
+`offsetstrel` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+SE = offsetstrel(offset)  یا  SE = offsetstrel('ball', r, h, n)
+```
+
+Example:
+
+```matlab
+SE = offsetstrel('ball', 1, 2)
+```
+
+Persian description (original help):
+
+> عنصر ساختاری غیرتخت با فیلدهای Offset و Dimensionality: صورت ماتریسی offset افزودهٔ هر همسایه است و 'ball' کره‌ای با شعاع r و ارتفاع بیشینهٔ h می‌سازد که بیرون کره -Inf است. imdilate و imerode و imopen و imclose این offsetها را در تصویر خاکستری اعمال می‌کنند.
+
+### `bwfill`
+
+`bwfill` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+BW2 = bwfill(BW, 'holes', conn)  یا  BW2 = bwfill(BW, locations, conn)
+```
+
+Example:
+
+```matlab
+BW2 = bwfill([1 1 1; 1 0 1; 1 1 1] > 0, 'holes')
+```
+
+Persian description (original help):
+
+> صورت قدیمی imfill: پرکردن حفره‌های تصویر دودویی یا ناحیه‌های پس‌زمینهٔ دربرگیرندهٔ مکان‌های [row col] داده‌شده.
+
+### `affine2d`
+
+`affine2d` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tform = affine2d(T)  یا  tform = affine2d()
+```
+
+Example:
+
+```matlab
+tform = affine2d([1 0 0; 0 1 0; 2 3 1])
+```
+
+Persian description (original help):
+
+> تبدیل آفین دوبعدی با ماتریس 3 در 3 و قرارداد سطر‌برداری [x y 1] * T؛ جابه‌جایی در T(3,1:2) است و ستون آخر T برابر [0; 0; 1] است. بی‌ورودی همانی است و فیلدهای T و Dimensionality دارد.
+
+### `projective2d`
+
+`projective2d` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tform = projective2d(T)  یا  tform = projective2d()
+```
+
+Example:
+
+```matlab
+tform = projective2d([1 0 0.1; 0 1 0; 0 0 1])
+```
+
+Persian description (original help):
+
+> تبدیل تصویری دوبعدی با ماتریس 3 در 3 نامنفرد و قرارداد سطر‌برداری [x y 1] * T با تقسیم بر مؤلفهٔ سوم؛ بی‌ورودی همانی است.
+
+### `imref2d`
+
+`imref2d` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+R = imref2d(imageSize)  یا  R = imref2d(imageSize, xWorldLimits, yWorldLimits)  یا  R = imref2d(imageSize, pixelExtentInWorldX, pixelExtentInWorldY)
+```
+
+Example:
+
+```matlab
+R = imref2d([4 5], [0 10], [0 8])
+```
+
+Persian description (original help):
+
+> ارجاع مکانی تصویر: حدهای جهان پیش‌فرض [0.5, numCols+0.5] و [0.5, numRows+0.5] است و فیلدهای XWorldLimits و YWorldLimits و ImageSize و PixelExtentInWorldX/Y و ImageExtentInWorldX/Y و XIntrinsicLimits/YIntrinsicLimits دارد.
+
+### `imwarp`
+
+`imwarp` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[B, RB] = imwarp(A, tform, interp, 'OutputView', RB, 'FillValues', fill)  یا  imwarp(A, RA, tform, ...)
+```
+
+Example:
+
+```matlab
+B = imwarp(ones(3), affine2d([1 0 0; 0 1 0; 1 0 1]), 'nearest', 'OutputView', imref2d([3 3]))
+```
+
+Persian description (original help):
+
+> پیچش هندسی تصویر با تبدیل affine2d یا projective2d و نمونه‌برداری وارونه؛ interp برابر 'nearest' یا 'linear' پیش‌فرض یا 'cubic' است، OutputView ارجاع imref2d یا 'same' یا 'full' پیش‌فرض (پوشش کامل تصویر تبدیل‌شده با همان وضوح) و FillValues مقدار بیرون تصویر با پیش‌فرض 0 است.
+
+### `fitgeotrans`
+
+`fitgeotrans` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tform = fitgeotrans(movingPoints, fixedPoints, transformationType)
+```
+
+Example:
+
+```matlab
+tform = fitgeotrans([0 0; 1 0; 0 1], [2 3; 4 3; 2 5], 'affine')
+```
+
+Persian description (original help):
+
+> برازش تبدیل از جفت نقطه‌های کنترلی N در 2: نوع 'nonreflectivesimilarity' و 'similarity' با دست‌کم 2 جفت، 'affine' با دست‌کم 3 جفت و 'projective' با دست‌کم 4 جفت؛ روی نقطه‌های دقیق، تبدیل دقیق بازیابی می‌شود.
+
+### `transformPointsForward`
+
+`transformPointsForward` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[x, y] = transformPointsForward(tform, u, v)  یا  pts = transformPointsForward(tform, [u v])
+```
+
+Example:
+
+```matlab
+[x, y] = transformPointsForward(affine2d([1 0 0; 0 1 0; 2 3 1]), 1, 1)
+```
+
+Persian description (original help):
+
+> اعمال تبدیل بر نقطه‌ها با قرارداد سطر‌برداری [x y 1] * T؛ صورت ماتریسی N در 2 همان شکل را برمی‌گرداند.
+
+### `transformPointsInverse`
+
+`transformPointsInverse` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[u, v] = transformPointsInverse(tform, x, y)  یا  pts = transformPointsInverse(tform, [x y])
+```
+
+Example:
+
+```matlab
+[u, v] = transformPointsInverse(affine2d([1 0 0; 0 1 0; 2 3 1]), 3, 4)
+```
+
+Persian description (original help):
+
+> اعمال وارونهٔ تبدیل بر نقطه‌ها؛ وارونهٔ transformPointsForward است.
+
+### `invert`
+
+`invert` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tformInv = invert(tform)
+```
+
+Example:
+
+```matlab
+tformInv = invert(affine2d([2 0 0; 0 2 0; 1 -1 1]))
+```
+
+Persian description (original help):
+
+> وارونهٔ تبدیل affine2d یا projective2d با معکوس ماتریس T.
+
+### `outputLimits`
+
+`outputLimits` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[xLimitsOut, yLimitsOut] = outputLimits(tform, xLimitsIn, yLimitsIn)
+```
+
+Example:
+
+```matlab
+[xl, yl] = outputLimits(affine2d([2 0 0; 0 2 0; 1 -1 1]), [0.5 4.5], [0.5 3.5])
+```
+
+Persian description (original help):
+
+> حدهای خروجی تبدیل برای مستطیل ورودی با حدهای داده‌شده، از چهار گوشهٔ تبدیل‌شده.
+
+### `intrinsicToWorld`
+
+`intrinsicToWorld` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[xWorld, yWorld] = intrinsicToWorld(R, xIntrinsic, yIntrinsic)
+```
+
+Example:
+
+```matlab
+[xw, yw] = intrinsicToWorld(imref2d([4 5], [0 10], [0 8]), 1, 1)
+```
+
+Persian description (original help):
+
+> بدل مختصات ذاتی پیکسل (مرکز پیکسل‌ها در عدد صحیح) به مختصات جهان ارجاع imref2d.
+
+### `worldToIntrinsic`
+
+`worldToIntrinsic` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[xIntrinsic, yIntrinsic] = worldToIntrinsic(R, xWorld, yWorld)
+```
+
+Example:
+
+```matlab
+[xi, yi] = worldToIntrinsic(imref2d([4 5], [0 10], [0 8]), 9, 7)
+```
+
+Persian description (original help):
+
+> بدل مختصات جهان به مختصات ذاتی پیکسل ارجاع imref2d؛ وارونهٔ intrinsicToWorld است.
+
+### `maketform`
+
+`maketform` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tform = maketform('affine', T)  یا  maketform('projective', T)  یا  maketform('composite', t1, t2)
+```
+
+Example:
+
+```matlab
+tform = maketform('affine', [1 0; 0 1; 2 3])
+```
+
+Persian description (original help):
+
+> ساخت ساختار تبدیل قدیمی با فیلدهای ndims_in و ndims_out و forward_fcn و inverse_fcn و tdata؛ T آفین 3 در 2 یا 3 در 3 و تصویری 3 در 3 است و composite تبدیل‌ها را به ترتیب اعمال می‌کند.
+
+### `tformfwd`
+
+`tformfwd` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[x, y] = tformfwd(tform, u, v)  یا  pts = tformfwd(tform, [u v])
+```
+
+Example:
+
+```matlab
+[x, y] = tformfwd(maketform('affine', [1 0; 0 1; 2 3]), 1, 1)
+```
+
+Persian description (original help):
+
+> اعمال ساختار maketform یا affine2d بر نقطه‌ها در جهت پیشرو.
+
+### `tforminv`
+
+`tforminv` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[u, v] = tforminv(tform, x, y)  یا  pts = tforminv(tform, [x y])
+```
+
+Example:
+
+```matlab
+[u, v] = tforminv(maketform('affine', [1 0; 0 1; 2 3]), 3, 4)
+```
+
+Persian description (original help):
+
+> اعمال ساختار maketform یا affine2d بر نقطه‌ها در جهت وارونه.
+
+### `imtransform`
+
+`imtransform` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[B, xdata, ydata] = imtransform(A, tform, interp, 'XData', xd, 'YData', yd, 'Size', sz, 'FillValues', fill)
+```
+
+Example:
+
+```matlab
+B = imtransform(ones(3), maketform('affine', [1 0; 0 1; 1 0]), 'nearest', 'XData', [1 3], 'YData', [1 3], 'Size', [3 3])
+```
+
+Persian description (original help):
+
+> پیچش هندسی قدیمی با مختصات مرکز پیکسل صحیح؛ interp برابر 'nearest' یا 'bilinear' پیش‌فرض یا 'bicubic' است و XData و YData بازهٔ مرکز پیکسل‌های خروجی و Size اندازهٔ خروجی [numRows numCols] است.
+
+### `imgradientxy`
+
+`imgradientxy` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Gx, Gy] = imgradientxy(I, method)
+```
+
+Example:
+
+```matlab
+[Gx, Gy] = imgradientxy([0 1 2; 0 1 2; 0 1 2])
+```
+
+Persian description (original help):
+
+> گرادیان جهت‌دار تصویر خاکستری: method برابر 'sobel' پیش‌فرض یا 'prewitt' یا 'central' یا 'intermediate' است؛ کرنل سوبل و پرویت نرمال نمی‌شود (شیب واحد در x مقدار Gx برابر 8 و 6 می‌دهد) و لبه‌ها با تکرار پیکسل مرزی پر می‌شوند. Gx در راستای ستون و Gy در راستای سطر رو به پایین است.
+
+### `entropyfilt`
+
+`entropyfilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = entropyfilt(I, nhood)
+```
+
+Example:
+
+```matlab
+J = entropyfilt([0 0 1; 0 0 1; 0 0 1], ones(3))
+```
+
+Persian description (original help):
+
+> آنتروپی محلی هر پیکسل روی همسایگی nhood با پیش‌فرض ones(9) و پد متقارن؛ آنتروپی ‎-sum(p.*log2(p))‎ بیت روی هیستوگرام 256 خانه‌ای است و nhood در هر بعد فرد است.
+
+### `ordfilt2`
+
+`ordfilt2` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = ordfilt2(A, order, domain, S, padopt)
+```
+
+Example:
+
+```matlab
+B = ordfilt2(reshape(1:9, 3, 3)', 5, ones(3))
+```
+
+Persian description (original help):
+
+> پالایهٔ آمارهٔ ترتیبی: هر عنصر با orderامین عنصر مرتب‌شدهٔ همسایه‌های ناصفر domain جایگزین می‌شود؛ S آفست جمعی هم‌اندازهٔ domain است (برای ریخت‌شناسی خاکستری) و padopt برابر 'zeros' پیش‌فرض یا 'symmetric' است. ordfilt2(A,5,ones(3)) میانه و order برابر 1 و 9 کمینه و بیشینه است.
+
+### `modefilt`
+
+`modefilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = modefilt(I, nhood)
+```
+
+Example:
+
+```matlab
+J = modefilt([1 1 2; 1 2 2; 3 3 3])
+```
+
+Persian description (original help):
+
+> پالایهٔ مد محلی روی همسایگی nhood با پیش‌فرض ones(3) و پد متقارن؛ در تساوی شمارش کوچک‌ترین مقدار برنده است.
+
+### `integralImage`
+
+`integralImage` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = integralImage(I)
+```
+
+Example:
+
+```matlab
+J = integralImage([1 2; 3 4])
+```
+
+Persian description (original help):
+
+> تصویر انتگرالی: هر پیکسل جمع همهٔ پیکسل‌های بالا و چپ خودش است و سطر و ستون نخست صفر پد می‌شود، پس خروجی یک سطر و ستون بزرگ‌تر است و جمع هر مستطیل با چهار مراجعه به دست می‌آید. جهت 'tilted' در تراز نیست.
+
+### `integralBoxFilter`
+
+`integralBoxFilter` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = integralBoxFilter(intImage, filterSize, 'NormalizationFactor', f)
+```
+
+Example:
+
+```matlab
+B = integralBoxFilter(integralImage(reshape(1:9, 3, 3)'), 3)
+```
+
+Persian description (original help):
+
+> پالایهٔ جعبه‌ای روی تصویر انتگرالی با filterSize فرد پیش‌فرض 3؛ فقط بخش بی‌پد برگردانده می‌شود، پس خروجی filterSize سطر و ستون از تصویر انتگرالی کوچک‌تر است و پیش‌فرض میانگین محلی است (NormalizationFactor برابر 1 جمع محلی می‌دهد).
+
+### `imguidedfilter`
+
+`imguidedfilter` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = imguidedfilter(A, G, 'NeighborhoodSize', [5 5], 'DegreeOfSmoothing', eps)
+```
+
+Example:
+
+```matlab
+B = imguidedfilter(0.3 * ones(5))
+```
+
+Persian description (original help):
+
+> پالایهٔ هدایت‌شدهٔ لبه‌نگهدار با مدل خطی محلی نسبت به تصویر راهنما G (بی G خودهدایت)؛ NeighborhoodSize پیش‌فرض [5 5] و DegreeOfSmoothing پیش‌فرض 0.01 برای تصویر double است و آستانهٔ نرم واریانس همسایگی است.
+
+### `imbilatfilt`
+
+`imbilatfilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imbilatfilt(I, degreeOfSmoothing, spatialSigma, 'NeighborhoodSize', n)
+```
+
+Example:
+
+```matlab
+J = imbilatfilt(0.4 * ones(4))
+```
+
+Persian description (original help):
+
+> پالایهٔ دوطرفهٔ گاوسی لبه‌نگهدار: degreeOfSmoothing واریانس کرنل دامنه با پیش‌فرض 0.01 و spatialSigma انحراف معیار کرنل مکانی با پیش‌فرض 1 است و NeighborhoodSize پیش‌فرض 2*ceil(2*spatialSigma)+1 فرد است.
+
+### `imdiffusefilt`
+
+`imdiffusefilt` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = imdiffusefilt(I, 'GradientThreshold', k, 'NumberOfIterations', n, 'Connectivity', c, 'ConductionMethod', m)
+```
+
+Example:
+
+```matlab
+J = imdiffusefilt([0 0 1 1; 0 0 1 1; 0 0 1 1], 'GradientThreshold', 0.01)
+```
+
+Persian description (original help):
+
+> پخش ناهمسانگرد پرونا-مالیک روی تصویر خاکستری: NumberOfIterations پیش‌فرض 5، Connectivity برابر 'maximal' پیش‌فرض (8 همسایه) یا 'minimal' (4 همسایه)، ConductionMethod برابر 'exponential' پیش‌فرض یا 'quadratic' و GradientThreshold پیش‌فرض 0.1 (ده درصد دامنهٔ double) اسکالر یا بردار به طول تکرارهاست؛ گام زمانی 1/7 یا 1/4 و مرز نیومن است.
+
+### `imhistmatch`
+
+`imhistmatch` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[J, hgram] = imhistmatch(I, ref, nbins)
+```
+
+Example:
+
+```matlab
+[J, h] = imhistmatch([0 0.5; 0.5 1], [0 0; 0 1], 3)
+```
+
+Persian description (original help):
+
+> تطبیق هیستوگرام تصویر با تصویر مرجع از راه هیستوگرام تجمعی روی nbins خانهٔ هم‌فاصله در [0, 1] با پیش‌فرض 64؛ hgram شمارش خانه‌های مرجع است و برای I رنگی و ref خاکستری هر کانال با همان هیستوگرام تطبیق می‌یابد.
+
+### `adaptthresh`
+
+`adaptthresh` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+T = adaptthresh(I, sensitivity, 'NeighborhoodSize', sz, 'ForegroundPolarity', p, 'Statistic', s)
+```
+
+Example:
+
+```matlab
+T = adaptthresh(0.5 * ones(4))
+```
+
+Persian description (original help):
+
+> آستانهٔ تطبیقی محلی برای imbinarize: آمارهٔ محلی 'mean' پیش‌فرض یا 'median' یا 'gaussian' روی NeighborhoodSize با پیش‌فرض 2*floor(size(I)/16)+1 در ضریب مقیاس ضرب می‌شود؛ sensitivity پیش‌فرض 0.5 میان 0 و 1 است و ضریب برای پیش‌زمینهٔ 'bright' برابر 1.6-sensitivity و برای 'dark' برابر 0.4+sensitivity است و T در [0, 1] بریده می‌شود.
+
+### `deconvlucy`
+
+`deconvlucy` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = deconvlucy(I, psf, iter, dampar, weight, readout, subsample)
+```
+
+Example:
+
+```matlab
+J = deconvlucy(0.5 * ones(8), [0 1 0; 1 4 1; 0 1 0] / 8)
+```
+
+Persian description (original help):
+
+> واپیچش لوسی-ریچاردسون برای تصویر تار با PSF معلوم: iter پیش‌فرض 10 تکرار است، dampar آستانهٔ میرایی نویز با پیش‌فرض 0 (بی‌میرایی) است و تکرار پیکسل‌هایی که تغییرشان از آستانه کمتر است سرکوب می‌شود، weight وزن هر پیکسل با پیش‌فرض یک است (پیکسل با وزن صفر در بازسازی نادیده گرفته می‌شود) و readout نویز افزایشی دوربین با پیش‌فرض 0 است. subsample جز 1 در تراز نیست. خروجی نامنفی است و تصویر ثابت زیر PSF نرمال ثابت می‌ماند.
+
+### `deconvwnr`
+
+`deconvwnr` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = deconvwnr(I, psf, nsr)
+```
+
+Example:
+
+```matlab
+J = deconvwnr(ones(4), 1, 1)
+```
+
+Persian description (original help):
+
+> واپیچش وینر: در حوزهٔ فرکانس conj(H)./(|H|.^2+nsr) که H تبدیل PSF است. nsr نسبت توان نویز به سیگنال با پیش‌فرض 0 است (فیلتر وارونهٔ ایده‌آل) و اسکالر یا آرایهٔ طیفی هم‌اندازهٔ تصویر است. با PSF دلتا و nsr برابر 1 خروجی نصف تصویر است.
+
+### `deconvreg`
+
+`deconvreg` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[J, lagra] = deconvreg(I, psf, noisepower, lrange, regop)
+```
+
+Example:
+
+```matlab
+[J, lag] = deconvreg(0.5 * ones(8), [0 1 0; 1 4 1; 0 1 0] / 8, [], 2.5)
+```
+
+Persian description (original help):
+
+> واپیچش منظم کمترین مربعات مقید با حفظ همواری: در حوزهٔ فرکانس conj(H)./(|H|.^2+lagra*|R|.^2) که R عملگر منظم‌ساز با پیش‌فرض لاپلاسین [0 -1 0; -1 4 -1; 0 -1 0] است. noisepower توان نویز افزایشی با پیش‌فرض 0 است و lagra در بازهٔ lrange با پیش‌فرض [1e-9 1e9] چنان برگزیده می‌شود که توان باقیمانده برابر noisepower شود؛ lrange اسکالر خود ضریب لاگرانژ است و noisepower نادیده گرفته می‌شود.
+
+### `edgetaper`
+
+`edgetaper` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+J = edgetaper(I, psf)
+```
+
+Example:
+
+```matlab
+J = edgetaper(reshape(1:64, 8, 8)' / 64, [0 1 0; 1 4 1; 0 1 0] / 8)
+```
+
+Persian description (original help):
+
+> باریک‌کردن ناپیوستگی لبه‌های تصویر پیش از واپیچش: J ترکیب وزن‌دار تصویر و نسخهٔ تار دایره‌ای آن است و وزن از خودهمبستگی PSF می‌آید، در مرکز 1 و رو به لبه‌ها کاهنده، تا زنگ‌زنی تبدیل فوریه کم شود. اندازهٔ PSF از نصف تصویر در هیچ بعدی بیشتر نمی‌شود و PSF نرمال می‌شود.
+
+### `psf2otf`
+
+`psf2otf` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+otf = psf2otf(psf, outSize)
+```
+
+Example:
+
+```matlab
+otf = psf2otf([0 1 0; 1 4 1; 0 1 0] / 8, [8 8])
+```
+
+Persian description (original help):
+
+> تبدیل تابع پخش نقطه‌ای به تابع انتقال نوری: PSF تا outSize با پیش‌فرض اندازهٔ خود PSF پد می‌شود، مرکزش به مبدأ می‌رود و FFT دوبعدی گرفته می‌شود. PSF دلتا OTF یکسان 1 می‌دهد و جملهٔ DC برابر جمع PSF است.
+
+### `otf2psf`
+
+`otf2psf` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+psf = otf2psf(otf, outSize)
+```
+
+Example:
+
+```matlab
+psf = otf2psf(ones(4), [1 1])
+```
+
+Persian description (original help):
+
+> وارونهٔ psf2otf: IFFT دوبعدی OTF گرفته، مرکز به جای خود برگردانده و مرکز outSize با پیش‌فرض اندازهٔ OTF بریده می‌شود، چنان‌که otf2psf(psf2otf(psf, [8 8]), [3 3]) خود psf سه‌درسه را برمی‌گرداند.
+
+### `hough`
+
+`hough` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[H, theta, rho] = hough(BW, 'Theta', t, 'RhoResolution', r)
+```
+
+Example:
+
+```matlab
+BW = zeros(10); BW(:, 4) = 1; [H, T, R] = hough(BW)
+```
+
+Persian description (original help):
+
+> تبدیل هاف استاندارد تصویر دودویی برای آشکارسازی خط: rho = x*cos(theta) + y*sin(theta) با مبدأ در مرکز پیکسل بالا-چپ (x ستون منهای 1 و y سطر منهای 1) و theta درجه در بازهٔ [-90, 90) با پیش‌فرض -90:89 است. RhoResolution پیش‌فرض 1 است و خانه‌های rho از -diagonal تا diagonal با diagonal = RhoResolution*ceil(D/RhoResolution) و D = sqrt((rows-1)^2+(cols-1)^2) چیده می‌شوند؛ ThetaResolution قدیمی نیز پذیرفته است. ستون عمودی در ستون 4 تصویر 10در10 در خانهٔ theta برابر 0 و rho برابر 3 ده رأی می‌نشاند.
+
+### `houghpeaks`
+
+`houghpeaks` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+peaks = houghpeaks(H, numpeaks, 'Threshold', t, 'NHoodSize', sz)
+```
+
+Example:
+
+```matlab
+BW = zeros(20); BW(:, 5) = 1; [H, T, R] = hough(BW); P = houghpeaks(H)
+```
+
+Persian description (original help):
+
+> قله‌های ماتریس هاف: numpeaks پیش‌فرض 1 و Threshold پیش‌فرض 0.5*max(H(:)) است و پس از هر قله همسایگی NHoodSize با پیش‌فرض کوچک‌ترین اعداد فرد بزرگ‌تر یا مساوی size(H)/50 صفر می‌شود تا قلهٔ تکراری نیاید. خروجی ماتریس دو ستونی [row col] خانه‌های H به ترتیب نزولی رأی است و بی قلهٔ بالای آستانه تهی برمی‌گردد.
+
+### `houghlines`
+
+`houghlines` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+lines = houghlines(BW, theta, rho, peaks, 'FillGap', g, 'MinLength', l)
+```
+
+Example:
+
+```matlab
+BW = zeros(30, 10); BW(:, 4) = 1; [H, T, R] = hough(BW); L = houghlines(BW, T, R, houghpeaks(H))
+```
+
+Persian description (original help):
+
+> پاره‌خط‌های متناظر با خانه‌های peaks در تبدیل هاف: FillGap پیش‌فرض 20 و MinLength پیش‌فرض 40 است؛ پاره‌های هم‌خط با شکاف کمتر از FillGap یکی می‌شوند و کوتاه‌تر از MinLength حذف می‌گردند. خروجی آرایهٔ ساختاری با فیلدهای point1 و point2 به صورت [x y] یک‌مبنای تصویر و theta و rho خانه است.
+
+### `imfindcircles`
+
+`imfindcircles` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[centers, radii, metric] = imfindcircles(A, radiusRange, 'ObjectPolarity', p, 'Sensitivity', s)
+```
+
+Example:
+
+```matlab
+[X, Y] = meshgrid(1:41, 1:41); A = double((X-21).^2 + (Y-19).^2 <= 36); [C, r] = imfindcircles(A, [5 8])
+```
+
+Persian description (original help):
+
+> آشکارسازی دایره با هاف دایره‌ای و رأی جهت گرادیان: شعاع اسکالر یا بازهٔ [rmin rmax] است، ObjectPolarity پیش‌فرض 'bright' (دایرهٔ روشن بر زمینهٔ تیره) و Sensitivity پیش‌فرض 0.85 میان 0 و 1 است و آستانهٔ پذیرش کسر 1-Sensitivity از محیط رأی‌دهنده به مرکز است. EdgeThreshold پیش‌فرض آستانهٔ اوتسو روی اندازهٔ گرادیان نرمال است و Method هر دو 'PhaseCode' و 'TwoStage' را بر همان انباره می‌پذیرد. centers به صورت [x y] یک‌مبنا و metric کسر رأی محیط با سقف 1 است.
+
+### `corner`
+
+`corner` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = corner(I, method, N, 'QualityLevel', q, 'SensitivityFactor', k)
+```
+
+Example:
+
+```matlab
+I = zeros(21); I(6:16, 6:16) = 1; C = corner(I)
+```
+
+Persian description (original help):
+
+> آشکارسازی گوشهٔ تصویر خاکستری: method پیش‌فرض 'Harris' یا 'MinimumEigenvalue' است و C ماتریس [x y] قوی‌ترین گوشه‌ها تا N با پیش‌فرض 200 است. QualityLevel پیش‌فرض 0.01 کسر کمینهٔ سنجهٔ بیشینه و SensitivityFactor پیش‌فرض 0.04 ضریب k در det(M)-k*trace(M)^2 فقط برای هریس است. FilterCoefficients بردار هموارساز گاوسی با پیش‌فرض طول 5 و sigma برابر 1.5 است و FilterSize نیز در تراز پذیرفته است. مربع سفید سطر و ستون 6:16 بر زمینهٔ سیاه چهار گوشهٔ (6,6) و (16,6) و (6,16) و (16,16) می‌دهد.
+
+### `detectHarrisFeatures`
+
+`detectHarrisFeatures` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+points = detectHarrisFeatures(I, 'MinQuality', q, 'FilterSize', fs, 'ROI', roi)
+```
+
+Example:
+
+```matlab
+I = zeros(21); I(6:16, 6:16) = 1; pts = detectHarrisFeatures(I); P = pts.Location
+```
+
+Persian description (original help):
+
+> گوشه‌های هریس-استیفنز با سنجهٔ det(M)-0.04*trace(M)^2: FilterSize پیش‌فرض 5 فرد دست‌کم 3 با sigma برابر FilterSize/3 و MinQuality پیش‌فرض 0.01 کسر سنجهٔ بیشینه است و ROI مستطیل [x y width height] است. خروجی در تراز ساختاری با Location به صورت [x y] و Metric نزولی و Count است، به جای cornerPoints. تصویر ثابت و لبهٔ راست گوشه ندارند.
+
+### `detectMinEigenFeatures`
+
+`detectMinEigenFeatures` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+points = detectMinEigenFeatures(I, 'MinQuality', q, 'FilterSize', fs, 'ROI', roi)
+```
+
+Example:
+
+```matlab
+I = zeros(21); I(6:16, 6:16) = 1; pts = detectMinEigenFeatures(I, 'FilterSize', 3); P = pts.Location
+```
+
+Persian description (original help):
+
+> گوشه‌های شی-توماسی با سنجهٔ کوچک‌ترین مقدار ویژهٔ تانسور ساختار: FilterSize پیش‌فرض 5 با sigma برابر FilterSize/3 و MinQuality پیش‌فرض 0.01 و ROI مستطیل [x y width height] است. خروجی ساختاری با Location و Metric نزولی و Count است. با FilterSize برابر 3 مربع سفید 6:16 چهار گوشهٔ دقیق خود را می‌دهد.
+
+### `detectFASTFeatures`
+
+`detectFASTFeatures` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+points = detectFASTFeatures(I, 'MinQuality', q, 'MinContrast', c, 'ROI', roi)
+```
+
+Example:
+
+```matlab
+I = zeros(21); I(6:16, 6:16) = 1; pts = detectFASTFeatures(I); P = pts.Location
+```
+
+Persian description (original help):
+
+> گوشه‌های FAST: دست‌کم 9 پیکسل پیوسته از 16 پیکسل دایرهٔ شعاع 3 باید به اندازهٔ MinContrast با پیش‌فرض 0.2 روشن‌تر یا تیره‌تر از مرکز باشند؛ MinContrast کسر مقیاس شدت است (1 برای تصویر [0,1] و دامنه برای مقیاس بزرگ‌تر، چون ردهٔ uint8 در تراز نیست). MinQuality پیش‌فرض 0.01 و ROI مستطیل [x y width height] است و خروجی ساختاری با Location و Metric و Count است. گوشهٔ مربع سفید کمان تیرهٔ 11 پیکسلی دارد.
+
+### `extractFeatures`
+
+`extractFeatures` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[features, validPoints] = extractFeatures(I, points, 'Method', 'Block', 'BlockSize', bs)
+```
+
+Example:
+
+```matlab
+I = zeros(21); I(6:16, 6:16) = 1; [F, V] = extractFeatures(I, [6 6; 16 16], 'BlockSize', 5)
+```
+
+Persian description (original help):
+
+> استخراج توصیف‌گر همسایگی مربعی: BlockSize پیش‌فرض 11 فرد است و فقط بلوک‌های کاملاً درون تصویر برمی‌گردند، پس validPoints می‌تواند کمتر از points باشد. هر توصیف‌گر وصلهٔ میانگین‌زدوده و نرم‌واحد است؛ points ماتریس [x y] یا ساختار Location گوشه‌یاب است و validPoints همان صورت را نگه می‌دارد. در تراز فقط 'Block' هست و 'Auto' به همان می‌رود؛ FREAK و SURF و BRISK و ORB و KAZE و SIFT با نام رد می‌شوند.
+
+### `matchFeatures`
+
+`matchFeatures` belongs to the Image processing group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[indexPairs, matchmetric] = matchFeatures(features1, features2, 'MatchThreshold', t, 'MaxRatio', r, 'Metric', m, 'Unique', u)
+```
+
+Example:
+
+```matlab
+[pairs, metric] = matchFeatures([1 0; 0 1], [0 1; 1 0])
+```
+
+Persian description (original help):
+
+> تطبیق نزدیک‌ترین همسایهٔ توصیف‌گرها پس از نرم‌واحدکردن سطرها: Metric پیش‌فرض 'SSD' با دامنهٔ [0,4] یا 'SAD' با دامنهٔ [0, 2*sqrt(N)] است، MatchThreshold پیش‌فرض 1.0 درصد آن دامنه و MaxRatio پیش‌فرض 0.6 نسبت فاصلهٔ بهترین به دومین بهترین برای رد تطبیق مبهم و Unique پیش‌فرض false برای نگه‌داشتن تطبیق‌های دوسویهٔ بهترین است. Method هر دو 'Exhaustive' و 'Approximate' در تراز جست‌وجوی کامل می‌کنند.
 
 ### `imresize`
 
@@ -10125,6 +20007,132 @@ Persian description (original help):
 
 > کشیدگی: گشتاور چهارم مرکزی بر مربع واریانس جمعیتی؛ نرمال 3 است (نه صفر). flag=1 پیش‌فرض و flag=0 برآورد بی‌اریب است.
 
+### `range`
+
+`range` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+r = range(A)  یا  r = range(A, dim)  یا  range(A, 'all', 'omitnan')
+```
+
+Example:
+
+```matlab
+r = range([1 5 3; 2 2 9])
+```
+
+Persian description (original help):
+
+> دامنهٔ مقادیر: بیشینه منهای کمینه روی نخستین بعد ناتکی، یا dim و vecdim و 'all'؛ NaN پیش‌فرض پاسخ را NaN می‌کند مگر 'omitnan'.
+
+### `mad`
+
+`mad` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = mad(A)  یا  y = mad(A, 1)  یا  mad(A, 0, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+y = mad([1 2 10], 1)
+```
+
+Persian description (original help):
+
+> انحراف مطلق: پرچم 0 (پیش‌فرض) میانگین |A - mean(A)| و پرچم 1 میانهٔ |A - median(A)| است؛ روی نخستین بعد ناتکی یا dim و 'all' کار می‌کند.
+
+### `geomean`
+
+`geomean` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+m = geomean(A)  یا  m = geomean(A, dim)  یا  geomean(A, 'all', 'omitnan')
+```
+
+Example:
+
+```matlab
+m = geomean([2 8])
+```
+
+Persian description (original help):
+
+> میانگین هندسی exp(mean(log(A))) روی نخستین بعد ناتکی یا dim و vecdim و 'all'؛ صفر پاسخ را صفر می‌کند و جفت منفی ریشهٔ منفی را می‌دهد.
+
+### `harmmean`
+
+`harmmean` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+m = harmmean(A)  یا  m = harmmean(A, dim)  یا  harmmean(A, 'all', 'omitnan')
+```
+
+Example:
+
+```matlab
+m = harmmean([1 2 4])
+```
+
+Persian description (original help):
+
+> میانگین همساز n/sum(1./A) روی نخستین بعد ناتکی یا dim و vecdim و 'all'؛ صفر در داده پاسخ را صفر می‌کند.
+
+### `trimmean`
+
+`trimmean` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+m = trimmean(A, percent)  یا  m = trimmean(A, percent, 'floor')  یا  trimmean(A, percent, dim)
+```
+
+Example:
+
+```matlab
+m = trimmean([ones(1,6) 100], 25)
+```
+
+Persian description (original help):
+
+> میانگین بریده: از هر سر k = n*(percent/100)/2 مقدار کنار می‌رود؛ k پیش‌فرض به نزدیک‌ترین عدد صحیح گرد می‌شود، با 'floor' پایین و با 'weighted' با وزن کسری مرزها. روی نخستین بعد ناتکی یا dim و 'all' کار می‌کند.
+
+### `zscore`
+
+`zscore` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Z, mu, sigma] = zscore(A)  یا  zscore(A, 1)  یا  zscore(A, 0, dim, 'omitnan')
+```
+
+Example:
+
+```matlab
+[Z, mu, sigma] = zscore([1 2 3])
+```
+
+Persian description (original help):
+
+> استانداردسازی (A - mu)/sigma روی نخستین بعد ناتکی یا dim و 'all'؛ پرچم 0 انحراف معیار نمونه‌ای (N-1) و پرچم 1 جمعیتی (N) است و دادهٔ ثابت Z صفر می‌دهد.
+
+### `moment`
+
+`moment` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+m = moment(A, order)  یا  m = moment(A, order, dim)  یا  moment(A, order, 'all', 'omitnan')
+```
+
+Example:
+
+```matlab
+m = moment([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> گشتاور مرکزی مرتبهٔ order: میانگین (A - mean(A)).^order روی نخستین بعد ناتکی یا dim و 'all'؛ مرتبهٔ 1 صفر و مرتبهٔ 2 واریانس جمعیتی است.
+
 ### `cov`
 
 `cov` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
@@ -10754,6 +20762,1338 @@ pd = fitdist([2 4 4 4 5 5 7 9], 'Normal')
 Persian description (original help):
 
 > برازش بیشینهٔ درست‌نمایی توزیع به داده: 'Normal' و 'Exponential' و 'Weibull' و 'Gamma' و 'Lognormal' و 'Beta' و 'Poisson' و 'Uniform'. pd ساختار است: DistributionName و ParameterNames و ParameterValues و Params و NLogL و Mean و Variance؛ sigma نرمال برآورد MLE با مخرج n است.
+
+### `normfit`
+
+`normfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[muhat, sigmahat, muci, sigmaci] = normfit(x, alpha, censoring, freq)
+```
+
+Example:
+
+```matlab
+[mu, sg, muci] = normfit([1 2 3 4 5])
+```
+
+Persian description (original help):
+
+> برازش نرمال: muhat میانگین نمونه و sigmahat انحراف معیار با مخرج n-1 است و بازه‌ها با t و خی‌دو در سطح 1-alpha (پیش‌فرض 0.05) ساخته می‌شوند؛ censoring یک یعنی سانسور راست و آنگاه برآورد MLE است و freq شمار تکرار هر مشاهده است.
+
+### `expfit`
+
+`expfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[muhat, muci] = expfit(x, alpha, censoring, freq)
+```
+
+Example:
+
+```matlab
+[mu, ci] = expfit([1 2 3 4])
+```
+
+Persian description (original help):
+
+> برازش نمایی: muhat میانگین (با سانسور: مجموع زمان بر شمار خرابی دیده‌شده) و muci بازهٔ دقیق خی‌دو با 2r درجهٔ آزادی است.
+
+### `poissfit`
+
+`poissfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[lambdahat, lambdaci] = poissfit(x, alpha)
+```
+
+Example:
+
+```matlab
+[lam, ci] = poissfit([1 2 3 4])
+```
+
+Persian description (original help):
+
+> برازش پواسون به شمارش‌ها: lambdahat میانگین نمونه و lambdaci بازهٔ دقیق خی‌دو است.
+
+### `unifit`
+
+`unifit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[ahat, bhat, aci, bci] = unifit(x, alpha)
+```
+
+Example:
+
+```matlab
+[a, b, aci, bci] = unifit([2 5 3 9 4])
+```
+
+Persian description (original help):
+
+> برازش یکنواخت: ahat کمینه و bhat بیشینهٔ نمونه و بازه‌ها از محور دقیق دامنه ساخته می‌شوند چنان‌که aci سقفش خود ahat و bci کفش خود bhat است.
+
+### `gamfit`
+
+`gamfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[parmhat, parmci] = gamfit(x, alpha, censoring, freq)
+```
+
+Example:
+
+```matlab
+[parm, ci] = gamfit([0.5 1.2 2 3.1 0.8])
+```
+
+Persian description (original help):
+
+> برازش گامای بیشینهٔ درست‌نمایی: parmhat سطر [a b] شکل و مقیاس و parmci بازهٔ مجانبی از اطلاعات مشاهده‌شده است؛ سانسور راست و freq پذیرفته‌اند.
+
+### `betafit`
+
+`betafit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[parmhat, parmci] = betafit(x, alpha)
+```
+
+Example:
+
+```matlab
+[parm, ci] = betafit([0.2 0.5 0.7 0.4 0.9])
+```
+
+Persian description (original help):
+
+> برازش بتای بیشینهٔ درست‌نمایی به دادهٔ میان 0 و 1: parmhat سطر [a b] و parmci بازهٔ مجانبی از اطلاعات مشاهده‌شده است.
+
+### `lognfit`
+
+`lognfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[muhat, sigmahat, muci, sigmaci] = lognfit(x, alpha, censoring, freq)
+```
+
+Example:
+
+```matlab
+[mu, sg] = lognfit(exp([0 1 2]))
+```
+
+Persian description (original help):
+
+> برازش لگ‌نرمال: همان normfit روی log داده؛ muhat و sigmahat پارامترهای لگاریتم‌اند نه میانگین خود داده.
+
+### `binofit`
+
+`binofit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[phat, pci] = binofit(x, n, alpha)
+```
+
+Example:
+
+```matlab
+[p, ci] = binofit(3, 10)
+```
+
+Persian description (original help):
+
+> برازش دوجمله‌ای: phat برابر x/n و pci بازهٔ دقیق کلاپر-پیرسون در سطح 1-alpha است.
+
+### `mle`
+
+`mle` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[phat, pci] = mle(data, 'distribution', name)  یا  mle(data, 'pdf', @f, 'start', s)
+```
+
+Example:
+
+```matlab
+[p, ci] = mle([1 2 3 4 5], 'distribution', 'normal')
+```
+
+Persian description (original help):
+
+> برآورد بیشینهٔ درست‌نمایی: توزیع نام‌دار ('normal' و 'exponential' و 'gamma' و 'beta' و 'lognormal' و 'weibull' و 'poisson' و 'uniform' و 'rayleigh') یا چگالی کاربر با 'pdf' و نقطهٔ شروع 'start' یا 'nloglf' با امضای @(params, data)؛ گزینه‌های 'alpha' و 'censoring' و 'frequency' و 'lowerbound' و 'upperbound' و 'cdf' هم پذیرفته‌اند و pci بازهٔ مجانبی است مگر نمایی و پواسون و یکنواخت که دقیق‌اند.
+
+### `raylpdf`
+
+`raylpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = raylpdf(x, b)
+```
+
+Example:
+
+```matlab
+y = raylpdf(2, 2)
+```
+
+Persian description (original help):
+
+> چگالی رایلی با مقیاس b روی x>=0: (x/b^2)*exp(-x^2/(2*b^2))؛ مدل سرعت باد و دامنهٔ نویز.
+
+### `raylcdf`
+
+`raylcdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = raylcdf(x, b)
+```
+
+Example:
+
+```matlab
+y = raylcdf(2, 2)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی رایلی P(X <= x) = 1-exp(-x^2/(2*b^2))؛ در x=b برابر 1-exp(-0.5) است.
+
+### `raylinv`
+
+`raylinv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = raylinv(p, b)
+```
+
+Example:
+
+```matlab
+x = raylinv(0.5, 2)
+```
+
+Persian description (original help):
+
+> چندک رایلی: b*sqrt(-2*log(1-p))؛ میانه b*sqrt(2*log(2)) است.
+
+### `raylrnd`
+
+`raylrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = raylrnd(b)  یا  X = raylrnd(b, m, n)
+```
+
+Example:
+
+```matlab
+X = raylrnd(2, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ رایلی با مقیاس b از جریان rng؛ همیشه نامنفی.
+
+### `raylfit`
+
+`raylfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[bhat, bci] = raylfit(x, alpha, censoring, freq)
+```
+
+Example:
+
+```matlab
+[b, ci] = raylfit([3 4])
+```
+
+Persian description (original help):
+
+> برازش رایلی: bhat برابر sqrt(sum(x.^2)/(2*r)) با r شمار خرابی دیده‌شده و bci بازهٔ دقیق خی‌دو با 2n درجهٔ آزادی در سطح 1-alpha است؛ censoring یک یعنی سانسور راست و freq شمار تکرار است.
+
+### `evpdf`
+
+`evpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = evpdf(x, mu, sigma)  یا  y = evpdf(x)
+```
+
+Example:
+
+```matlab
+y = evpdf(1, 1, 2)
+```
+
+Persian description (original help):
+
+> چگالی مقدار حدی نوع یک (گامبل کمینه‌ها) با مکان mu و مقیاس sigma: (1/sigma)*exp(z-exp(z)) با z=(x-mu)/sigma؛ پیش‌فرض mu=0 و sigma=1.
+
+### `evcdf`
+
+`evcdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = evcdf(x, mu, sigma)  یا  y = evcdf(x)
+```
+
+Example:
+
+```matlab
+y = evcdf(1, 1, 2)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی مقدار حدی کمینه‌ها P(X <= x) = 1-exp(-exp((x-mu)/sigma))؛ در x=mu برابر 1-exp(-1) است.
+
+### `evinv`
+
+`evinv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = evinv(p, mu, sigma)  یا  x = evinv(p)
+```
+
+Example:
+
+```matlab
+x = evinv(0.9, 1, 2)
+```
+
+Persian description (original help):
+
+> چندک مقدار حدی کمینه‌ها: mu+sigma*log(-log(1-p)).
+
+### `evrnd`
+
+`evrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = evrnd(mu, sigma)  یا  X = evrnd(mu, sigma, m, n)
+```
+
+Example:
+
+```matlab
+X = evrnd(1, 2, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ مقدار حدی کمینه‌ها از جریان rng.
+
+### `evfit`
+
+`evfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[parmhat, parmci] = evfit(x, alpha, censoring, freq)
+```
+
+Example:
+
+```matlab
+[parm, ci] = evfit([0.2 1.1 0.7 2.0 0.4 1.5])
+```
+
+Persian description (original help):
+
+> برازش بیشینهٔ درست‌نمایی مقدار حدی کمینه‌ها: parmhat سطر [mu sigma] و parmci بازهٔ مجانبی از اطلاعات مشاهده‌شده در سطح 1-alpha است؛ سانسور راست و freq پذیرفته‌اند.
+
+### `gevpdf`
+
+`gevpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gevpdf(x, k, mu, sigma)
+```
+
+Example:
+
+```matlab
+y = gevpdf(1, 0.1, 0, 1)
+```
+
+Persian description (original help):
+
+> چگالی مقدار حدی تعمیم‌یافته با شکل k و مکان mu و مقیاس sigma؛ k=0 گامبل بیشینه‌هاست و تکیه‌گاه در mu-sigma/k پایان می‌یابد (k مثبت کف و k منفی سقف).
+
+### `gevcdf`
+
+`gevcdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gevcdf(x, k, mu, sigma)
+```
+
+Example:
+
+```matlab
+y = gevcdf(1, 0, 1, 2)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی مقدار حدی تعمیم‌یافته: exp(-(1+k*(x-mu)/sigma)^(-1/k)) و برای k=0 برابر exp(-exp(-(x-mu)/sigma))؛ مدل بیشینه‌های سالانهٔ سیل و باد.
+
+### `gevinv`
+
+`gevinv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = gevinv(p, k, mu, sigma)
+```
+
+Example:
+
+```matlab
+x = gevinv(0.99, 0.1, 0, 1)
+```
+
+Persian description (original help):
+
+> چندک مقدار حدی تعمیم‌یافته؛ gevinv(0) کف تکیه‌گاه و gevinv(1) سقف آن است هرگاه متناهی باشد.
+
+### `gevrnd`
+
+`gevrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = gevrnd(k, mu, sigma)  یا  X = gevrnd(k, mu, sigma, m, n)
+```
+
+Example:
+
+```matlab
+X = gevrnd(0.1, 0, 1, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ مقدار حدی تعمیم‌یافته از جریان rng، درون تکیه‌گاه.
+
+### `gppdf`
+
+`gppdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gppdf(x, k, sigma, theta)  یا  y = gppdf(x, k, sigma)
+```
+
+Example:
+
+```matlab
+y = gppdf(3, 0.2, 2, 1)
+```
+
+Persian description (original help):
+
+> چگالی پارتوی تعمیم‌یافته برای مازاد بر آستانهٔ theta (پیش‌فرض 0) با شکل k و مقیاس sigma؛ k=0 مازاد نمایی است و k منفی سقف theta-sigma/k دارد.
+
+### `gpcdf`
+
+`gpcdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = gpcdf(x, k, sigma, theta)  یا  y = gpcdf(x, k, sigma)
+```
+
+Example:
+
+```matlab
+y = gpcdf(3, 0, 2, 1)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی پارتوی تعمیم‌یافته: 1-(1+k*(x-theta)/sigma)^(-1/k) برای x>=theta و صفر پایین آستانه.
+
+### `gpinv`
+
+`gpinv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = gpinv(p, k, sigma, theta)  یا  x = gpinv(p, k, sigma)
+```
+
+Example:
+
+```matlab
+x = gpinv(0.99, 0.2, 2, 1)
+```
+
+Persian description (original help):
+
+> چندک پارتوی تعمیم‌یافته؛ gpinv(0) خود theta و gpinv(1) سقف تکیه‌گاه است هرگاه k منفی باشد.
+
+### `gprnd`
+
+`gprnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = gprnd(k, sigma, theta)  یا  X = gprnd(k, sigma, theta, m, n)
+```
+
+Example:
+
+```matlab
+X = gprnd(0.2, 2, 1, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ پارتوی تعمیم‌یافته از جریان rng؛ همیشه دست‌کم theta.
+
+### `gpfit`
+
+`gpfit` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[parmhat, parmci] = gpfit(x, alpha, theta)
+```
+
+Example:
+
+```matlab
+[parm, ci] = gpfit([1.2 2.5 1.1 3.9 1.8 2.2], 0.05, 1)
+```
+
+Persian description (original help):
+
+> برازش بیشینهٔ درست‌نمایی پارتوی تعمیم‌یافته به مازاد بر theta (پیش‌فرض min(x)): parmhat سطر [k sigma] و parmci بازهٔ مجانبی از اطلاعات مشاهده‌شده در سطح 1-alpha است.
+
+### `nctpdf`
+
+`nctpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = nctpdf(x, nu, delta)
+```
+
+Example:
+
+```matlab
+y = nctpdf(1.5, 7, 2)
+```
+
+Persian description (original help):
+
+> چگالی t غیرمرکزی با nu درجهٔ آزادی و نامرکزیت delta؛ delta=0 همان t مرکزی است و delta مثبت توزیع را راست می‌راند؛ پایهٔ تحلیل توان آزمون t.
+
+### `nctcdf`
+
+`nctcdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = nctcdf(x, nu, delta)
+```
+
+Example:
+
+```matlab
+y = nctcdf(2, 10, 2)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی t غیرمرکزی P(T <= x)؛ توان آزمون یک‌طرفه از همین خوانده می‌شود.
+
+### `nctinv`
+
+`nctinv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = nctinv(p, nu, delta)
+```
+
+Example:
+
+```matlab
+x = nctinv(0.9, 10, 2)
+```
+
+Persian description (original help):
+
+> چندک t غیرمرکزی؛ میانه با delta مثبت نزدیک delta است.
+
+### `nctrnd`
+
+`nctrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = nctrnd(nu, delta)  یا  X = nctrnd(nu, delta, m, n)
+```
+
+Example:
+
+```matlab
+X = nctrnd(10, 2, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ t غیرمرکزی از جریان rng: (Z+delta)/sqrt(V/nu).
+
+### `ncfpdf`
+
+`ncfpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = ncfpdf(x, nu1, nu2, delta)
+```
+
+Example:
+
+```matlab
+y = ncfpdf(2, 3, 12, 4)
+```
+
+Persian description (original help):
+
+> چگالی F غیرمرکزی با درجه‌های آزادی nu1 و nu2 و نامرکزیت delta نامنفی؛ delta=0 همان F مرکزی است.
+
+### `ncfcdf`
+
+`ncfcdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = ncfcdf(x, nu1, nu2, delta)
+```
+
+Example:
+
+```matlab
+y = ncfcdf(3, 2, 20, 10)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی F غیرمرکزی؛ توان ANOVA از 1-ncfcdf مقدار بحرانی خوانده می‌شود.
+
+### `ncfinv`
+
+`ncfinv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = ncfinv(p, nu1, nu2, delta)
+```
+
+Example:
+
+```matlab
+x = ncfinv(0.95, 3, 12, 4)
+```
+
+Persian description (original help):
+
+> چندک F غیرمرکزی روی x>=0.
+
+### `ncfrnd`
+
+`ncfrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = ncfrnd(nu1, nu2, delta)  یا  X = ncfrnd(nu1, nu2, delta, m, n)
+```
+
+Example:
+
+```matlab
+X = ncfrnd(3, 20, 6, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ F غیرمرکزی از جریان rng؛ همیشه نامنفی.
+
+### `ncx2pdf`
+
+`ncx2pdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = ncx2pdf(x, nu, delta)
+```
+
+Example:
+
+```matlab
+y = ncx2pdf(8, 4, 3)
+```
+
+Persian description (original help):
+
+> چگالی خی‌دو غیرمرکزی با nu درجهٔ آزادی و نامرکزیت delta نامنفی؛ میانگین nu+delta و واریانس 2*(nu+2*delta) است.
+
+### `ncx2cdf`
+
+`ncx2cdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = ncx2cdf(x, nu, delta)
+```
+
+Example:
+
+```matlab
+y = ncx2cdf(8, 4, 3)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی خی‌دو غیرمرکزی P(X <= x)؛ delta=0 همان خی‌دو مرکزی است.
+
+### `ncx2inv`
+
+`ncx2inv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = ncx2inv(p, nu, delta)
+```
+
+Example:
+
+```matlab
+x = ncx2inv(0.95, 4, 3)
+```
+
+Persian description (original help):
+
+> چندک خی‌دو غیرمرکزی روی x>=0.
+
+### `ncx2rnd`
+
+`ncx2rnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = ncx2rnd(nu, delta)  یا  X = ncx2rnd(nu, delta, m, n)
+```
+
+Example:
+
+```matlab
+X = ncx2rnd(4, 3, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ خی‌دو غیرمرکزی از جریان rng؛ همیشه نامنفی.
+
+### `nbinpdf`
+
+`nbinpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = nbinpdf(x, r, p)
+```
+
+Example:
+
+```matlab
+y = nbinpdf(2, 3, 0.5)
+```
+
+Persian description (original help):
+
+> احتمال دوجمله‌ای منفی: شمار شکست‌ها پیش از r موفقیت با احتمال موفقیت p؛ میانگین r*(1-p)/p و r=1 همان هندسی است.
+
+### `nbincdf`
+
+`nbincdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = nbincdf(x, r, p)
+```
+
+Example:
+
+```matlab
+y = nbincdf(2, 3, 0.5)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی دوجمله‌ای منفی P(X <= x) برای شمار شکست پیش از r موفقیت.
+
+### `nbininv`
+
+`nbininv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = nbininv(prob, r, p)
+```
+
+Example:
+
+```matlab
+x = nbininv(0.9, 3, 0.5)
+```
+
+Persian description (original help):
+
+> چندک دوجمله‌ای منفی: کوچک‌ترین شمار شکست با احتمال تجمعی دست‌کم prob.
+
+### `nbinrnd`
+
+`nbinrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = nbinrnd(r, p)  یا  X = nbinrnd(r, p, m, n)
+```
+
+Example:
+
+```matlab
+X = nbinrnd(3, 0.5, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ دوجمله‌ای منفی از جریان rng؛ همیشه صحیح نامنفی.
+
+### `unidpdf`
+
+`unidpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = unidpdf(x, N)
+```
+
+Example:
+
+```matlab
+y = unidpdf(3, 6)
+```
+
+Persian description (original help):
+
+> احتمال یکنواخت گسسته روی صحیح‌های 1 تا N: هر یک 1/N و بیرون آن صفر.
+
+### `unidcdf`
+
+`unidcdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = unidcdf(x, N)
+```
+
+Example:
+
+```matlab
+y = unidcdf(3, 6)
+```
+
+Persian description (original help):
+
+> توزیع تجمعی یکنواخت گسسته P(X <= x) روی 1 تا N.
+
+### `unidinv`
+
+`unidinv` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+x = unidinv(prob, N)
+```
+
+Example:
+
+```matlab
+x = unidinv(0.5, 6)
+```
+
+Persian description (original help):
+
+> چندک یکنواخت گسسته روی 1 تا N؛ prob=0 مقدار 1 و prob=1 مقدار N می‌دهد.
+
+### `unidrnd`
+
+`unidrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = unidrnd(N)  یا  X = unidrnd(N, m, n)
+```
+
+Example:
+
+```matlab
+X = unidrnd(6, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ یکنواخت گسسته از جریان rng روی صحیح‌های 1 تا N.
+
+### `mnpdf`
+
+`mnpdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = mnpdf(x, prob)
+```
+
+Example:
+
+```matlab
+y = mnpdf([2 1], [0.5 0.5])
+```
+
+Persian description (original help):
+
+> احتمال چندجمله‌ای شمارش‌های سطر x با احتمال‌های prob (مجموع 1)؛ هر سطر x یک مشاهده و خروجی ستونی است.
+
+### `mnrnd`
+
+`mnrnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+r = mnrnd(n, prob)  یا  r = mnrnd(n, prob, m)
+```
+
+Example:
+
+```matlab
+r = mnrnd(20, [0.2 0.3 0.5], 3)
+```
+
+Persian description (original help):
+
+> نمونهٔ چندجمله‌ای از جریان rng: m سطر شمارش که هر سطر مجموعش n است.
+
+### `frnd`
+
+`frnd` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+X = frnd(d1, d2)  یا  X = frnd(d1, d2, m, n)
+```
+
+Example:
+
+```matlab
+X = frnd(5, 20, 1, 5)
+```
+
+Persian description (original help):
+
+> نمونهٔ F با درجه‌های آزادی d1 و d2 از جریان rng؛ میانگین d2/(d2-2) برای d2 بزرگ‌تر از 2 است.
+
+### `vartest`
+
+`vartest` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, p, ci, stats] = vartest(x, v)
+```
+
+Example:
+
+```matlab
+[h, p] = vartest([2 3 1 4 2 3], 1)
+```
+
+Persian description (original help):
+
+> آزمون خی‌دو واریانس نمونهٔ نرمال برابر v؛ stats.chisqstat و stats.df و ci بازهٔ اطمینان واریانس است. ماتریس ستون‌به‌ستون آزموده می‌شود و 'Tail' و 'Alpha' دارد.
+
+### `vartest2`
+
+`vartest2` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, p, ci, stats] = vartest2(x, y)
+```
+
+Example:
+
+```matlab
+[h, p] = vartest2([2 3 1 4 2], [5 1 6 2 7])
+```
+
+Persian description (original help):
+
+> آزمون F برابری واریانس دو نمونهٔ نرمال؛ stats.fstat نسبت واریانس‌ها و ci بازهٔ اطمینان همان نسبت است.
+
+### `vartestn`
+
+`vartestn` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[p, stats] = vartestn(x, group)
+```
+
+Example:
+
+```matlab
+[p, stats] = vartestn([1 10; 2 11; 3 12])
+```
+
+Persian description (original help):
+
+> آزمون برابری واریانس گروه‌ها از خانوادهٔ Levene؛ 'TestType' یکی از 'LeveneAbsolute' (پیش‌فرض) و 'LeveneQuadratic' و 'BrownForsythe' و 'OBrien' است و stats.fstat و df1 و df2 دارد. ماتریس x ستون‌هایش گروه‌اند.
+
+### `signtest`
+
+`signtest` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[p, h, stats] = signtest(x)  یا  signtest(x, m)  یا  signtest(x, y)
+```
+
+Example:
+
+```matlab
+[p, h] = signtest([1 2 3 -1])
+```
+
+Persian description (original help):
+
+> آزمون علامت میانه برابر m (پیش‌فرض صفر) یا جفتی x-y؛ p دقیق دوجمله‌ای است و stats.sign شمار تفاضل‌های مثبت و stats.n شمار ناصفرهاست.
+
+### `runstest`
+
+`runstest` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, p, stats] = runstest(x)  یا  runstest(x, v)
+```
+
+Example:
+
+```matlab
+[h, p] = runstest([1 10 2 9 3 8])
+```
+
+Persian description (original help):
+
+> آزمون ران تصادفی‌بودن ترتیب داده پیرامون v (پیش‌فرض میانه) با تقریب نرمال؛ stats.nruns و n1 و n2 و z دارد.
+
+### `lillietest`
+
+`lillietest` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, p, kstat, critval] = lillietest(x)
+```
+
+Example:
+
+```matlab
+[h, p] = lillietest([2 3 1 4 2 3 5 2])
+```
+
+Persian description (original help):
+
+> آزمون Lilliefors برازش توزیع با پارامتر برآوردشده از خود داده ('Distribution' یکی از 'norm' و 'logn' و 'exp')؛ مقدار بحرانی از جدول Lilliefors است نه کولموگروف و p درون‌یابی همان جدول است.
+
+### `friedman`
+
+`friedman` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[p, tbl, stats] = friedman(x, 1, 'off')
+```
+
+Example:
+
+```matlab
+p = friedman([1 2 3; 1 2 3; 1 2 3; 1 2 3], 1, 'off')
+```
+
+Persian description (original help):
+
+> آزمون فریدمن اثر تیمار در طرح بلوک تصادفی؛ سطرهای x بلوک و ستون‌ها تیمارند و رتبه درون هر بلوک گرفته می‌شود. stats.meanranks میانگین رتبهٔ هر تیمار است.
+
+### `fishertest`
+
+`fishertest` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, p, stats] = fishertest([a b; c d])
+```
+
+Example:
+
+```matlab
+[h, p] = fishertest([3 1; 1 3])
+```
+
+Persian description (original help):
+
+> آزمون دقیق فیشر استقلال در جدول 2x2؛ stats.OddsRatio نسبت شانس و stats.ConfidenceInterval بازهٔ دقیق شرطی آن است.
+
+### `ztest`
+
+`ztest` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, p, ci, zval] = ztest(x, m, sigma)
+```
+
+Example:
+
+```matlab
+[h, p] = ztest([1 2 3 4], 0, 2)
+```
+
+Persian description (original help):
+
+> آزمون z میانگین برابر m با sigma معلوم؛ ci بازهٔ اطمینان میانگین و zval آماره است. ماتریس ستون‌به‌ستون آزموده می‌شود و 'Tail' و 'Alpha' دارد.
+
+### `lbqtest`
+
+`lbqtest` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[h, pValue, stat, cValue] = lbqtest(x, 'Lags', lags)
+```
+
+Example:
+
+```matlab
+[h, p] = lbqtest([1 -1 1 -1], 'Lags', 1)
+```
+
+Persian description (original help):
+
+> آزمون Ljung-Box نبود خودهمبستگی باقیمانده تا هر lag: Q = n(n+2) مجموع rho_k^2/(n-k) با توزیع خی‌دو و df برابر lag منهای 'DOF'.
+
+### `tabulate`
+
+`tabulate` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+tbl = tabulate(x)
+```
+
+Example:
+
+```matlab
+tbl = tabulate([1 2 2 3 3 3])
+```
+
+Persian description (original help):
+
+> جدول فراوانی [مقدار، شمار، درصد] برای بردار عددی؛ ورودی رشته‌ای یا categorical سلول {برچسب، شمار، درصد} می‌دهد.
+
+### `grp2idx`
+
+`grp2idx` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[G, GN, GL] = grp2idx(s)
+```
+
+Example:
+
+```matlab
+[G, GN] = grp2idx({'b'; 'a'; 'b'})
+```
+
+Persian description (original help):
+
+> اندیس گروه هر مشاهده از 1 (NaN برای گمشده)، GN نام گروه‌ها به‌صورت cellstr و GL سطح‌ها.
+
+### `dummyvar`
+
+`dummyvar` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+D = dummyvar(group)
+```
+
+Example:
+
+```matlab
+D = dummyvar([1 2 1 3]')
+```
+
+Persian description (original help):
+
+> ماتریس متغیر مجازی (one-hot): یک ستون برای هر سطح؛ گروه ماتریسی یا سلول چند متغیر گروه، برای هر متغیر یک بلوک ستون می‌دهد.
+
+### `grpstats`
+
+`grpstats` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+stats = grpstats(x, group, whichstats)
+```
+
+Example:
+
+```matlab
+stats = grpstats([1 10 3]', [1 2 1]', {'mean', 'numel'})
+```
+
+Persian description (original help):
+
+> آمارهٔ خلاصهٔ x به تفکیک گروه، یک سطر برای هر گروه؛ whichstats نام یا سلول نام‌ها (mean پیش‌فرض، sem و std و var و min و max و range و median و numel) یا دستگیرهٔ تابع است و 'gname' ستون نام گروه را می‌افزاید.
+
+### `ecdf`
+
+`ecdf` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[f, x, flo, fup] = ecdf(y)
+```
+
+Example:
+
+```matlab
+[f, x] = ecdf([1 2 2 4])
+```
+
+Persian description (original help):
+
+> تابع توزیع تجربی با نقطهٔ آغازین متلب (f=0 در کمینه)؛ 'Function' یکی از 'cdf' و 'survivor' و 'cumulative hazard' است، flo و fup کران اطمینان Greenwood و 'Censoring' برآورد Kaplan-Meier می‌دهد.
+
+### `bootci`
+
+`bootci` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+ci = bootci(nboot, {@mean, x})
+```
+
+Example:
+
+```matlab
+ci = bootci(1000, {@mean, [1 2 3 4 5]'})
+```
+
+Persian description (original help):
+
+> بازهٔ اطمینان بوت‌استرپ آمارهٔ bootfun روی داده‌ها؛ سطرهای هر مجموعه‌داده با هم بازنمونه می‌شوند. 'type' یکی از 'bca' (پیش‌فرض، تصحیح اریبی و شتاب) و 'per' (صدکی) و 'cper' (صدکی تصحیح‌شده) و 'alpha' سطح معناداری است. با rng بذر ثابت تکرارپذیر است.
+
+### `jackknife`
+
+`jackknife` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+j = jackknife(@mean, x)
+```
+
+Example:
+
+```matlab
+j = jackknife(@mean, [1 2 3 4]')
+```
+
+Persian description (original help):
+
+> آمارهٔ حذف‌یکی: سطر i خروجی تابع با حذف مشاهدهٔ i از هر مجموعه‌داده است.
+
+### `mahal`
+
+`mahal` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+d = mahal(Y, X)
+```
+
+Example:
+
+```matlab
+d = mahal([1 1; 3 1], [0 0; 2 0; 0 2; 2 2])
+```
+
+Persian description (original help):
+
+> فاصلهٔ مربعی ماهالانوبیس هر سطر Y از نمونهٔ مرجع X با میانگین و کوواریانس خود X؛ برای غربال دادهٔ پرت چندمتغیره.
+
+### `manova1`
+
+`manova1` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[d, p, stats] = manova1(X, group)
+```
+
+Example:
+
+```matlab
+[d, p] = manova1([0 0; 1 0; 0 1; 1 1; 10 10; 11 10; 10 11; 11 11], [1 1 1 1 2 2 2 2]')
+```
+
+Persian description (original help):
+
+> تحلیل واریانس چندمتغیرهٔ یک‌طرفه: d بعد برآوردی فضای میانگین گروه‌ها، p مقادیر p پیاپی لامبدای ویلکز برای بعد 0 و 1 و ... و stats با eigenval و eigenvec و W و B و canon و mdist و gmdist.
+
+### `kmedoids`
+
+`kmedoids` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[idx, C, sumd, D, midx] = kmedoids(X, k)
+```
+
+Example:
+
+```matlab
+[idx, C] = kmedoids([0; 1; 2; 100; 101; 102], 2)
+```
+
+Persian description (original help):
+
+> خوشه‌بندی پیرامون مدوئید (PAM): مرکز هر خوشه یک مشاهدهٔ واقعی است؛ 'Distance' یکی از euclidean و cityblock و مانند آن و 'Start' اندیس مدوئیدهای آغازین است. sumd مجموع فاصلهٔ هر خوشه و midx اندیس مدوئیدهاست.
+
+### `cmdscale`
+
+`cmdscale` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[Y, eigvals] = cmdscale(D)
+```
+
+Example:
+
+```matlab
+[Y, e] = cmdscale(pdist([0 0; 1 0; 1 1; 0 1]))
+```
+
+Persian description (original help):
+
+> مقیاس‌بندی چندبعدی کلاسیک از ماتریس فاصلهٔ متقارن D یا بردار فشردهٔ pdist: سطرهای Y پیکربندی نقاط و eigvals مقادیر ویژهٔ مرکززدایی دوگانهٔ ‎-D.^2/2‎ به ترتیب نزولی است.
+
+### `procrustes`
+
+`procrustes` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+[d, Z, transform] = procrustes(X, Y)
+```
+
+Example:
+
+```matlab
+[d, Z] = procrustes([0 0; 1 0; 0 2], [0 0; -1 0; 0 2])
+```
+
+Persian description (original help):
+
+> هم‌ترازکردن Y با X با انتقال و بازتاب و چرخش متعامد و مقیاس یکنواخت: d ناهمانندی و Z صورت هم‌تراز و transform با T و b و c چنان‌که Z = b*Y*T + c.
+
+### `clusterdata`
+
+`clusterdata` belongs to the Statistics and probability group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+T = clusterdata(X, 'maxclust', k)
+```
+
+Example:
+
+```matlab
+T = clusterdata([0; 1; 2; 100; 101; 102], 'maxclust', 2)
+```
+
+Persian description (original help):
+
+> خوشه‌بندی سلسله‌مراتبی سطرهای X: برش عددی cutoff یا 'maxclust' و 'cutoff' با 'linkage' (پیش‌فرض average) و 'distance' (پیش‌فرض euclidean) و 'criterion' یکی از distance و inconsistent.
 
 ### `qqplot`
 
@@ -13410,6 +24750,384 @@ n = nargout(@cpm)
 Persian description (original help):
 
 > درون تابع: شمار خروجی‌هایی که فراخواننده خواسته است؛ خروجی‌های اضافی از سلول varargout برمی‌گردند (آخرین خروجی). با دستگیره یا نام: شمار خروجی‌های اعلام‌شده؛ منفی یعنی varargout دارد و قدرمطلقش شمار نام‌های اعلام‌شده با خود varargout است.
+
+### `arrayfun`
+
+`arrayfun` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = arrayfun(@f, A)  یا  arrayfun(@f, A, B, 'UniformOutput', false)
+```
+
+Example:
+
+```matlab
+B = arrayfun(@(x) x^2, [1 2 3])
+```
+
+Persian description (original help):
+
+> تابع f را روی هر عنصر آرایه‌های هم‌اندازه اعمال می‌کند؛ خروجی اسکالرها ماتریس می‌شود مگر 'UniformOutput' نادرست باشد که سلول برمی‌گردد و 'ErrorHandler' خطای هر عنصر را می‌گیرد.
+
+### `bsxfun`
+
+`bsxfun` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = bsxfun(@f, A, B)
+```
+
+Example:
+
+```matlab
+C = bsxfun(@plus, [1; 2; 3], [10 20])
+```
+
+Persian description (original help):
+
+> تابع دودویی f را عنصر‌به‌عنصر با گسترش بعدهای تکی اعمال می‌کند؛ f برای هر جفت عنصر باید اسکالر برگرداند.
+
+### `plus`
+
+`plus` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = plus(A, B)
+```
+
+Example:
+
+```matlab
+C = plus([1; 2], [10 20])
+```
+
+Persian description (original help):
+
+> صورت تابعی عملگر + با همان معنای دقیق آن، گسترش تکی و سربار کلاس هم در آن هست.
+
+### `minus`
+
+`minus` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = minus(A, B)
+```
+
+Example:
+
+```matlab
+C = minus(5, 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی عملگر - با همان معنای دقیق آن.
+
+### `uminus`
+
+`uminus` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = uminus(A)
+```
+
+Example:
+
+```matlab
+B = uminus([1 -2])
+```
+
+Persian description (original help):
+
+> صورت تابعی منفی یکانی -A.
+
+### `uplus`
+
+`uplus` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = uplus(A)
+```
+
+Example:
+
+```matlab
+B = uplus([1 -2])
+```
+
+Persian description (original help):
+
+> صورت تابعی مثبت یکانی +A.
+
+### `times`
+
+`times` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = times(A, B)
+```
+
+Example:
+
+```matlab
+C = times([1 2], [10 20])
+```
+
+Persian description (original help):
+
+> صورت تابعی ضرب عنصر‌به‌عنصر .* با گسترش تکی.
+
+### `rdivide`
+
+`rdivide` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = rdivide(A, B)
+```
+
+Example:
+
+```matlab
+C = rdivide([1 2], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی تقسیم عنصر‌به‌عنصر ./ با گسترش تکی.
+
+### `ldivide`
+
+`ldivide` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = ldivide(A, B)
+```
+
+Example:
+
+```matlab
+C = ldivide(2, [2 4])
+```
+
+Persian description (original help):
+
+> صورت تابعی تقسیم چپ عنصر‌به‌عنصر .\ یعنی B./A.
+
+### `mtimes`
+
+`mtimes` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = mtimes(A, B)
+```
+
+Example:
+
+```matlab
+C = mtimes([1 2; 3 4], [5 6; 7 8])
+```
+
+Persian description (original help):
+
+> صورت تابعی ضرب ماتریسی *؛ در pagefun و bsxfun به کار می‌رود.
+
+### `mpower`
+
+`mpower` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = mpower(A, B)
+```
+
+Example:
+
+```matlab
+C = mpower([1 1; 0 1], 3)
+```
+
+Persian description (original help):
+
+> صورت تابعی توان ماتریسی ^.
+
+### `power`
+
+`power` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+C = power(A, B)
+```
+
+Example:
+
+```matlab
+C = power([2 3], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی توان عنصر‌به‌عنصر .^ با گسترش تکی.
+
+### `eq`
+
+`eq` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = eq(A, B)
+```
+
+Example:
+
+```matlab
+TF = eq([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی برابری == با خروجی منطقی و گسترش تکی.
+
+### `ne`
+
+`ne` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = ne(A, B)
+```
+
+Example:
+
+```matlab
+TF = ne([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی نابرابری ~= با خروجی منطقی.
+
+### `lt`
+
+`lt` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = lt(A, B)
+```
+
+Example:
+
+```matlab
+TF = lt([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی کوچک‌تر < با خروجی منطقی.
+
+### `le`
+
+`le` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = le(A, B)
+```
+
+Example:
+
+```matlab
+TF = le([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی کوچک‌تر یا برابر <= با خروجی منطقی.
+
+### `gt`
+
+`gt` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = gt(A, B)
+```
+
+Example:
+
+```matlab
+TF = gt([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی بزرگ‌تر > با خروجی منطقی.
+
+### `ge`
+
+`ge` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+TF = ge(A, B)
+```
+
+Example:
+
+```matlab
+TF = ge([1 2 3], 2)
+```
+
+Persian description (original help):
+
+> صورت تابعی بزرگ‌تر یا برابر >= با خروجی منطقی.
+
+### `transpose`
+
+`transpose` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = transpose(A)
+```
+
+Example:
+
+```matlab
+B = transpose([1 2; 3 4])
+```
+
+Persian description (original help):
+
+> ترانهادهٔ بی‌مزدوج .'؛ دو بعد نخست را جابه‌جا می‌کند.
+
+### `ctranspose`
+
+`ctranspose` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+B = ctranspose(A)
+```
+
+Example:
+
+```matlab
+B = ctranspose([1+2i, 3])
+```
+
+Persian description (original help):
+
+> ترانهادهٔ مزدوج '؛ جابه‌جایی دو بعد نخست با مزدوج مختلط.
+
+### `colon`
+
+`colon` belongs to the Functions group. Its call form is shown below together with a worked, self-contained example.
+
+```matlab
+y = colon(a, b)  یا  colon(a, d, b)
+```
+
+Example:
+
+```matlab
+y = colon(1, 2, 9)
+```
+
+Persian description (original help):
+
+> صورت تابعی عملگر دونقطه: بردار سطری a تا b با گام 1 یا گام d.
 
 ### `toolboxinfo`
 
@@ -25293,7 +37011,7 @@ k = dcgain(tf(2, [1 1]))
 
 Persian description (original help):
 
-> بهرهٔ DC یعنی G(0): برای انتگرال‌گیر Inf و برای مشتق‌گیر صفر و در غیر این صورت نسبت ضریب‌های ثابت صورت و مخرج.
+> بهرهٔ DC یعنی G(0) و برای سامانهٔ گسسته G(z=1): برای انتگرال‌گیر Inf و برای مشتق‌گیر صفر و در غیر این صورت نسبت ضریب‌های ثابت صورت و مخرج.
 
 ### `damp`
 

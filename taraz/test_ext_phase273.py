@@ -20,7 +20,7 @@ assert np.allclose(sorted(e, key=lambda z: (z.real, z.imag)),
 # Select eigenvalues < 1 in magnitude from diag(3,1,2): only... none
 # is <1, so use 'lhp' on diag(-2, 1, -3): -2,-3 move first.
 env = run_source(
-    "A = diag([-2 1 -3]); [T, U] = schur(A); "
+    "A = diag([-2 1 -3]); [U, T] = schur(A); "
     "[Us, Ts] = ordschur(U, T, 'lhp'); e = ordeig(Ts);").env
 e = env["e"].ravel()
 assert set(np.round(e[:2], 10)) == {-2.0, -3.0} and abs(e[2] - 1) < 1e-10
@@ -34,7 +34,7 @@ assert np.allclose(Us.T @ Us, np.eye(3), atol=1e-10)
 A = np.array([[0.0, 0.0, 6.0], [1.0, 0.0, -11.0], [0.0, 1.0, 6.0]])
 assert np.allclose(sorted(np.linalg.eigvals(A).real), [1, 2, 3])
 env = run_source(
-    "A = [0 0 6; 1 0 -11; 0 1 6]; [T, U] = schur(A); e0 = ordeig(T); "
+    "A = [0 0 6; 1 0 -11; 0 1 6]; [U, T] = schur(A); e0 = ordeig(T); "
     "sel = abs(e0 - 2) < 1e-8; [Us, Ts] = ordschur(U, T, sel); "
     "e = ordeig(Ts);").env
 assert abs(env["e"].ravel()[0] - 2) < 1e-9
@@ -44,11 +44,11 @@ u1 = env["Us"][:, 0]
 assert np.linalg.norm(A @ u1 - 2 * u1) < 1e-9
 # Complex Schur reordering with 'udo'.
 env = run_source(
-    "[T, U] = schur(diag([0.5 2]), 'complex'); "
+    "[U, T] = schur(diag([0.5 2]), 'complex'); "
     "[Us, Ts] = ordschur(U, T, 'udo'); e = ordeig(Ts);").env
 assert abs(env["e"].ravel()[0] - 2) < 1e-10
 expect_error("e = ordeig([1 0; 1 1; 0 0]);")
-expect_error("[T, U] = schur([0 -1; 1 0]); "
+expect_error("[U, T] = schur([0 -1; 1 0]); "
              "[Us, Ts] = ordschur(U, T, [1; 0]);")
-expect_error("[T, U] = schur(eye(2)); [Us, Ts] = ordschur(U, T, 'xyz');")
+expect_error("[U, T] = schur(eye(2)); [Us, Ts] = ordschur(U, T, 'xyz');")
 print("phase 273 ordschur: all tests passed")

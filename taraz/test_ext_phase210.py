@@ -10,7 +10,7 @@ def val(src, var):
 
 
 A = np.array([[0.0, -1.0], [1.0, 0.0]])  # rotation, eigenvalues +-i
-src = "[T, Z] = schur([0 -1; 1 0], 'complex');"
+src = "[Z, T] = schur([0 -1; 1 0], 'complex');"
 T, Z = val(src, "T"), val(src, "Z")
 assert abs(T[1, 0]) < 1e-12                       # upper triangular
 assert np.allclose(sorted(np.diag(T), key=lambda z: z.imag), [-1j, 1j],
@@ -18,7 +18,7 @@ assert np.allclose(sorted(np.diag(T), key=lambda z: z.imag), [-1j, 1j],
 assert np.allclose(Z @ T @ Z.conj().T, A, atol=1e-12)
 assert np.allclose(Z.conj().T @ Z, np.eye(2), atol=1e-12)
 # Real Schur keeps the 2x2 rotation block and still reconstructs.
-src = "[T, Z] = schur([0 -1; 1 0]);"
+src = "[Z, T] = schur([0 -1; 1 0]);"
 T, Z = val(src, "T"), val(src, "Z")
 assert not np.iscomplexobj(T)
 assert np.allclose(Z @ T @ Z.T, A, atol=1e-12)
@@ -29,7 +29,7 @@ assert abs(T[1, 0]) < 1e-12
 
 # Hessenberg: zeros below the first subdiagonal, exact reconstruction.
 B = np.array([[1.0, 2, 3], [4, 5, 6], [7, 8, 10]])
-src = "[H, P] = hess([1 2 3; 4 5 6; 7 8 10]);"
+src = "[P, H] = hess([1 2 3; 4 5 6; 7 8 10]);"
 Hm, P = val(src, "H"), val(src, "P")
 assert abs(Hm[2, 0]) < 1e-12
 assert np.allclose(P @ Hm @ P.T, B, atol=1e-10)
@@ -52,7 +52,7 @@ assert np.allclose(Bm, [[2, 0.512, 0], [1.953125, 1, 0], [0, 0, 5]],
                    atol=1e-12)
 
 # Real -> complex Schur conversion of the rotation.
-src = "[T, Z] = schur([0 -1; 1 0]); [Uc, Tc] = rsf2csf(Z, T);"
+src = "[Z, T] = schur([0 -1; 1 0]); [Uc, Tc] = rsf2csf(Z, T);"
 Uc, Tc = val(src, "Uc"), val(src, "Tc")
 assert abs(Tc[1, 0]) < 1e-12
 assert np.allclose(Uc @ Tc @ Uc.conj().T, A, atol=1e-12)
