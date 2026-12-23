@@ -4925,7 +4925,7 @@ _here49 = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(_here49, "pyproject.toml"), "rb") as _f49:
     _proj49 = _toml49.load(_f49)
 check("pyproject: taraz script, version in sync, deps numpy/scipy",
-      _proj49["project"]["name"] == "taraz"
+      _proj49["project"]["name"] == "taraz-ie"  # step14: plain taraz taken on PyPI
       and _proj49["project"]["version"] == _VERSION49
       and _proj49["project"]["scripts"]["taraz"] == "mr:console_main"
       and set(_proj49["project"]["dependencies"])
@@ -7941,7 +7941,8 @@ _probes94 = {
     "D01": val("x = sum([1 2; 3 4]);", "x")[0, 0] == 10
         and val("x = mean([1 2; 3 4]);", "x")[0, 0] == 2.5,
     "D02": val("x = min([1 2; 3 4]);", "x")[0, 0] == 1
-        and "خروجی" in _err94("[m, i] = min([3 1 2]);"),
+        and val("[m, i] = min([3 1 2]); x = m * 10 + i;",
+                "x")[0, 0] == 12,
     "D03": "TARAZ-MAT" in open("mr.py", encoding="utf-8").read(),
     "D04": val("x = gcf;", "x")[0, 0] == 1
         and bool(run_source("plot([1 2])").output),
@@ -10398,7 +10399,11 @@ check("fuzz-found parser holes are clean Persian errors",
       and "انتظار '='" in _err135("parfor")
       and "پارامتر تابع بی‌نام" in _err135("@(1) 2")
       and "تو‌در‌تو" in _err135("x=" + "(" * 200 + "1" + ")" * 200)
-      and "ژرفای بازگشت" in _err135("x=1" + "+1" * 2000)
+      # Step 26: a 2000-term chain now evaluates (it only ever
+      # failed on Python's frame limit, not a language limit);
+      # a chain past the raised headroom still errors cleanly.
+      and run_source("x=1" + "+1" * 2000).env["x"].ravel()[0] == 2001
+      and "ژرفای بازگشت" in _err135("x=1" + "+1" * 50000)
       and "تو‌در‌تو" in _err135("if 1\n" * 200 + "x=1;\n"
                                  + "end\n" * 200))
 

@@ -130,7 +130,7 @@ def register(H):
                      "نخست Us زیرفضای ناوردای متناظر را بسازند؛ select "
                      "بردار منطقی به ترتیب ordeig یا 'lhp'/'rhp'/'udi'/"
                      "'udo' است و جفت مزدوج با هم حرکت می‌کند.\n"
-                     "مثال: [T, U] = schur(diag([3 1 2])); "
+                     "مثال: [U, T] = schur(diag([3 1 2])); "
                      "[Us, Ts] = ordschur(U, T, 'udi');",
                      (3, 2), cat),
         "ordeig": (ordeig,

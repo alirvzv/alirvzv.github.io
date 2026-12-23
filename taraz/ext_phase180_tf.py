@@ -61,10 +61,31 @@ def register(H):
         return w
 
     def tf(it, a):
+        if len(a) == 1 and isinstance(a[0], StructArray):
+            # tf(sys): conversion from ss/zpk/pid (Plan-2
+            # step 83); those structs carry the same
+            # Numerator/Denominator/Ts fields.
+            s = a[0]
+            if s.size != 1 or "Numerator" not in s.fields \
+                    or "Denominator" not in s.fields:
+                raise EvalError(
+                    "tf: سامانهٔ SISO می‌خواهد: ساختار "
+                    "ss یا zpk یا pid")
+            d = s.data[0][0]
+            num = poly("tf", d["Numerator"])
+            den = poly("tf", d["Denominator"])
+            ts = float(d["Ts"].ravel()[0]) \
+                if "Ts" in s.fields else 0.0
+            return StructArray(
+                ["Numerator", "Denominator", "Ts"],
+                [[{"Numerator": num.reshape(1, -1),
+                   "Denominator": den.reshape(1, -1),
+                   "Ts": np.array([[ts]])}]])
         if len(a) not in (2, 3):
             raise EvalError(
                 "tf دو یا سه ورودی می‌خواهد: "
-                "sys = tf(num, den) یا tf(num, den, Ts)")
+                "sys = tf(num, den) یا tf(num, den, Ts)"
+                " یا tf(sys)")
         num = poly("tf", a[0])
         den = poly("tf", a[1])
         if np.all(den == 0):

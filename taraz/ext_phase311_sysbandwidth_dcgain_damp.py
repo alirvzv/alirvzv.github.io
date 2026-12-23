@@ -34,10 +34,12 @@ def register(H):
                 err(f"{name}: سامانه ساختار tf است: "
                     "sys = tf(num, den)")
             d = s.data[0][0]
+            ts = float(np.asarray(d["Ts"]).ravel()[0]) \
+                if "Ts" in s.fields else 0.0
             return (poly(name, d["Numerator"]),
-                    poly(name, d["Denominator"]), a[1:])
+                    poly(name, d["Denominator"]), a[1:], ts)
         if len(a) >= 2:
-            return poly(name, a[0]), poly(name, a[1]), a[2:]
+            return poly(name, a[0]), poly(name, a[1]), a[2:], 0.0
         err(f"{name}: سامانه می‌خواهد: {name}(tf(num, den)) "
             f"یا {name}(num, den)")
 
@@ -65,15 +67,29 @@ def register(H):
         return float(num[-1] / den[-1])
 
     def dcgain(it, a):
-        num, den, rest = parse_sys("dcgain", a)
+        num, den, rest, ts = parse_sys("dcgain", a)
         if rest:
             err("dcgain(sys) فقط سامانه می‌خواهد")
         if np.all(den == 0):
             err("dcgain: مخرج صفر است")
+        if ts > 0:
+            # Discrete DC gain is G(z=1), not G(0);
+            # cancel shared (z-1) factors first so an
+            # integrator pole at z=1 gives Inf.
+            n_, d_ = num.astype(float), den.astype(float)
+            while len(d_) > 1 and abs(np.sum(d_)) < 1e-12 \
+                    and abs(np.sum(n_)) < 1e-12:
+                n_ = np.polydiv(n_, [1.0, -1.0])[0]
+                d_ = np.polydiv(d_, [1.0, -1.0])[0]
+            if abs(np.sum(d_)) < 1e-12:
+                return np.array([[float(
+                    np.sign(np.sum(n_)) * np.inf)]])
+            return np.array([[float(np.sum(n_)
+                                     / np.sum(d_))]])
         return np.array([[dc_value(num, den)]])
 
     def sysbandwidth(it, a):
-        num, den, rest = parse_sys("sysbandwidth", a)
+        num, den, rest, ts = parse_sys("sysbandwidth", a)
         if rest:
             err("sysbandwidth(sys) فقط سامانه می‌خواهد")
         if np.all(den == 0):
@@ -112,7 +128,7 @@ def register(H):
                 "damp(sys) یا damp(p) یا damp(A)")
         v = a[0]
         if isinstance(v, StructArray):
-            num, den, _rest = parse_sys("damp", a)
+            num, den, _rest, _ts = parse_sys("damp", a)
             if len(den) < 2:
                 err("damp: سامانه قطب ندارد")
             poles = np.roots(den)
@@ -153,7 +169,7 @@ def register(H):
                       (-1, 1), cat),
         "dcgain": (dcgain,
                    "k = dcgain(sys)\n"
-                   "بهرهٔ DC یعنی G(0): برای انتگرال‌گیر Inf و "
+                   "بهرهٔ DC یعنی G(0) و برای سامانهٔ گسسته G(z=1): برای انتگرال‌گیر Inf و "
                    "برای مشتق‌گیر صفر و در غیر این صورت نسبت "
                    "ضریب‌های ثابت صورت و مخرج.\n"
                    "مثال: k = dcgain(tf(2, [1 1]))",
